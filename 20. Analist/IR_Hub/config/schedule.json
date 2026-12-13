@@ -1,0 +1,6 @@
+{
+  "frequency": "weekly",
+  "weekdays": [1],
+  "day_of_month": 1,
+  "time": "10:00"
+}

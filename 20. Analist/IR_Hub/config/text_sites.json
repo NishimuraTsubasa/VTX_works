@@ -1,0 +1,19 @@
+[
+  {
+    "isin": "JP3476480003",
+    "name": "株式会社第一ライフグループ",
+    "code": "8750",
+    "url": "https://www.daiichilife-group.com/investor/library/download/",
+    "fiscal_end_month": 3
+  },
+  {
+    "isin": "AU000000BHP4",
+    "name": "BHP Group Limited",
+    "url": "https://www.bhp.com/annualreport"
+  },
+  {
+    "isin": "CA7800871021",
+    "name": "Royal Bank of Canada",
+    "url": "https://www.rbc.com/investor-relations/financial-information.html"
+  }
+]

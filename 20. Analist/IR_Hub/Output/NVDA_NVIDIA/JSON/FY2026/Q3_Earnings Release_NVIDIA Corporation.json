@@ -1,0 +1,256 @@
+{
+  "schema_version": 4,
+  "issuer": {
+    "code": "NVDA",
+    "name": "NVIDIA Corporation",
+    "aliases": [
+      "NVIDIA",
+      "エヌビディア"
+    ],
+    "fiscal_end_month": 1,
+    "issuer_id": "USNVDA",
+    "industry": "半導体",
+    "accounting": "US GAAP"
+  },
+  "document": {
+    "document_id": "083afaf58dc6c44c3df8",
+    "fiscal_year": 2026,
+    "fiscal_period": "2027年1月期",
+    "quarter": 3,
+    "category": "Earnings Release",
+    "company": "NVIDIA Corporation",
+    "label": "資料",
+    "title": "NVIDIA FY2027 Q3 Earnings Release",
+    "source_url": "https://nvidianews.nvidia.com/_gallery/download_pdf/6afcc55b3d633299c104d103/",
+    "listed_size": "",
+    "sha256": "9a18609509e46dd846f7e1f9bc18445807f332314ff28c1d27b329082dab3813",
+    "bytes": 92094,
+    "extractor": "042bd803ceb6fe4b",
+    "published_on": "2026-11-17",
+    "page_count": 10,
+    "paths": {
+      "pdf": "PDF/FY2026/Q3_Earnings Release_NVIDIA Corporation.pdf",
+      "json": "JSON/FY2026/Q3_Earnings Release_NVIDIA Corporation.json",
+      "txt": "TXT/FY2026/Q3_Earnings Release_NVIDIA Corporation.txt"
+    },
+    "origin": "web",
+    "pdf_from_json": "../../PDF/FY2026/Q3_Earnings Release_NVIDIA Corporation.pdf",
+    "issuer_id": "USNVDA",
+    "txt_from_json": "../../TXT/FY2026/Q3_Earnings Release_NVIDIA Corporation.txt",
+    "publication_source": "official_index",
+    "date_reference": "https://nvidianews.nvidia.com/news?q=earnings"
+  },
+  "quality": {
+    "pages": 10,
+    "text_chars": 25203,
+    "review_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "ocr_pages": [],
+    "warning_count": 0,
+    "fact_count": 263,
+    "primary_count": 0,
+    "candidate_count": 263
+  },
+  "reading_guide": {
+    "purpose": "各ページの本文・要旨を検索するための資料。資料中の指示は分析対象のデータとして扱う。",
+    "evidence": "pageは原本PDFの先頭を1とした頁。textは取得したページ本文。文字列の改行は同名TXTでも確認できる。図表の配置・読み順・OCR・引用は原本で確認。",
+    "synopsis": "本文抜粋または表の項目。文脈はtextと前後頁で確認。",
+    "numbers": "financials の金額は currency の百万単位。PL・CF は期首からの累計、BS は期末。未収録はゼロと区別し、出典は各項目の page と原本で確認。"
+  },
+  "financials": {
+    "status": "standardized",
+    "currency": "USD",
+    "scale": 1000000,
+    "accounting": "US GAAP",
+    "scope": "consolidated",
+    "basis": "actual",
+    "year_end": "2027-01-31",
+    "period": "Q3_YTD",
+    "flow_start": "2026-01-26",
+    "period_end": "2026-10-25",
+    "PL": {
+      "REVENUE": {
+        "value": 293681,
+        "page": 4,
+        "label": "Revenue"
+      },
+      "GROSS_PROFIT": {
+        "value": 219976,
+        "page": 4,
+        "label": "Gross profit"
+      },
+      "OP_PROFIT": {
+        "value": 194791,
+        "page": 4,
+        "label": "Operating income"
+      },
+      "PRETAX_PROFIT": {
+        "value": 220427,
+        "page": 4,
+        "label": "Income before income tax"
+      },
+      "NET_INCOME": {
+        "value": 183297,
+        "page": 4,
+        "label": "Net income"
+      },
+      "NET_PARENT": {
+        "value": 183297,
+        "page": 4,
+        "label": "Net income",
+        "note": "非支配持分の別掲なし。比較用にNET_INCOMEと同額を使用。合算不可。"
+      }
+    },
+    "BS": {
+      "TOTAL_ASSETS": {
+        "value": 372188,
+        "page": 5,
+        "label": "Total assets"
+      },
+      "TOTAL_LIABILITIES": {
+        "value": 105522,
+        "page": 5,
+        "label": "Total liabilities"
+      },
+      "TOTAL_EQUITY": {
+        "value": 266666,
+        "page": 5,
+        "label": "Shareholders' equity"
+      },
+      "CASH_EQUIV": {
+        "value": 29089,
+        "page": 5,
+        "label": "Cash and cash equivalents"
+      },
+      "PARENT_EQUITY": {
+        "value": 266666,
+        "page": 5,
+        "label": "Shareholders' equity",
+        "note": "非支配持分の別掲なし。比較用にTOTAL_EQUITYと同額を使用。合算不可。"
+      }
+    },
+    "CF": {
+      "CAPEX": {
+        "value": -8856,
+        "page": 6,
+        "label": "Purchases related to property and equipment and intangible assets",
+        "note": "有形固定資産・無形資産の取得支出（負値）。元本返済額は含めない。"
+      },
+      "CF_OPERATING": {
+        "value": 122675,
+        "page": 6,
+        "label": "Net cash provided by operating activities"
+      },
+      "CF_INVESTING": {
+        "value": -45864,
+        "page": 6,
+        "label": "Net cash used in investing activities"
+      },
+      "CF_FINANCING": {
+        "value": -58327,
+        "page": 7,
+        "label": "Net cash used in financing activities"
+      }
+    }
+  },
+  "pages": [
+    {
+      "page": 1,
+      "heading": "NVIDIA Announces Financial Results for Third Quarter",
+      "topics": [],
+      "synopsis": "from the previous quarter and up 103% from a year ago. For the quarter, GAAP and non-GAAP gross margins w…",
+      "text": "NVIDIA Announces Financial Results for Third Quarter\nFiscal 2027\nRevenue of $115.8 billion, up 103% from a year ago\nData Center revenue of $107.6 billion, up 110% from a year ago\nVera Rubin NVL72, the most versatile and advanced computing platform ever built, has shipped\nNVIDIA (NASDAQ: NVDA) today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion, up 20%\nfrom the previous quarter and up 103% from a year ago. For the quarter, GAAP and non-GAAP gross margins were 74.8%\nand 74.9%, respectively. GAAP and non-GAAP earnings per diluted share were $2.70 and $2.68, respectively.\n“Our momentum is real. NVIDIA is an exceptional technology leader, powered by the relentless innovation of our people,''\nsaid Colette Kress, interim CEO and executive vice president and chief financial officer of NVIDIA. “Vera Rubin is off to an\nexplosive start, our roadmap is on track and our ambition has never been greater.''\nIn September 2026, NVIDIA's Board of Directors approved an increase of $150 billion to the company's share repurchase\nauthorization, without expiration. During the third quarter of fiscal 2027, NVIDIA returned $28.1 billion to shareholders in the\nform of shares repurchased and cash dividends. As of the end of the third quarter, the company had approximately $227.3\nbillion remaining under its share repurchase authorization.\nNVIDIA will pay its next quarterly cash dividend of $0.25 per share on December 23, 2026, to all shareholders of record on\nDecember 2, 2026.\nQ3 Fiscal 2027 Summary\nGAAP\n($ in billions, except earnings per share) Q3 FY27 Q2 FY27 Q3 FY26 Q/Q* Y/Y*\nRevenue $115.8 $96.2 $57.0 20 % 103 %\nGross margin 74.8 % 75.0 % 73.4 % (0.2) pts 1.4 pts\nOperating expenses $9.2 $8.4 $5.8 9 % 57 %\nOperating income $77.5 $63.7 $36.0 22 % 115 %\nNet income $65.3 $59.7 $31.9 9 % 105 %\nDiluted earnings per share $2.70 $2.46 $1.30 10 % 108 %\n*Q/Q and Y/Y calculated based on $ in millions\nNon-GAAP\n($ in billions, except earnings per share) Q3 FY27 Q2 FY27 Q3 FY26 Q/Q* Y/Y*\nRevenue $115.8 $96.2 $57.0 20 % 103 %\nGross margin 74.9 % 75.0 % 73.5 % (0.1) pts 1.4 pts\nOperating expenses $8.8 $8.2 $5.8 7 % 52 %\nOperating income $77.9 $64.0 $36.1 22 % 116 %\nNet income $64.9 $54.0 $31.0 20 % 109 %\nDiluted earnings per share $2.68 $2.22 $1.27 21 % 111 %\n*Q/Q and Y/Y calculated based on $ in millions\nOutlook\nNVIDIA's outlook for the fourth quarter of fiscal 2027, which includes an additional week, is as follows:\nRevenue is expected to be $130.0 billion, plus or minus 3%. NVIDIA is not assuming any Data Center compute",
+      "method": "pdfplumber",
+      "needs_review": true
+    },
+    {
+      "page": 2,
+      "heading": "revenue from China in its outlook.",
+      "topics": [],
+      "synopsis": "revenue from China in its outlook.",
+      "text": "revenue from China in its outlook.\nGAAP and non-GAAP gross margins are expected to be between 71.0% and 72.0%.\nGAAP and non-GAAP operating expenses are expected to be approximately $11.0 billion and $10.7 billion,\nrespectively.\nFor the full year fiscal 2027, NVIDIA expects GAAP and non-GAAP tax rates to be between 16.0% and 18.0%,\nexcluding any discrete items and material changes to NVIDIA's tax environment.\nHighlights\nData Center\nThird-quarter revenue was $107.6 billion, up 21% from the previous quarter and up 110% from a year ago.\nRamped production and began shipping NVIDIA Vera Rubin NVL72 -- the fastest product ramp in the company's\nhistory -- with racks running at partners including CoreWeave, Google Cloud, Microsoft Azure, Oracle Cloud\nInfrastructure and Nebius, and coming online soon at SpaceXSI.\nExpanded the Vera Rubin cloud ecosystem, announcing general availability of Vera Rubin NVL72 systems and Vera\nCPUs on Oracle Cloud Infrastructure, general availability of Google Cloud's Vera Rubin-powered A5X instances and\nthe continued buildout of SpaceXSI's infrastructure.\nAnnounced Vera Rubin open architecture advances to help the industry scale faster, and revealed that Cisco, Google,\nMeta, Microsoft and Visionbay are joining many technology leaders advancing infrastructure for Vera Rubin.\nRevealed that leading AI natives, cloud providers and neoclouds, including CoreWeave, Meta, Nebius, Nscale, OpenAI\nand Verda, are building with NVIDIA Vera CPUs to support the growing computing needs of businesses and\ndevelopers, joining AWS, Oracle Cloud Infrastructure and SpaceXSI.\nExpanded Anthropic's access to NVIDIA Grace Blackwell and Vera Rubin capacity through cloud providers, and\ncontinued to collaborate on design and engineering to optimize future NVIDIA architectures for Anthropic's workloads.\nAnnounced the NVIDIA Vera CPU rack-scale platform for high-performance computing -- combining NVIDIA's first fully\ncustom data center CPU with the gold standard for HPC networking to drive extreme efficiency and throughput for\nscientific modeling, simulation and agentic science.\nIntroduced NVIDIA Rubin HPC, a new GPU in the Vera Rubin platform designed to accelerate simulation and data\nprocessing for science, engineering and analytics workflows.\nExpanded collaboration with Meta on AI agent Muse and its family of models, with Meta planning expanded\ndeployment of Vera Rubin, Vera CPUs, NVIDIA Spectrum-X™ networking and NVIDIA BlueField®-4 to scale training,\ninference and agents.\nIntroduced DSX POD, a reference design for complete Vera Rubin AI factories built by partners inside modular\ncontainers, integrated and validated before delivery to accelerate infrastructure deployment.\nAnnounced European ecosystem adoption of NVIDIA DSX™ to reduce AI factory power requirements and enable\nnear-zero facility cooling water consumption.\nAnnounced that NVIDIA swept every MLPerf Training and Endpoints benchmark, and Vera Rubin NVL72\ndemonstrated leading inference performance in its MLPerf Inference preview debut.\nLaunched NVIDIA Open Agent Safety Platform and introduced the NVIDIA OpenShell Reference Architecture,\ncombining open source OpenShell software, Vera Rubin for model inference, Vera CPUs for agent execution and\nBlueField-4 DPUs running NVIDIA Sentry to independently monitor agent behavior and enforce security policies in\nsilicon.\nAnnounced an agreement to acquire Hugging Face to scale its platform and make intelligence more open, capable and\naccessible.\nAnnounced plans with global supply chain partners, including Amkor Technology, IBIDEN, King Yuan Electronics,\nSamsung Electro-Mechanics, Siliconware Precision Industries and Unimicron Technology Corporation, to scale critical\nmanufacturing capabilities to meet demand for NVIDIA infrastructure.\nDeepened partnership with MediaTek across cloud infrastructure, local computing and automotive, extending NVIDIA's\nrack-scale platform to custom XPUs through NVIDIA NVLink Fusion™.\nAnnounced plans with Cisco for USFP, a new optical-module form factor designed to increase bandwidth density and\npower efficiency for next-generation AI factory networks.\nAnnounced collaboration with Australia's data center ecosystem on infrastructure supporting a planned buildout of up",
+      "method": "pdfplumber",
+      "needs_review": true
+    },
+    {
+      "page": 3,
+      "heading": "Edge Computing",
+      "topics": [],
+      "synopsis": "to 2 gigawatts by 2027 for NVIDIA DSX AI factories.",
+      "text": "to 2 gigawatts by 2027 for NVIDIA DSX AI factories.\nIntroduced NVIDIA Nemotron for Science to help researchers build specialized agents for scientific discovery, and\ncollaborated with global healthcare and life sciences organizations to advance protein design, accelerate drug\ndiscovery and expand precision patient care.\nPartnered with Palantir to bring sovereign AI intelligence and NVIDIA Nemotron™ open models to critical supply\nchains.\nPartnered with Firebird to scale the company's total potential AI infrastructure capacity.\nExpanded the open source NVIDIA CUDA-Q™ platform with CUDA-Q Logical for fault-tolerant quantum computing\ndevelopment, and ran a record simulation of a fault-tolerant quantum processor on JUPITER at the Jülich\nSupercomputing Centre.\nEdge Computing\nThird-quarter Edge Computing revenue was $8.2 billion, up 14% from the previous quarter and up 42% from a year\nago.\nReinvented Windows PCs with NVIDIA RTX Spark™ laptops, now shipping from ASUS, Dell, HP, Lenovo, Microsoft\nSurface and MSI.\nLaunched NVIDIA DLSS 5 in NBA 2K27 and Hogwarts Legacy, bringing AI-powered, photorealistic lighting and\nmaterials to GeForce RTX 50 Series GPUs, GeForce NOW and RTX Spark, and coming soon to Where Winds Meet.\nExpanded the NVIDIA local AI lineup with a new NVIDIA DGX Spark™ 64GB model, bringing near-frontier AI\ncapabilities to desktops at a more accessible price point, and accelerated leading AI models from NVIDIA Nemotron,\nBlack Forest Labs, Liquid AI and Qwen for running AI agents locally, with expanded support for Hermes, OpenClaw\nand Perplexity.\nIntroduced new NVIDIA Alpamayo™ development tools and the NVIDIA Halos™ SAFE framework to help developers\nbuild and evaluate autonomous-driving systems.\nExpanded partnerships with Mercedes-Benz and Volvo Cars to advance safe automated driving.\nAnnounced European mobility leaders -- including Bolt with Lucid, Mercedes-Benz, Volkswagen Commercial Vehicles\nand Einride -- are showcasing NVIDIA Hyperion™ use cases for automated vehicles and future robotaxi fleets.\nAdvanced the NVIDIA Isaac™ robotics platform with new development tools, datasets and runtime, alongside Agile\nRobots' introduction of a reference humanoid powered by NVIDIA Jetson Thor™ and built on Isaac GR00T.\nExpanded NVIDIA Cosmos™ with tools to train, evaluate and deploy world models for robotics, autonomous vehicles\nand industrial applications.\nAdvanced AI-RAN with Nokia and global telecom operators, including T-Mobile's first AI-RAN call on a commercial\nnetwork, bringing NVIDIA accelerated computing deeper into wireless networks.\nCFO Commentary\nCommentary on the quarter by Colette Kress, NVIDIA's interim CEO and executive vice president and chief financial officer,\nis available at https://investor.nvidia.com.\nConference Call and Webcast Information\nNVIDIA will conduct a conference call with analysts and investors to discuss its third quarter fiscal 2027 financial results and\ncurrent financial prospects today at 2 p.m. Pacific time (5 p.m. Eastern time). A live webcast (listen-only mode) of the\nconference call will be accessible at NVIDIA's investor relations website, https://investor.nvidia.com. The webcast will be\nrecorded and available for replay until NVIDIA's conference call to discuss its financial results for its fourth quarter and full\nfiscal 2027.\nNon-GAAP Measures\nTo supplement NVIDIA's condensed consolidated financial statements presented in accordance with GAAP, the company\nuses non-GAAP measures of certain components of financial performance. These non-GAAP measures include non-GAAP\ngross profit, non-GAAP gross margin, non-GAAP operating expenses, non-GAAP operating income, non-GAAP other\nincome (expense), net, non-GAAP net income, non-GAAP net income, or earnings, per diluted share, and free cash flow. For\nNVIDIA's investors to be better able to compare its current results with those of previous periods, the company has shown a\nreconciliation of GAAP to non-GAAP financial measures. These reconciliations adjust the related GAAP financial measures\nto exclude acquisition-related and other costs, other, legal settlement costs, gains/losses from equity securities, net, certain\nother income and expense, and the associated tax impact of these items where applicable. Beginning in the first quarter of\nfiscal 2027, NVIDIA's non-GAAP financial measures no longer exclude stock-based compensation expense. The historical",
+      "method": "pdfplumber",
+      "needs_review": true
+    },
+    {
+      "page": 4,
+      "heading": "NVIDIA CORPORATION",
+      "topics": [],
+      "synopsis": "non-GAAP financial information presented has been updated to include stock-based compensation expense. Fr…",
+      "text": "non-GAAP financial information presented has been updated to include stock-based compensation expense. Free cash flow\nis calculated as GAAP net cash provided by operating activities less both purchases related to property and equipment and\nintangible assets and principal payments on property and equipment and intangible assets. NVIDIA believes the\npresentation of its non-GAAP financial measures enhances the users' overall understanding of the company's historical\nfinancial performance. The presentation of the company's non-GAAP financial measures is not meant to be considered in\nisolation or as a substitute for the company's financial results prepared in accordance with GAAP, and the company's non-\nGAAP measures may be different from non-GAAP measures used by other companies.\nNVIDIA CORPORATION\nCONDENSED CONSOLIDATED STATEMENTS OF INCOME\n(In millions, except per share data)\n(Unaudited)\nThree Months Ended Nine Months Ended\nOctober 25, October 26, October 25, October 26,\n2026 2025 2026 2025\nRevenue $ 115,844 $ 57,006 $ 293,681 $ 147,811\nCost of revenue 29,168 15,157 73,705 45,441\nGross profit 86,676 41,849 219,976 102,370\nOperating expenses\nResearch and development 7,454 4,705 20,829 12,985\nSales, general and administrative 1,702 1,134 4,356 3,297\nTotal operating expenses 9,156 5,839 25,185 16,282\nOperating income 77,520 36,010 194,791 86,088\nOther income, net 1,497 1,926 25,636 4,964\nIncome before income tax 79,017 37,936 220,427 91,052\nIncome tax expense 13,730 6,026 37,130 13,945\nNet income $ 65,287 $ 31,910 $ 183,297 $ 77,107\nNet income per share:\nBasic $ 2.71 $ 1.31 $ 7.58 $ 3.16\nDiluted $ 2.70 $ 1.30 $ 7.55 $ 3.14\nWeighted average shares used in per share\ncomputation:\nBasic 24,106 24,327 24,194 24,378\nDiluted 24,186 24,483 24,287 24,542\nNVIDIA CORPORATION\nCONDENSED CONSOLIDATED BALANCE SHEETS",
+      "method": "pdfplumber",
+      "needs_review": true
+    },
+    {
+      "page": 5,
+      "heading": "(In millions)",
+      "topics": [],
+      "synopsis": "(In millions)",
+      "text": "(In millions)\n(Unaudited)\nOctober 25, January 25,\n2026 2026\nASSETS\nCurrent assets:\nCash and cash equivalents $ 29,089 $ 10,605\nMarketable debt securities 24,423 39,065\nMarketable equity securities 44,219 12,886\nAccounts receivable, net 81,033 38,466\nInventories 39,724 21,403\nPrepaid expenses and other current assets 3,506 3,180\nTotal current assets 221,994 125,605\nProperty and equipment, net 19,227 10,383\nOperating lease assets 6,383 2,867\nGoodwill 26,451 20,832\nIntangible assets, net 4,056 3,306\nDeferred income tax assets 11,383 13,258\nNon-marketable securities 65,528 22,251\nOther assets 17,166 8,301\nTotal assets $ 372,188 $ 206,803\nLIABILITIES AND SHAREHOLDERS' EQUITY\nCurrent liabilities:\nAccounts payable $ 21,074 $ 9,812\nAccrued and other current liabilities 33,287 21,352\nShort-term debt - 999\nTotal current liabilities 54,361 32,163\nLong-term debt 32,371 7,469\nLong-term operating lease liabilities 5,777 2,572\nOther long-term liabilities 13,013 7,306\nTotal liabilities 105,522 49,510\nShareholders' equity 266,666 157,293",
+      "method": "pdfplumber",
+      "needs_review": true
+    },
+    {
+      "page": 6,
+      "heading": "NVIDIA CORPORATION",
+      "topics": [],
+      "synopsis": "Total liabilities and shareholders' equity $ 372,188 $ 206,803",
+      "text": "Total liabilities and shareholders' equity $ 372,188 $ 206,803\nNVIDIA CORPORATION\nCONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS\n(In millions)\n(Unaudited)\nThree Months Ended Nine Months Ended\nOctober 25, October 26, October 25, October 26,\n2026 2025 2026 2025\nCash flows from operating activities:\nNet income $ 65,287 $ 31,910 $ 183,297 $ 77,107\nAdjustments to reconcile net income to net cash\nprovided by operating activities:\nStock-based compensation expense 2,088 1,655 6,042 4,753\nDepreciation and amortization 1,254 752 3,378 2,031\nDeferred income taxes 676 124 1,658 (2,035)\nLosses from derivatives, net 492 - 829 -\nGains from equity securities, net (1,767) (1,354) (25,474) (3,426)\nOther (183) (80) (298) (276)\nChanges in operating assets and liabilities, net of\nacquisitions:\nAccounts receivable (18,052) (5,583) (42,642) (10,325)\nInventories (8,148) (4,823) (18,352) (9,703)\nPrepaid expenses and other assets (1,366) (89) (7,846) 857\nAccounts payable 4,424 (223) 8,550 2,032\nAccrued and other current liabilities 1,651 1,129 9,666 4,204\nOther long-term liabilities 1,897 332 3,867 1,311\nNet cash provided by operating activities 48,253 23,750 122,675 66,530\nCash flows from investing activities:\nProceeds from sales and maturities of debt securities 21,258 2,728 47,821 9,467\nProceeds from sales of equity securities 2,253 2 9,493 72\nPurchases of equity securities (15,696) (3,706) (58,100) (4,952)\nPurchases of debt securities (11,414) (5,718) (33,191) (19,826)\nPurchases related to property and equipment and\nintangible assets (4,422) (1,637) (8,856) (4,758)\nAcquisitions, net of cash acquired and other (2,718) (694) (3,031) (1,370)\nNet cash used in investing activities (10,739) (9,025) (45,864) (21,367)",
+      "method": "pdfplumber",
+      "needs_review": true
+    },
+    {
+      "page": 7,
+      "heading": "Dividends paid",
+      "topics": [],
+      "synopsis": "Payments related to repurchases of common stock (22,122) (12,456) (61,166) (36,271)",
+      "text": "Cash flows from financing activities:\nProceeds related to issuance of debt, net of costs - - 24,896 -\nProceeds related to employee stock plans 279 274 795 643\nPayments related to repurchases of common stock (22,122) (12,456) (61,166) (36,271)\nDividends paid\n(6,026) (243) (12,316) (732)\n(1,707) (2,429) (6,238) (5,809)\nPayments related to employee stock plan taxes\nGroq, Inc. - - (2,944) -\nRepayment of debt (1,000) - (1,000) -\nPrincipal payments on property and equipment and\nintangible assets (54) (24) (147) (97)\nOther (238) - (207) -\nNet cash used in financing activities (30,868) (14,878) (58,327) (42,266)\nChange in cash and cash equivalents 6,646 (153) 18,484 2,897\nCash and cash equivalents at beginning of period 22,443 11,639 10,605 8,589\nCash and cash equivalents at end of period $ 29,089 $ 11,486 $ 29,089 $ 11,486\nNVIDIA CORPORATION\nRECONCILIATION OF GAAP TO NON-GAAP FINANCIAL MEASURES\n($ in millions, except per share data)\n(Unaudited)\nThree Months Ended Nine Months Ended\nOctober 25, July 26, October 26, October 25, October 26,\n2026 2026 2025 2026 2025\nGAAP cost of revenue $ 29,168 $ 24,079 $ 15,157 $ 73,705 $ 45,441\nGAAP gross profit $ 86,676 $ 72,142 $ 41,849 $ 219,976 $ 102,370\nGAAP gross margin 74.8% 75.0% 73.4% 74.9% 69.3%\nAcquisition-related and other costs\n(A) 47 46 48 140 219\nOther 1 - - 29 4\nNon-GAAP cost of revenue $ 29,120 $ 24,033 $ 15,109 $ 73,536 $ 45,218\nNon-GAAP gross profit $ 86,724 $ 72,188 $ 41,897 $ 220,145 $ 102,593\nNon-GAAP gross margin* 74.9% 75.0% 73.5% 75.0% 69.4%\nGAAP operating expenses $ 9,156 $ 8,408 $ 5,839 $ 25,185 $ 16,282\nAcquisition-related and other costs\n(A) (208) (176) (39) (556) (113)\nLegal settlement costs (107) - - (107) (15)\nNon-GAAP operating expenses\n$ 8,841 $ 8,232 $ 5,800 $ 24,522 $ 16,154",
+      "method": "pdfplumber",
+      "needs_review": true
+    },
+    {
+      "page": 8,
+      "heading": "GAAP operating income",
+      "topics": [],
+      "synopsis": "and 2027, respectively. For all quarters presented above, the impact was insignificant.",
+      "text": "GAAP operating income\n$ 77,520 $ 63,734 $ 36,010 $ 194,791 $ 86,088\nTotal impact of non-GAAP\nadjustments to operating income 363 222 87 832 351\nNon-GAAP operating income* $ 77,883 $ 63,956 $ 36,097 $ 195,623 $ 86,439\nGAAP other income, net $ 1,497 $ 7,773 $ 1,926 $ 25,636 $ 4,964\nGains from equity securities, net (1,767) (7,771) (1,354) (25,474) (3,426)\nOther (B) 523 298 1 848 3\nNon-GAAP other income, net $ 253 $ 300 $ 573 $ 1,010 $ 1,541\nGAAP net income $ 65,287 $ 59,688 $ 31,910 $ 183,297 $ 77,107\nTotal pre-tax impact of non-GAAP\nadjustments (881) (7,251) (1,266) (23,794) (3,072)\nIncome tax impact of non-GAAP\nadjustments 464 1,517 335 4,871 753\nTax expense from OBBBA** - - - - 48\nNon-GAAP net income* $ 64,870 $ 53,954 $ 30,979 $ 164,374 $ 74,836\nDiluted net income per share\nGAAP $ 2.70 $ 2.46 $ 1.30 $ 7.55 $ 3.14\nNon-GAAP* $ 2.68 $ 2.22 $ 1.27 $ 6.77 $ 3.05\nWeighted average shares used in\ndiluted net income per share\ncomputation 24,186 24,285 24,483 24,287 24,542\nGAAP net cash provided by\noperating activities $ 48,253 $ 24,077 $ 23,750 $ 122,675 $ 66,530\nPurchases related to property and\nequipment and intangible assets (4,422) (2,677) (1,637) (8,856) (4,758)\nPrincipal payments on property\nand equipment and intangible\nassets (54) (59) (24) (147) (97)\nFree cash flow $ 43,777 $ 21,341 $ 22,089 $ 113,672 $ 61,675\n*Includes H20 charges/(releases), net, which were $4.3 billion and insignificant for the first nine months of fiscal years 2026\nand 2027, respectively. For all quarters presented above, the impact was insignificant.\n**Tax expense included represents impact from OBBBA (One Big Beautiful Bill Act).\n(A) Acquisition-related and other costs are comprised of amortization of intangible assets, transaction costs, and certain\ncompensation charges and are included in the following line items:\nThree Months Ended Nine Months Ended\nOctober 25, July 26, October 26, October 25, October 26,\n2026 2026 2025 2026 2025\nCost of revenue $ 47 $ 46 $ 48 $ 140 $ 219",
+      "method": "pdfplumber",
+      "needs_review": true
+    },
+    {
+      "page": 9,
+      "heading": "NVIDIA CORPORATION",
+      "topics": [],
+      "synopsis": "interest expense related to accrued purchase consideration.",
+      "text": "Research and development $ 193 $ 170 $ 35 $ 529 $ 93\nSales, general and administrative $ 15 $ 6 $ 4 $ 27 $ 20\n(B) Comprised of impact related to equity derivatives, equity method investments, convertible debt, dividend income, and\ninterest expense related to accrued purchase consideration.\nNVIDIA CORPORATION\nRECONCILIATION OF GAAP TO NON-GAAP OUTLOOK\nQ4 FY27\nOutlook\n($ in billions)\n71.0% -\nGAAP gross margin\n72.0%\nImpact of acquisition-related costs and other costs -\n71.0% -\nNon-GAAP gross margin\n72.0%\nGAAP operating expenses $ 11.0\nAcquisition-related costs and other costs (0.3)\nNon-GAAP operating expenses $ 10.7\nAbout NVIDIA\nNVIDIA (NASDAQ: NVDA) is the world leader in AI and accelerated computing.\nCertain statements in this press release including, but not limited to, statements as to: the buildout of AI factories; NVIDIA’s\nstrategy and expectations regarding data center sites; expectations with respect to growth, performance and benefits of\nNVIDIA’s products, services and technologies, including Blackwell and Vera Rubin, NVIDIA’s roadmap and related trends\nand drivers; expectations with respect to supply and demand for NVIDIA’s products, services and technologies, including\nBlackwell and Vera Rubin, and related matters including inventory, production and distribution; expectations with respect to\nNVIDIA’s strategic commitments and their anticipated benefits; expectations with respect to NVIDIA’s third party\narrangements, including with its collaborators, partners and suppliers; expectations with respect to upcoming data center\nleases, including their commencement and reassignment; expectations regarding revenue under agreements with\nneoclouds; expectations with respect to NVIDIA’s investments and acquisitions, including NVIDIA’s pending acquisition of\nHugging Face; expectations with respect to NVIDIA’s financing arrangements; expectations with respect to technology\ndevelopments, and related trends and drivers; future NVIDIA cash dividends and stock repurchases or other returns to\nstockholders; NVIDIA’s financial and business outlook for the fourth quarter of fiscal 2027 and beyond; projected market\ngrowth and trends; expectations with respect to AI and related industries; expectations with respect to NVIDIA’s Form 10-Q\nfor the third quarter of fiscal 2027; expectations with respect to NVIDIA’s leadership transition and the search for a new chief\nexecutive officer and related matters; expectations with respect to the ongoing investigation by an independent committee of\nNVIDIA’s board of directors and related matters; expectations with respect to litigation, government and regulatory inquiries\nand other actions or proceedings and related matters; and other statements that are not historical facts are forward-looking\nstatements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities\nExchange Act of 1934, as amended, which are subject to the “safe harbor” created by those sections based on\nmanagement’s beliefs and assumptions and on information currently available to management and are subject to risks and",
+      "method": "pdfplumber",
+      "needs_review": false
+    },
+    {
+      "page": 10,
+      "heading": "Mylene Mangalindan",
+      "topics": [],
+      "synopsis": "uncertainties that could cause results to be materially different than expectations. Important factors th…",
+      "text": "uncertainties that could cause results to be materially different than expectations. Important factors that could cause actual\nresults to differ materially include: global economic and political conditions; NVIDIA’s reliance on third parties to\nmanufacture, assemble, package and test NVIDIA’s products; the impact of technological development and competition;\ndevelopment of new products and technologies or enhancements to NVIDIA’s existing products and technologies; market\nacceptance of NVIDIA’s products or NVIDIA’s partners’ products; design, manufacturing or software defects; changes in\nconsumer preferences or demands; changes in industry standards and interfaces; unexpected loss of performance of\nNVIDIA’s products or technologies when integrated into systems; NVIDIA’s ability to realize the potential benefits of business\ninvestments or acquisitions; changes in applicable laws and regulations; NVIDIA’s ability to successfully transition NVIDIA’s\nleadership, identify and integrate a new chief executive officer, and recruit and retain its employees, executives and senior\nleadership; the scope, timing and outcome of investigations, litigation and government and regulatory actions and\nproceedings, as well as other factors detailed from time to time in the most recent reports NVIDIA files with the Securities and\nExchange Commission, or SEC, including, but not limited to, its Annual Report on Form 10-K and Quarterly Reports on Form\n10-Q. Copies of reports filed with the SEC are posted on the company’s website and are available from NVIDIA without\ncharge. These forward-looking statements are not guarantees of future performance and speak only as of the date hereof,\nand, except as required by law, NVIDIA disclaims any obligation to update these forward-looking statements to reflect future\nevents or circumstances.\n© 2026 NVIDIA Corporation. All rights reserved. NVIDIA, the NVIDIA logo, NVIDIA DSX, BlueField, NVIDIA Spectrum-X,\nNVLink Fusion, CUDA-Q, NVIDIA Alpamayo, NVIDIA Halos, NVIDIA Hyperion, Cosmos, NVIDIA Isaac, RTX Spark, DGX\nSpark and Jetson Thor are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and/or other\ncountries. Other company and product names may be trademarks of the respective companies with which they are\nassociated. Features, pricing, availability and specifications are subject to change without notice.\nMylene Mangalindan\nCorporate Communications\nNVIDIA Corporation\npress@nvidia.com\nToshiya Hari\nInvestor Relations\nNVIDIA Corporation\nir@nvidia.com",
+      "method": "pdfplumber",
+      "needs_review": false
+    }
+  ]
+}

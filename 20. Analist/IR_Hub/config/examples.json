@@ -1,0 +1,176 @@
+{
+  "companies": [
+    {
+      "code": "7203",
+      "issuer_id": "JP7203",
+      "name": "トヨタ自動車株式会社",
+      "aliases": [
+        "トヨタ自動車",
+        "Toyota Motor Corporation"
+      ],
+      "industry": "輸送用機器",
+      "accounting": "IFRS",
+      "fiscal_end_month": 3,
+      "folder": "7203_トヨタ自動車",
+      "source": {
+        "type": "links",
+        "url": "https://global.toyota/jp/ir/financial-results/",
+        "include_regex": "/financial-results/20[0-9]{2}_[1-4]q_summary_jp[.]pdf$",
+        "metadata_regex": "/financial-results/(?P<end_year>20[0-9]{2})_(?P<q>[1-4])q_summary_jp[.]pdf$",
+        "category": "決算短信"
+      },
+      "isin": "JP3633400001",
+      "ir_url": "https://global.toyota/jp/ir/"
+    },
+    {
+      "code": "BRK-B",
+      "issuer_id": "US_BRK",
+      "name": "Berkshire Hathaway Inc.",
+      "aliases": [
+        "Berkshire Hathaway",
+        "BRK.A",
+        "BRK.B"
+      ],
+      "industry": "複合企業",
+      "accounting": "US GAAP",
+      "fiscal_end_month": 12,
+      "folder": "BRK-B_Berkshire_Hathaway",
+      "enabled": true,
+      "source": {
+        "type": "links",
+        "url": "https://www.berkshirehathaway.com/reports.html",
+        "adapter": "berkshire"
+      },
+      "initial_import": "all",
+      "isin": "US0846707026",
+      "ir_url": "https://www.berkshirehathaway.com/reports.html",
+      "cik": "0001067983"
+    },
+    {
+      "code": "005930",
+      "issuer_id": "KR005930",
+      "name": "Samsung Electronics Co., Ltd.",
+      "aliases": [
+        "Samsung Electronics",
+        "サムスン電子"
+      ],
+      "industry": "電気機器",
+      "accounting": "K-IFRS",
+      "fiscal_end_month": 12,
+      "folder": "005930_Samsung_Electronics",
+      "enabled": true,
+      "source": {
+        "type": "links",
+        "url": "https://www.samsung.com/global/ir/financial-information/audited-financial-statements/",
+        "allowed_hosts": [
+          "images.samsung.com"
+        ],
+        "include_regex": "/20[0-9]{2}_con_quarter0[1-4]_all(?:_new)?[.]pdf$",
+        "metadata_regex": "/(?P<end_year>20[0-9]{2})_con_quarter0(?P<q>[1-4])_all(?:_new)?[.]pdf$",
+        "category": "連結財務諸表",
+        "adapter": "samsung"
+      },
+      "isin": "KR7005930003",
+      "ir_url": "https://www.samsung.com/global/ir/"
+    },
+    {
+      "code": "NVDA",
+      "issuer_id": "USNVDA",
+      "name": "NVIDIA Corporation",
+      "aliases": [
+        "NVIDIA",
+        "エヌビディア"
+      ],
+      "industry": "半導体",
+      "accounting": "US GAAP",
+      "fiscal_end_month": 1,
+      "folder": "NVDA_NVIDIA",
+      "enabled": true,
+      "source": {
+        "type": "links",
+        "url": "https://nvidianews.nvidia.com/news?q=earnings",
+        "adapter": "nvidia"
+      },
+      "isin": "US67066G1040",
+      "ir_url": "https://investor.nvidia.com/",
+      "cik": "0001045810"
+    },
+    {
+      "code": "8750",
+      "issuer_id": "JP8750",
+      "industry": "保険業",
+      "accounting": "日本基準",
+      "name": "株式会社第一ライフグループ",
+      "aliases": [
+        "第一ライフグループ",
+        "第一生命ホールディングス",
+        "Daiichi Life Group"
+      ],
+      "folder": "8750_第一ライフグループ",
+      "fiscal_end_month": 3,
+      "enabled": true,
+      "source": {
+        "type": "daiichi",
+        "url": "https://www.daiichilife-group.com/investor/library/download/"
+      },
+      "categories": [
+        "決算短信",
+        "決算・経営説明会",
+        "決算電話会議",
+        "決算資料"
+      ],
+      "isin": "JP3476480003",
+      "ir_url": "https://www.daiichilife-group.com/investor/"
+    },
+    {
+      "code": "AAPL",
+      "issuer_id": "SEC0000320193",
+      "name": "Apple Inc.",
+      "folder": "AAPL_SEC0000320193",
+      "accounting": "US GAAP",
+      "fiscal_end_month": 9,
+      "industry": "Electronic Computers",
+      "enabled": true,
+      "source": {
+        "type": "sec",
+        "cik": "0000320193",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json"
+      },
+      "isin": "US0378331005",
+      "aliases": [],
+      "exchange": "US",
+      "sec_years": 3,
+      "website": "https://www.apple.com/",
+      "ir_url": "https://investor.apple.com/",
+      "ir_evidence": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+      "categories": [
+        "*"
+      ]
+    },
+    {
+      "code": "MSFT",
+      "issuer_id": "SEC0000789019",
+      "name": "MICROSOFT CORP",
+      "folder": "MSFT_SEC0000789019",
+      "accounting": "US GAAP",
+      "fiscal_end_month": 6,
+      "industry": "Services-Prepackaged Software",
+      "enabled": true,
+      "source": {
+        "type": "sec",
+        "cik": "0000789019",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json"
+      },
+      "isin": "US5949181045",
+      "aliases": [],
+      "exchange": "US",
+      "sec_years": 3,
+      "website": "https://www.microsoft.com/",
+      "ir_url": "https://www.microsoft.com/investor",
+      "ir_evidence": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "categories": [
+        "*"
+      ]
+    }
+  ]
+}

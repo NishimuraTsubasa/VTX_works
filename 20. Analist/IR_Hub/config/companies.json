@@ -1,0 +1,94 @@
+{
+  "companies": [
+    {
+      "code": "NVDA",
+      "issuer_id": "USNVDA",
+      "name": "NVIDIA Corporation",
+      "aliases": [
+        "NVIDIA",
+        "エヌビディア"
+      ],
+      "industry": "半導体",
+      "accounting": "US GAAP",
+      "fiscal_end_month": 1,
+      "folder": "NVDA_NVIDIA",
+      "enabled": true,
+      "source": {
+        "type": "links",
+        "url": "https://nvidianews.nvidia.com/news?q=earnings",
+        "adapter": "nvidia"
+      }
+    },
+    {
+      "code": "BRK-B",
+      "issuer_id": "US_BRK",
+      "name": "Berkshire Hathaway Inc.",
+      "aliases": [
+        "Berkshire Hathaway",
+        "BRK.A",
+        "BRK.B"
+      ],
+      "industry": "複合企業",
+      "accounting": "US GAAP",
+      "fiscal_end_month": 12,
+      "folder": "BRK-B_Berkshire_Hathaway",
+      "enabled": true,
+      "source": {
+        "type": "links",
+        "url": "https://www.berkshirehathaway.com/reports.html",
+        "adapter": "berkshire"
+      },
+      "initial_import": "all"
+    },
+    {
+      "code": "005930",
+      "issuer_id": "KR005930",
+      "name": "Samsung Electronics Co., Ltd.",
+      "aliases": [
+        "Samsung Electronics",
+        "サムスン電子"
+      ],
+      "industry": "電気機器",
+      "accounting": "K-IFRS",
+      "fiscal_end_month": 12,
+      "folder": "005930_Samsung_Electronics",
+      "enabled": true,
+      "source": {
+        "type": "links",
+        "url": "https://www.samsung.com/global/ir/financial-information/audited-financial-statements/",
+        "allowed_hosts": [
+          "images.samsung.com"
+        ],
+        "include_regex": "/20[0-9]{2}_con_quarter0[1-4]_all(?:_new)?[.]pdf$",
+        "metadata_regex": "/(?P<end_year>20[0-9]{2})_con_quarter0(?P<q>[1-4])_all(?:_new)?[.]pdf$",
+        "category": "連結財務諸表",
+        "adapter": "samsung"
+      }
+    },
+    {
+      "code": "8750",
+      "issuer_id": "JP8750",
+      "industry": "保険業",
+      "accounting": "日本基準",
+      "name": "株式会社第一ライフグループ",
+      "aliases": [
+        "第一ライフグループ",
+        "第一生命ホールディングス",
+        "Daiichi Life Group"
+      ],
+      "folder": "8750_第一ライフグループ",
+      "fiscal_end_month": 3,
+      "enabled": true,
+      "source": {
+        "type": "daiichi",
+        "url": "https://www.daiichilife-group.com/investor/library/download/"
+      },
+      "categories": [
+        "決算短信",
+        "決算・経営説明会",
+        "決算電話会議",
+        "決算資料"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2574 @@
+Samsung Electronics Co., Ltd.（005930）
+Samsung Electronics 2026 Q3 Consolidated Financial Statements
+決算期　2026年12月期
+公表日　2026-11-16
+原本　../../PDF/FY2026/Q3_連結財務諸表_Samsung Electronics Co., Ltd.pdf
+出典　https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter03_all.pdf
+ページ番号は原本PDFの先頭からの通し番号です。表の配置や数値は原本でご確認ください。
+
+===== PDF p.1 / 71 =====
+SAMSUNG ELECTRONICS CO., LTD. AND ITS SUBSIDIARIES
+Interim Consolidated Financial Statements
+September 30, 2026 and 2025
+(With Independent Auditors’ Review Report Thereon)
+
+===== PDF p.2 / 71 =====
+Contents
+Page
+Independent Auditors’ Review Report 1
+Interim Consolidated Statements of Financial Position 3
+Interim Consolidated Statements of Profit or Loss 6
+Interim Consolidated Statements of Comprehensive Income 7
+Interim Consolidated Statements of Changes in Equity 8
+Interim Consolidated Statements of Cash Flows 12
+Notes to the Interim Consolidated Financial Statements 14
+
+===== PDF p.3 / 71 =====
+152, Teheran-ro, Gangnam-gu, Seoul 06236
+(Yeoksam-dong, Gangnam Finance Center 27th Floor)
+Republic of Korea
+Independent Auditors’ Review Report
+Based on a report originally issued in Korean
+To the Board of Directors and Shareholders
+Samsung Electronics Co., Ltd.:
+Reviewed Financial Statements
+We have reviewed the accompanying interim consolidated financial statements of Samsung Electronics Co., Ltd. and its
+subsidiaries (“the Group”), expressed in Korean won which comprise the interim consolidated statement of financial
+position as of September 30, 2026, the interim consolidated statements of profit or loss and comprehensive income for
+the three-month and nine-month periods ended September 30, 2026 and 2025, interim consolidated statements of
+changes in equity and cash flows for the nine-month periods ended September 30, 2026 and 2025, and notes, including
+material accounting policies and other explanatory information.
+Management’s Responsibility for the Interim Consolidated Financial Statements
+Management is responsible for the preparation and fair presentation of these interim consolidated financial statements
+in accordance with Korean International Financial Reporting Standard No. 1034, Interim Financial Reporting, and for
+such internal control as management determines is necessary to enable the preparation of interim consolidated
+financial statements that are free from material misstatement, whether due to fraud or error.
+Auditors’ Responsibility
+Our responsibility is to issue a report on these interim consolidated financial statements based on our reviews.
+We conducted our reviews in accordance with the Review Standards for Quarterly and Semiannual Financial Statements
+established by the Securities and Futures Commission of the Republic of Korea. A review of interim financial information
+consists principally of making inquiries, primarily of persons responsible for financial and accounting matters, and
+applying analytical and other review procedures. A review is substantially less in scope than an audit conducted in
+accordance with Korean Standards on Auditing and consequently does not enable us to obtain assurance that we would
+become aware of all significant matters that might be identified in an audit. Accordingly, we do not express an audit
+opinion.
+Conclusion
+Based on our reviews, nothing has come to our attention that causes us to believe that the interim consolidated financial
+statements referred to above are not presented fairly, in all material respects, in accordance with Korean International
+Financial Reporting Standard No. 1034, Interim Financial Reporting.
+
+===== PDF p.4 / 71 =====
+Other matters
+We have audited the consolidated statement of financial position of the Group as of December 31, 2025, and the related
+consolidated statements of profit or loss, comprehensive income, changes in equity and cash flows for the year then
+ended, which are not accompanying this review report, in accordance with Korean Standards on Auditing, and our report
+thereon, dated February 12, 2026, expressed an unmodified opinion. The accompanying consolidated statement of
+financial position of the Group as of December 31, 2025, presented for comparative purposes, is not different from that
+audited by us in all material respects.
+The procedures and practices utilized in the Republic of Korea to review such interim consolidated financial statements
+may differ from those generally accepted and applied in other countries.
+The accompanying interim consolidated financial statements as of September 30, 2026 and December 31, 2025 and for
+the three-month and nine-month periods ended September 30, 2026 and 2025 have been translated into United States
+dollars solely for the convenience of the reader and such translation does not comply with Korean International Financial
+Reporting Standards. We have reviewed the translation and nothing came to our attention that causes us to believe that
+the interim consolidated financial statements expressed in Korean won have not been translated into dollars on the basis
+set forth in note 2.3 to the interim consolidated financial statements.
+Seoul, Korea
+November 13, 2026
+This report is effective as of November 13, 2026, the review report date. Certain subsequent events or
+circumstances, which may occur between the review report date and the time of reading this report, could have a
+material impact on the accompanying interim consolidated financial statements and notes thereto. Accordingly, the
+readers of the review report should understand that the above review report has not been updated to reflect the
+impact of such subsequent events or circumstances, if any.
+
+===== PDF p.5 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+INTERIM CONSOLIDATED STATEMENTS OF FINANCIAL POSITION
+(In millions of Korean won and in thousands of US dollars (Note 2.3))
+September 30, December 31, September 30, December 31,
+Notes 2026 2025 2026 2025
+KRW KRW USD USD
+Assets
+Current assets
+Cash and cash equivalents 3, 26 90,800,375 57,856,378 62,113,979 39,577,918
+Short-term financial instruments 3, 26 123,973,901 67,965,021 84,807,053 46,492,956
+Short-term financial assets at fair value
+3, 4, 26 48,606 25,715 33,250 17,591
+through profit or loss
+Trade receivables 3, 26 106,097,351 51,127,642 72,578,209 34,974,980
+Non-trade receivables 3, 26 9,764,853 7,481,327 6,679,861 5,117,765
+Prepaid expenses 3,986,022 3,627,172 2,726,725 2,481,246
+Inventories 5 71,995,171 52,636,828 49,249,868 36,007,371
+Other current assets 3, 26 7,779,952 6,964,529 5,322,046 4,764,238
+414,446,231 247,684,612 283,510,991 169,434,065
+Non-current assets
+Financial assets at fair value
+3, 4, 26 24,648,280 16,295,005 16,861,194 11,146,954
+through other comprehensive income
+Financial assets at fair value
+3, 4, 26 1,570,889 1,280,501 1,074,601 875,955
+through profit or loss
+Investments in associates and joint ventures 6 13,976,715 13,772,121 9,561,077 9,421,120
+Property, plant and equipment 7 234,009,261 215,304,784 160,079,143 147,283,938
+Intangible assets 8 27,067,043 29,480,565 18,515,802 20,166,824
+Net defined benefit assets 11 8,052,629 4,271,547 5,508,577 2,922,045
+Deferred income tax assets 11,189,554 18,840,559 7,654,459 12,888,296
+Other non-current assets 3, 26 56,881,279 20,012,416 38,910,881 13,689,930
+377,395,650 319,257,498 258,165,734 218,395,062
+Total assets 791,841,881 566,942,110 541,676,725 387,829,127
+The above interim consolidated statements of financial position should be read in conjunction with the accompanying notes.
+- 3 -
+
+===== PDF p.6 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+INTERIM CONSOLIDATED STATEMENTS OF FINANCIAL POSITION – (Continued)
+(In millions of Korean won and in thousands of US dollars (Note 2.3))
+September 30, December 31, September 30, December 31,
+Notes 2026 2025 2026 2025
+KRW KRW USD USD
+Liabilities and Equity
+Current liabilities
+Trade payables 3, 26 16,647,408 13,039,380 11,388,023 8,919,873
+Short-term borrowings 3, 9, 26 8,582,230 17,574,980 5,870,862 12,022,549
+Other payables 3, 26 32,803,844 21,365,657 22,440,186 14,615,644
+Advances received 14 2,744,666 1,933,598 1,877,549 1,322,720
+Withholdings 3, 26 1,065,509 1,001,885 728,885 685,361
+Accrued expenses 3, 14, 26 34,261,043 32,707,431 23,437,014 22,374,232
+Current income tax liabilities 24,387,753 7,037,174 16,682,975 4,813,932
+Current portion of long-term liabilities 3, 9, 10, 26 1,067,406 1,177,508 730,182 805,500
+Provisions 12 8,652,018 7,690,559 5,918,602 5,260,895
+Other current liabilities 3, 14, 26 3,555,172 2,883,176 2,431,993 1,972,299
+133,767,049 106,411,348 91,506,271 72,793,005
+Non-current liabilities
+Debentures 3, 10, 26 6,768 7,134 4,630 4,880
+Long-term borrowings 3, 9, 26 7,534,829 6,479,517 5,154,364 4,432,455
+Long-term other payables 3, 26 3,981,136 5,602,031 2,723,383 3,832,192
+Net defined benefit liabilities 11 532,296 558,520 364,129 382,068
+Deferred income tax liabilities 870,512 709,226 595,493 485,162
+Long-term provisions 12 3,565,814 2,900,411 2,439,273 1,984,089
+Other non-current liabilities 3, 14, 26 27,471,900 7,953,586 18,792,752 5,440,824
+43,963,255 24,210,425 30,074,024 16,561,670
+Total liabilities 177,730,304 130,621,773 121,580,295 89,354,675
+The above interim consolidated statements of financial position should be read in conjunction with the accompanying notes.
+- 4 -
+
+===== PDF p.7 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+INTERIM CONSOLIDATED STATEMENTS OF FINANCIAL POSITION – (Continued)
+(In millions of Korean won and in thousands of US dollars (Note 2.3))
+September 30, December 31, September 30, December 31,
+Notes 2026 2025 2026 2025
+KRW KRW USD USD
+Equity attributable to owners of
+the parent company
+Preference shares 15 119,467 119,467 81,724 81,724
+Ordinary shares 15 778,047 778,047 532,240 532,240
+Share premium 4,403,893 4,403,893 3,012,579 3,012,579
+Retained earnings 16 581,883,670 402,135,600 398,050,227 275,089,636
+Other components of equity 17 18,258,907 16,876,248 12,490,404 11,544,566
+605,443,984 424,313,255 414,167,174 290,260,745
+Non-controlling interests 8,667,593 12,007,082 5,929,256 8,213,707
+Total equity 614,111,577 436,320,337 420,096,430 298,474,452
+Total liabilities and equity 791,841,881 566,942,110 541,676,725 387,829,127
+The above interim consolidated statements of financial position should be read in conjunction with the accompanying notes.
+- 5 -
+
+===== PDF p.8 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+INTERIM CONSOLIDATED STATEMENTS OF PROFIT OR LOSS
+(In millions of Korean won and in thousands of US dollars (Note 2.3))
+For the three-month periods ended September 30, For the nine-month periods ended September 30,
+Notes 2026 2025 2026 2025 2026 2025 2026 2025
+KRW KRW USD USD KRW KRW USD USD
+Revenue 27 195,253,209 86,061,747 133,567,220 58,872,417 500,626,123 239,768,567 342,464,228 164,018,922
+Cost of sales 18 59,989,357 52,569,620 41,037,029 35,961,396 164,148,387 152,649,117 112,289,287 104,422,961
+Gross profit 135,263,852 33,492,127 92,530,191 22,911,021 336,477,736 87,119,450 230,174,941 59,595,961
+Selling and administrative expenses 18, 19 27,823,370 21,326,065 19,033,184 14,588,560 82,312,045 63,592,059 56,307,351 43,501,536
+Operating profit 27 107,440,482 12,166,062 73,497,007 8,322,461 254,165,691 23,527,391 173,867,590 16,094,425
+Other non-operating income 20 504,892 243,439 345,382 166,530 1,421,266 1,652,494 972,248 1,130,425
+Other non-operating expense 20 255,829 338,880 175,005 231,818 1,092,919 863,487 747,635 590,687
+Share of net profit of associates and joint ventures 6 358,117 280,488 244,978 191,874 841,959 558,359 575,960 381,958
+Financial income 21 4,594,021 2,903,929 3,142,640 1,986,496 19,069,385 11,220,665 13,044,829 7,675,741
+Financial expense 21 14,109,461 1,709,475 9,651,885 1,169,404 22,604,921 7,642,154 15,463,390 5,227,782
+Profit before income tax 98,532,222 13,545,563 67,403,117 9,266,139 251,800,461 28,453,268 172,249,602 19,464,080
+Income tax expense 22 23,396,084 1,319,816 16,004,602 902,849 57,814,590 2,888,208 39,549,332 1,975,742
+Profit for the period 75,136,138 12,225,747 51,398,515 8,363,290 193,985,871 25,565,060 132,700,270 17,488,338
+Profit (loss) attributable to:
+Owners of the parent company 75,208,134 12,006,461 51,447,766 8,213,282 193,578,792 24,968,902 132,421,798 17,080,523
+Non-controlling interests (71,996) 219,286 (49,251) 150,008 407,079 596,158 278,472 407,815
+Earnings per share
+23
+(in Korean won and in US dollars)
+- Basic 11,462 1,802 7.84 1.23 29,381 3,724 20.10 2.55
+- Diluted 11,260 1,801 7.70 1.23 29,012 3,723 19.85 2.55
+The above interim consolidated statements of profit or loss should be read in conjunction with the accompanying notes.
+- 6 -
+
+===== PDF p.9 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+INTERIM CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME
+(In millions of Korean won and in thousands of US dollars (Note 2.3))
+For the three-month periods ended September 30, For the nine-month periods ended September 30,
+Notes 2026 2025 2026 2025 2026 2025 2026 2025
+KRW KRW USD USD KRW KRW USD USD
+Profit for the period 75,136,138 12,225,747 51,398,515 8,363,290 193,985,871 25,565,060 132,700,270 17,488,338
+Other comprehensive income (loss)
+Items that will not be reclassified subsequently to
+profit or loss:
+Gain (loss) on valuation of financial assets at fair value
+17 (9,811,550) 3,043,521 (6,711,805) 2,081,987 4,539,684 3,708,237 3,105,470 2,536,700
+through other comprehensive income, net of tax
+Share of other comprehensive income (loss) of
+17 (318,455) 51,024 (217,846) 34,904 (239,413) 95,299 (163,776) 65,191
+associates and joint ventures, net of tax
+Remeasurement of net defined benefit liabilities
+17 (96,933) (67,043) (66,309) (45,862) (426,423) (134,693) (291,704) (92,140)
+(assets), net of tax
+Items that may be reclassified subsequently to
+profit or loss:
+Share of other comprehensive income (loss) of
+17 (480,043) 107,819 (328,384) 73,756 (274,814) (94,829) (187,993) (64,870)
+associates and joint ventures, net of tax
+Foreign currency translation differences for
+17 (22,528,499) 4,800,368 (15,411,112) 3,283,797 (9,873,198) (2,972,973) (6,753,976) (2,033,727)
+foreign operations, net of tax
+Gain (loss) on valuation of cash flow hedge derivatives 17 616,239 9,975 421,553 6,824 651,028 (13,444) 445,350 (9,197)
+Other comprehensive income (loss) for the period, net of tax (32,619,241) 7,945,664 (22,313,903) 5,435,406 (5,623,136) 587,597 (3,846,629) 401,957
+Total comprehensive income for the period 42,516,897 20,171,411 29,084,612 13,798,696 188,362,735 26,152,657 128,853,641 17,890,295
+Comprehensive income (loss) attributable to:
+Owners of the parent company 44,035,045 19,531,056 30,123,134 13,360,646 187,648,341 25,271,574 128,364,944 17,287,571
+Non-controlling interests (1,518,148) 640,355 (1,038,522) 438,050 714,394 881,083 488,697 602,724
+The above interim consolidated statements of comprehensive income should be read in conjunction with the accompanying notes.
+- 7 -
+
+===== PDF p.10 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+INTERIM CONSOLIDATED STATEMENTS OF CHANGES IN EQUITY
+(In millions of Korean won)
+Equity
+attributable
+Other to owners of Non-
+Preference Ordinary Share Retained components the parent controlling
+For the nine-month period ended September 30, 2026 Notes shares shares premium earnings of equity company interests Total
+Balance as of January 1, 2026 119,467 778,047 4,403,893 402,135,600 16,876,248 424,313,255 12,007,082 436,320,337
+Profit for the period - - - 193,578,792 - 193,578,792 407,079 193,985,871
+Gain on valuation of financial assets at fair value through
+17 - - - 178,045 4,030,450 4,208,495 331,189 4,539,684
+other comprehensive income, net of tax
+Share of other comprehensive income (loss) of associates and
+17 - - - - (515,818) (515,818) 1,591 (514,227)
+joint ventures, net of tax
+Foreign currency translation differences for foreign
+17 - - - - (9,807,136) (9,807,136) (66,062) (9,873,198)
+operations, net of tax
+Remeasurement of net defined benefit liabilities (assets),
+17 - - - - (426,140) (426,140) (283) (426,423)
+net of tax
+Gain on valuation of cash flow hedge derivatives 17 - - - - 610,148 610,148 40,880 651,028
+Total comprehensive income (loss) for the period - - - 193,756,837 (6,108,496) 187,648,341 714,394 188,362,735
+Dividends declared 16 - - - (8,662,695) - (8,662,695) (16,622) (8,679,317)
+Capital transactions under common control - - - - (385,506) (385,506) (4,037,911) (4,423,417)
+Changes in consolidated entities - - - - - - 650 650
+Purchase of treasury shares 15 - - - - (25,778,665) (25,778,665) - (25,778,665)
+Retirement of treasury shares 17 - - - (5,346,072) 5,346,072 - - -
+Share-based compensation - - - - 28,309,254 28,309,254 - 28,309,254
+Total transactions with owners - - - (14,008,767) 7,491,155 (6,517,612) (4,053,883) (10,571,495)
+Balance as of September 30, 2026 119,467 778,047 4,403,893 581,883,670 18,258,907 605,443,984 8,667,593 614,111,577
+The above interim consolidated statements of changes in equity should be read in conjunction with the accompanying notes.
+- 8 -
+
+===== PDF p.11 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+INTERIM CONSOLIDATED STATEMENTS OF CHANGES IN EQUITY – (Continued)
+(In thousands of US dollars (Note 2.3))
+Equity
+attributable
+Other to owners of Non-
+Preference Ordinary Share Retained components the parent controlling
+For the nine-month period ended September 30, 2026 Notes shares shares premium earnings of equity company interests Total
+Balance as of January 1, 2026 81,724 532,240 3,012,579 275,089,636 11,544,566 290,260,745 8,213,707 298,474,452
+Profit for the period - - - 132,421,798 - 132,421,798 278,472 132,700,270
+Gain on valuation of financial assets at fair value through
+17 - - - 121,796 2,757,117 2,878,913 226,557 3,105,470
+other comprehensive income, net of tax
+Share of other comprehensive income (loss) of associates and
+17 - - - - (352,857) (352,857) 1,088 (351,769)
+joint ventures, net of tax
+Foreign currency translation differences for foreign
+17 - - - - (6,708,785) (6,708,785) (45,191) (6,753,976)
+operations, net of tax
+Remeasurement of net defined benefit liabilities (assets),
+17 - - - - (291,510) (291,510) (194) (291,704)
+net of tax
+Gain on valuation of cash flow hedge derivatives 17 - - - - 417,385 417,385 27,965 445,350
+Total comprehensive income (loss) for the period - - - 132,543,594 (4,178,650) 128,364,944 488,697 128,853,641
+Dividends declared 16 - - - (5,925,906) - (5,925,906) (11,371) (5,937,277)
+Capital transactions under common control - - - - (263,714) (263,714) (2,762,221) (3,025,935)
+Changes in consolidated entities - - - - - - 444 444
+Purchase of treasury shares 15 - - - - (17,634,459) (17,634,459) - (17,634,459)
+Retirement of treasury shares 17 - - - (3,657,097) 3,657,097 - - -
+Share-based compensation - - - - 19,365,564 19,365,564 - 19,365,564
+Total transactions with owners - - - (9,583,003) 5,124,488 (4,458,515) (2,773,148) (7,231,663)
+Balance as of September 30, 2026 81,724 532,240 3,012,579 398,050,227 12,490,404 414,167,174 5,929,256 420,096,430
+The above interim consolidated statements of changes in equity should be read in conjunction with the accompanying notes.
+- 9 -
+
+===== PDF p.12 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+INTERIM CONSOLIDATED STATEMENTS OF CHANGES IN EQUITY – (Continued)
+(In millions of Korean won)
+Equity
+attributable
+Other to owners of Non-
+Preference Ordinary Share Retained components the parent controlling
+For the nine-month period ended September 30, 2025 Notes shares shares premium earnings of equity company interests Total
+Balance as of January 1, 2025 119,467 778,047 4,403,893 370,513,188 15,873,008 391,687,603 10,504,467 402,192,070
+Profit for the period - - - 24,968,902 - 24,968,902 596,158 25,565,060
+Gain on valuation of financial assets at fair value through
+17 - - - 201,604 3,140,919 3,342,523 365,714 3,708,237
+other comprehensive income, net of tax
+Share of other comprehensive income of associates and joint
+17 - - - - 129 129 341 470
+ventures, net of tax
+Foreign currency translation differences for
+17 - - - - (2,891,865) (2,891,865) (81,108) (2,972,973)
+foreign operations, net of tax
+Remeasurement of net defined benefit liabilities (assets),
+17 - - - - (134,671) (134,671) (22) (134,693)
+net of tax
+Loss on valuation of cash flow hedge derivatives 17 - - - - (13,444) (13,444) - (13,444)
+Total comprehensive income for the period - - - 25,170,506 101,068 25,271,574 881,083 26,152,657
+Dividends declared 16 - - - (7,355,384) - (7,355,384) (86,818) (7,442,202)
+Capital transactions under common control - - - - - - (2,384) (2,384)
+Changes in consolidated entities - - - - - - 204,002 204,002
+Purchase of treasury shares - - - - (8,149,295) (8,149,295) - (8,149,295)
+Retirement of treasury shares 15 - - - (3,049,040) 3,049,040 - - -
+Share-based compensation 17 - - - - 549,501 549,501 - 549,501
+Others - - - - (2,855) (2,855) - (2,855)
+Total transactions with owners - - - (10,404,424) (4,553,609) (14,958,033) 114,800 (14,843,233)
+Balance as of September 30, 2025 119,467 778,047 4,403,893 385,279,270 11,420,467 402,001,144 11,500,350 413,501,494
+The above interim consolidated statements of changes in equity should be read in conjunction with the accompanying notes.
+- 10 -
+
+===== PDF p.13 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+INTERIM CONSOLIDATED STATEMENTS OF CHANGES IN EQUITY – (Continued)
+(In thousands of US dollars (Note 2.3))
+Equity
+attributable
+Other to owners of Non-
+Preference Ordinary Share Retained components the parent controlling
+For the nine-month period ended September 30, 2025 Notes shares shares premium earnings of equity company interests Total
+Balance as of January 1, 2025 81,724 532,240 3,012,579 253,457,635 10,858,278 267,942,456 7,185,810 275,128,266
+Profit for the period - - - 17,080,523 - 17,080,523 407,815 17,488,338
+Gain on valuation of financial assets at fair value through
+17 - - - 137,911 2,148,614 2,286,525 250,175 2,536,700
+other comprehensive income, net of tax
+Share of other comprehensive income of associates and joint
+17 - - - - 88 88 233 321
+ventures, net of tax
+Foreign currency translation differences for
+17 - - - - (1,978,243) (1,978,243) (55,484) (2,033,727)
+foreign operations, net of tax
+Remeasurement of net defined benefit liabilities (assets),
+17 - - - - (92,125) (92,125) (15) (92,140)
+net of tax
+Loss on valuation of cash flow hedge derivatives 17 - - - - (9,197) (9,197) - (9,197)
+Total comprehensive income for the period - - - 17,218,434 69,137 17,287,571 602,724 17,890,295
+Dividends declared 16 - - - (5,031,611) - (5,031,611) (59,390) (5,091,001)
+Capital transactions under common control - - - - - - (1,631) (1,631)
+Changes in consolidated entities - - - - - - 139,552 139,552
+Purchase of treasury shares - - - - (5,574,703) (5,574,703) - (5,574,703)
+Retirement of treasury shares 15 - - - (2,085,762) 2,085,762 - - -
+Share-based compensation 17 - - - - 375,898 375,898 - 375,898
+Others - (1,953) (1,953) - (1,953)
+Total transactions with owners - - - (7,117,373) (3,114,996) (10,232,369) 78,531 (10,153,838)
+Balance as of September 30, 2025 81,724 532,240 3,012,579 263,558,696 7,812,419 274,997,658 7,867,065 282,864,723
+The above interim consolidated statements of changes in equity should be read in conjunction with the accompanying notes.
+- 11 -
+
+===== PDF p.14 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+INTERIM CONSOLIDATED STATEMENTS OF CASH FLOWS
+(In millions of Korean won and in thousands of US dollars (Note 2.3))
+For the nine-month periods ended September 30,
+Notes 2026 2025 2026 2025
+KRW KRW USD USD
+Operating activities
+Profit for the period 193,985,871 25,565,060 132,700,270 17,488,338
+Adjustments 24 125,996,900 37,921,850 86,190,930 25,941,269
+Changes in assets and liabilities arising from
+24 (60,185,085) (5,466,496) (41,170,921) (3,739,476)
+operating activities
+Cash generated from operations 259,797,686 58,020,414 177,720,279 39,690,131
+Interest received 4,755,626 3,580,269 3,253,190 2,449,161
+Interest paid (193,692) (344,050) (132,499) (235,355)
+Dividends received 281,256 223,938 192,399 153,190
+Income tax paid (20,698,760) (4,965,075) (14,159,439) (3,396,468)
+Net cash from operating activities 243,942,116 56,515,496 166,873,930 38,660,659
+Investing activities
+Net decrease (increase) in short-term
+(61,902,328) 6,306,471 (42,345,639) 4,314,079
+financial instruments
+Net decrease (increase) in short-term financial
+(22,891) 16,707 (15,659) 11,429
+assets at fair value through profit or loss
+Disposal of long-term financial instruments 4,541,598 698,743 3,106,779 477,990
+Acquisition of long-term financial instruments (39,264,160) (4,773,232) (26,859,506) (3,265,234)
+Disposal of financial assets at fair value
+319,365 758,278 218,469 518,717
+through other comprehensive income
+Acquisition of financial assets at fair value
+(2,892,426) (120,722) (1,978,627) (82,583)
+through other comprehensive income
+Disposal of financial assets at fair value
+25,631 136,022 17,533 93,049
+through profit or loss
+Acquisition of financial assets at fair value
+(167,323) (116,223) (114,461) (79,505)
+through profit or loss
+Disposal of investments in associates
+13,102 4,123 8,963 2,820
+and joint ventures
+Acquisition of investments in associates
+- (325,146) - (222,423)
+and joint ventures
+Disposal of property, plant and equipment 214,697 170,177 146,868 116,413
+Acquisition of property, plant and equipment (58,153,127) (37,640,726) (39,780,916) (25,748,960)
+Disposal of intangible assets 3,575 13,554 2,446 9,272
+Acquisition of intangible assets (2,474,519) (3,420,768) (1,692,749) (2,340,051)
+Receipt of government grants 1,598,039 1,667,835 1,093,173 1,140,919
+Cash inflow (outflow) from business combination 13,512 (627,650) 9,243 (429,358)
+Cash outflow due to business transfer (5,849) - (4,001) -
+Net cash outflow from other investing activities (1,366,608) (268,621) (934,858) (183,756)
+Net cash used in investing activities (159,519,712) (37,521,178) (109,122,942) (25,667,182)
+The above interim consolidated statements of cash flows should be read in conjunction with the accompanying notes.
+- 12 -
+
+===== PDF p.15 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+INTERIM CONSOLIDATED STATEMENTS OF CASH FLOWS – (Continued)
+(In millions of Korean won and in thousands of US dollars (Note 2.3))
+For the nine-month periods ended September 30,
+Notes 2026 2025 2026 2025
+KRW KRW USD USD
+Financing activities
+Net decrease in short-term borrowings (8,726,234) (3,341,647) (5,969,371) (2,285,927)
+Increase in long-term borrowings 1,300,505 2,003,746 889,639 1,370,706
+Repayment of debentures and long-term borrowings (1,030,631) (2,002,725) (705,026) (1,370,008)
+Dividends paid (8,678,680) (7,443,837) (5,936,841) (5,092,119)
+Purchase of treasury shares (25,778,665) (8,149,295) (17,634,459) (5,574,703)
+Net decrease in non-controlling interests (4,423,028) (2,385) (3,025,669) (1,632)
+Net cash used in financing activities (47,336,733) (18,936,143) (32,381,727) (12,953,683)
+Effect of foreign exchange rate changes (4,141,674) (364,271) (2,833,200) (249,187)
+Net increase (decrease) in cash and cash equivalents 32,943,997 (306,096) 22,536,061 (209,393)
+Cash and cash equivalents, beginning of the period 57,856,378 53,705,579 39,577,918 36,738,474
+Cash and cash equivalents, end of the period 90,800,375 53,399,483 62,113,979 36,529,081
+The above interim consolidated statements of cash flows should be read in conjunction with the accompanying notes.
+- 13 -
+
+===== PDF p.16 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS
+As of September 30, 2026 and December 31, 2025 and
+for the three-month and nine-month periods ended September 30, 2026 and 2025
+1. General Information
+1.1 Company Overview
+Samsung Electronics Co., Ltd. (“SEC”) was incorporated under the laws of the Republic of Korea in 1969 and listed its
+shares on the Korea Stock Exchange in 1975. SEC and its subsidiaries (collectively referred to as the “Company”) operate
+four business divisions: DX, DS, SDC and Harman. DX (Device eXperience) division comprises businesses for digital
+televisions, refrigerators, smartphones and communication systems. DS (Device Solutions) division comprises businesses
+for memory, foundry, and system Large Scale Integration (LSI). SDC includes display panels products. Harman division
+includes connected car systems, audio and visual products, enterprise automation solutions and connected services. SEC is
+domiciled in the Republic of Korea and is located in Suwon, the Republic of Korea.
+These consolidated financial statements have been prepared in accordance with Korean International Financial Reporting
+Standards (“Korean IFRS”) 1110, Consolidated Financial Statements. SEC, as the controlling company, consolidates its
+305 subsidiaries, including Samsung Display Co., Ltd. and Samsung Electronics America Inc. The Company also applies
+the equity method of accounting for its 35 associates and joint ventures, including Samsung Electro-Mechanics Co., Ltd.
+1.2 Consolidated Subsidiaries
+The consolidated subsidiaries as of September 30, 2026 are as follows:
+Percentage of
+Region Subsidiaries Business ownership (%)(*)
+Samsung Electronics America, Inc. (SEA) Sale of electronic devices 100.0
+Samsung International, Inc. (SII) Manufacture of electronic devices 100.0
+Samsung Mexicana S.A. de C.V (SAMEX) Manufacture of electronic devices 100.0
+Samsung Electronics Home Appliances America, LLC (SEHA) Manufacture of home appliances 100.0
+Samsung Research America, Inc. (SRA) Research and Development (R&D) 100.0
+Samsung Next LLC (SNX) Management of overseas subsidiaries 100.0
+Samsung Next Fund LLC (SNXF) Technology business, venture capital investments 100.0
+Samsung HME America, Inc. (formerly NeuroLogica Corp.) Manufacture and sale of medical equipment 100.0
+Samsung Lennox HVAC North America, LLC Sale of air conditioning products 50.1
+Joyent, Inc. Cloud services 100.0
+SmartThings, Inc. Smart home platforms 100.0
+TeleWorld Solutions, Inc. (TWS) Installation and optimization of network devices 100.0
+America Xealth Inc. Digital healthcare platform 100.0
+Samsung Semiconductor, Inc. (SSI) Sale of semiconductor and display panels 100.0
+Samsung Federal, Inc. (SFI) R&D 100.0
+Samsung Austin Semiconductor LLC. (SAS) Manufacture of semiconductors 100.0
+Samsung Oak Holdings, Inc. (SHI) Management of overseas subsidiaries 100.0
+SEMES America, Inc. Maintenance of semiconductor equipment 100.0
+Samsung Display America Holdings, Inc. (SDAH) Management of overseas subsidiaries 100.0
+Development and manufacture of display
+eMagin Corporation 100.0
+panels
+Samsung Electronics Canada, Inc. (SECA) Sale of electronic devices 100.0
+AdGear Technologies Inc. Digital advertising platforms 100.0
+Sonio Corporation Sale of software 100.0
+RAINBOW ROBOTICS USA Co., Ltd. Sale of robots 100.0
+(*) Ownership represents the Company’s ownership of the voting rights in each entity, including subsidiaries’ ownerships.
+- 14 -
+
+===== PDF p.17 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+Percentage of
+Region Subsidiaries Business ownership (%)(*)
+Samsung Eletronica da Amazonia Ltda. (SEDA) Manufacture and sale of electronic devices 100.0
+Samsung Electronics Mexico S.A. De C.V. (SEM) Sale of electronic devices 100.0
+Samsung Electronics Digital Appliance Mexico, SA de CV (SEDAM) Manufacture of home appliances 100.0
+Samsung Electronics Latinoamerica(Zona Libre), S. A. (SELA) Sale of electronic devices 100.0
+Samsung Electronics Latinoamerica Miami, Inc. (SEMI) Sale of electronic devices 100.0
+Samsung Electronica Colombia S.A. (SAMCOL) Sale of electronic devices 100.0
+Samsung Electronics Argentina S.A. (SEASA) Marketing and services 100.0
+Samsung Electronics Chile Limitada (SECH) Sale of electronic devices 100.0
+Samsung Electronics Peru S.A.C. (SEPR) Sale of electronic devices 100.0
+Samsung Electronics Venezuela, C.A. (SEVEN) Marketing and services 100.0
+Samsung Electronics Panama. S.A. (SEPA) Consulting 100.0
+SEMCO LLC Manufacture and sale of air conditioning products 100.0
+SEMCO Duct & Acoustical Products Inc. Manufacture and sale of air conditioning products 100.0
+Woods Air Movement Ltd. Manufacture and sale of air conditioning products 100.0
+Harman International Industries, Inc. Management of overseas subsidiaries 100.0
+Harman Becker Automotive Systems, Inc. Manufacture and sale of audio products and R&D 100.0
+Harman da Amazonia Industria Eletronica e Participacoes Ltda. Manufacture and sale of audio products 100.0
+Harman de Mexico, S. de R.L. de C.V. Manufacture of audio products 100.0
+Harman do Brasil Industria Eletronica e Participacoes Ltda. Sale of audio products and R&D 100.0
+America
+Harman International Industries Canada Ltd. Sale of audio products 100.0
+Harman International Mexico, S. de R.L. de C.V. Sale of audio products 100.0
+Harman KG Holding, LLC Management of overseas subsidiaries 100.0
+Harman Professional, Inc. Sale of audio products and R&D 100.0
+Roon Labs, LLC Sale of audio products 100.0
+Viper Holdings Corporation Management of overseas subsidiaries 100.0
+DEI Holdings, Inc. Management of overseas subsidiaries 100.0
+DEI Sales, Inc. Sale of audio products 100.0
+Sound United, LLC Sale of audio products 100.0
+Sound United Canada Inc. Sale of audio products 100.0
+Polk Audio, LLC Sale of audio products 100.0
+D&M Holdings U.S. Inc. Sale of audio products 100.0
+Boston Acoustics, Inc. Sale of audio products 100.0
+Denon Electronics (USA), LLC Sale of audio products 100.0
+Digital Networks North America Inc. Sale of audio products 100.0
+Definitive Technology, LLC Sale of audio products 100.0
+Equity International, LLC Sale of audio products 100.0
+Beijing Integrated Circuit Industry International Fund, L.P Venture capital investments 61.4
+China Materialia New Materials 2016 Limited Partnership Venture capital investments 99.0
+(*) Ownership represents the Company’s ownership of the voting rights in each entity, including subsidiaries’ ownerships.
+- 15 -
+
+===== PDF p.18 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+Percentage of
+Region Subsidiaries Business ownership (%)(*)
+Samsung Electronics (UK) Ltd. (SEUK) Sale of electronic devices 100.0
+Samsung Electronics Ltd. (SEL) Management of overseas subsidiaries 100.0
+Samsung Semiconductor Europe Limited (SSEL) Sale of semiconductor and display panels 100.0
+Samsung Electronics GmbH (SEG) Sale of electronic devices 100.0
+Samsung Electronics Holding GmbH (SEHG) Management of overseas subsidiaries 100.0
+Samsung Semiconductor Europe GmbH (SSEG) Sale of semiconductor and display panels 100.0
+Samsung Electronics France S.A.S (SEF) Sale of electronic devices 100.0
+Samsung Electronics Italia S.P.A. (SEI) Sale of electronic devices 100.0
+Samsung Electronics Iberia, S.A. (SESA) Sale of electronic devices 100.0
+Samsung Electronics Portuguesa, Unipessoal, Lda. (SEP) Sale of electronic devices 100.0
+Samsung Electronics Hungarian Private Co. Ltd. (SEH) Manufacture and sale of electronic devices 100.0
+Samsung Electronics Europe Logistics B.V. (SELS) Logistics 100.0
+Samsung Electronics Benelux B.V. (SEBN) Sale of electronic devices 100.0
+Samsung Electronics Europe Holding Cooperatief U.A. (SEEH) Management of overseas subsidiaries 100.0
+Samsung Electronics Nordic Aktiebolag (SENA) Sale of electronic devices 100.0
+Samsung Electronics Slovakia s.r.o (SESK) Manufacture of TV and monitors 100.0
+Samsung Electronics Polska, SP.Zo.o (SEPOL) Sale of electronic devices 100.0
+Samsung Electronics Poland Manufacturing SP.Zo.o (SEPM) Manufacture of home appliances 100.0
+Samsung Electronics Romania LLC (SEROM) Sale of electronic devices 100.0
+Samsung Electronics Austria GmbH (SEAG) Sale of electronic devices 100.0
+Europe/CIS Samsung Electronics Switzerland GmbH (SESG) Sale of electronic devices 100.0
+Samsung Electronics Czech and Slovak s.r.o. (SECZ) Sale of electronic devices 100.0
+Samsung Electronics Baltics SIA (SEB) Sale of electronic devices 100.0
+Samsung Electronics Greece S.M.S.A (SEGR) Sale of electronic devices 100.0
+Samsung Electronics Air Conditioner Europe B.V. (SEACE) Sale of air conditioning products 100.0
+Samsung Nanoradio Design Center (SNDC) R&D 100.0
+Samsung Denmark Research Center ApS (SDRC) R&D 100.0
+Samsung Cambridge Solution Centre Limited (SCSC) R&D 100.0
+SAMSUNG Zhilabs, S.L. Development and sale of network solutions 100.0
+FOODIENT LTD R&D 100.0
+Oxford Semantic Technologies Limited (OST) R&D 100.0
+Sonio SAS Sale of software and R&D 100.0
+Samsung Electronics Rus Company LLC (SERC) Sale of electronic devices 100.0
+Samsung Electronics Rus Kaluga LLC (SERK) Manufacture of TV 100.0
+Samsung Electronics Ukraine Company LLC (SEUC) Sale of electronic devices 100.0
+Samsung R&D Institute Ukraine (SRUKR) R&D 100.0
+Samsung Electronics Central Eurasia LLP (SECE) Sale of electronic devices 100.0
+Samsung R&D Institute Rus LLC (SRR) R&D 100.0
+Samsung Electronics Caucasus Co. Ltd (SECC) Marketing 100.0
+Samsung Electronics Uzbekistan Ltd. (SEUZ) Marketing 100.0
+AKG Acoustics GmbH Manufacture and sale of audio products 100.0
+(*) Ownership represents the Company’s ownership of the voting rights in each entity, including subsidiaries’ ownerships.
+- 16 -
+
+===== PDF p.19 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+Percentage of
+Region Subsidiaries Business ownership (%)(*)
+Apostera UA, LLC Connected Service Provider 100.0
+Harman Audio Iberia Espana Sociedad Limitada Sale of audio products 100.0
+Harman Becker Automotive Systems GmbH Manufacture and sale of audio products and R&D 100.0
+Harman Becker Automotive Systems Italy S.R.L. Sale of audio products 100.0
+Harman Becker Automotive Systems Manufacturing Kft Manufacture of audio products and R&D 100.0
+Harman Belgium SA Sale of audio products 100.0
+Harman Finland Oy Connected service provider 100.0
+Harman Connected Services GmbH Connected service provider 100.0
+Harman Connected Services Poland Sp.zoo Connected service provider 100.0
+Harman Consumer Nederland B.V. Sale of audio products 100.0
+Harman Deutschland GmbH Sale of audio products 100.0
+Harman France SNC Sale of audio products 100.0
+Harman Holding GmbH & Co. KG Management company 100.0
+Harman Hungary Financing Ltd. Financing company 100.0
+Harman Inc. & Co. KG Management of overseas subsidiaries 100.0
+Harman International Estonia OU R&D 100.0
+Harman International Industries Limited Sale of audio products and R&D 100.0
+Harman International Romania SRL R&D 100.0
+Harman Management GmbH Management of overseas subsidiaries 100.0
+Europe/CIS
+Harman Professional Kft Manufacture of audio products and R&D 100.0
+Harman Professional Denmark ApS Sale of audio products and R&D 100.0
+Red Bend Software SAS Software design 100.0
+Harman Connected Services OOO Connected service provider 100.0
+Harman RUS CIS LLC Sale of audio products 100.0
+D&M Europe B.V. Sale of audio products 100.0
+D&M Audiovisual Ltd. Sale of audio products 100.0
+D&M France SAS Sale of audio products 100.0
+D&M Germany GmbH Sale of audio products 100.0
+B&W Group Ltd. Manufacture of audio products 100.0
+B&W Group Belgium B.V. Sale of audio products 100.0
+B&W Loudspeakers Nederland B.V. Sale of audio products 100.0
+B&W Loudspeakers Group Espana S.A. Sale of audio products 100.0
+B&W Loudspeakers Ltd. Sale of audio products 100.0
+B&W Group (Schweiz) GmbH Sale of audio products 100.0
+B&W Group Germany GmbH Sale of audio products 100.0
+B&W Group France SARL Sale of audio products 100.0
+Marantz Italy Srl Sale of audio products 51.0
+Bowers & Wilkins Ltd. Sale of audio products 100.0
+(*) Ownership represents the Company’s ownership of the voting rights in each entity, including subsidiaries’ ownerships.
+- 17 -
+
+===== PDF p.20 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+Percentage of
+Region Subsidiaries Business ownership (%)(*)
+FlaktGroup Austria GmbH Sale of air conditioning products 100.0
+Flakt Woods SA Sale of air conditioning products 100.0
+Flakt Elve NV Sale of air conditioning products 100.0
+FlaktGroup Belgium N.V. Sale of air conditioning products 100.0
+FlaktGroup CZ a.s. Manufacture and sale of air conditioning products 100.0
+FlaktGroup Holding GmbH Management of overseas subsidiaries 100.0
+FlaktGroup Deutschland GmbH Sale of air conditioning products 100.0
+FlaktGroup Wurzen GmbH Manufacture of air conditioning products 100.0
+SE Electronic GmbH Manufacture and sale of air conditioning products 100.0
+Woods Air Movement GmbH Sale of air conditioning products 100.0
+FlaktGroup A/S Sale of air conditioning products 100.0
+FlaktGroup Eesti OU Sale of air conditioning products 100.0
+Ventilation Holding Finland OY Management of overseas subsidiaries 100.0
+FlaktGroup Finland OY Manufacture and sale of air conditioning products 100.0
+FlaktGroup France SAS Sale of air conditioning products 100.0
+Woods Holdings Ltd. Management of overseas subsidiaries 100.0
+Europe/CIS
+Flakt Woods Ltd. Manufacture and sale of air conditioning products 100.0
+FlaktGroup UK Ltd. Sale of air conditioning products 100.0
+FlaktGroup Ireland Ltd. Sale of air conditioning products 100.0
+FlaktGroup Italy S. p. A. Sale of air conditioning products 100.0
+FlaktGroup Baltics UAB Sale of air conditioning products 100.0
+Flakt Woods (Luxembourg) S.a.r.l. Management of overseas subsidiaries 100.0
+Flakt Woods ACS S.a.r.l. Management of overseas subsidiaries 100.0
+FlaktGroup Latvija SlA Sale of air conditioning products 100.0
+FlaktGroup Netherlands B.V. Sale of air conditioning products 100.0
+FlaktGroup Poland Sp. z.o.o. Sale of air conditioning products 100.0
+FlaktGroup Romania s.r.l. Sale of air conditioning products 100.0
+Ventilation Holding Sweden AB Management of overseas subsidiaries 100.0
+Fusilli HoldCo AB Management of overseas subsidiaries 100.0
+FlaktGroup Sweden AB Manufacture and sale of air conditioning products 100.0
+Forvaltnings bolaget Ljungarum HB Management of overseas subsidiaries 100.0
+Stromboli investissements SAS Management of overseas subsidiaries 100.0
+(*) Ownership represents the Company’s ownership of the voting rights in each entity, including subsidiaries’ ownerships.
+- 18 -
+
+===== PDF p.21 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+Percentage of
+Region Subsidiaries Business ownership (%)(*)
+Samsung Gulf Electronics Co., Ltd. (SGE) Sale of electronic devices 100.0
+Samsung Electronics Turkiye (SETK) Sale of electronic devices 100.0
+Samsung Electronics Industry and Commerce Ltd. (SETK-P) Manufacture of electronic devices 100.0
+Samsung Electronics Levant Co., Ltd. (SELV) Sale of electronic devices 100.0
+Samsung Electronics Maghreb Arab (SEMAG) Sale of electronic devices 100.0
+Samsung Electronics Egypt S.A.E (SEEG) Manufacture and sale of electronic devices 100.0
+Samsung Electronics Israel Ltd. (SEIL) Marketing 100.0
+Samsung Electronics Tunisia S.A.R.L (SETN) Marketing 100.0
+Samsung Electronics Pakistan(Private) Ltd. (SEPAK) Marketing 100.0
+Samsung Electronics Middle East and North Africa (SEMENA) Management of overseas subsidiaries 100.0
+Middle
+East Samsung Electronics Saudi Arabia Ltd. (SESAR) Sale of electronic devices 100.0
+& Africa
+Samsung Semiconductor Israel R&D Center, Ltd. (SIRC) R&D 100.0
+Corephotonics Ltd. R&D 100.0
+Samsung Electronics South Africa(Pty) Ltd. (SSA) Sale of electronic devices 100.0
+Samsung Electronics South Africa Production (Pty) Ltd. (SSAP) Manufacture of TV and monitors 100.0
+Samsung Electronics West Africa Ltd. (SEWA) Marketing 100.0
+Samsung Electronics East Africa Ltd. (SEEA) Marketing 100.0
+FlaktWoods LLC Sale of air conditioning products 100.0
+FlaktGroup Havalandirma Sanayi A.S. Manufacture and sale of air conditioning products 100.0
+Harman Industries Holdings Mauritius Ltd. Management of overseas subsidiaries 100.0
+Red Bend Ltd. Manufacture of audio products 100.0
+Samsung Asia Pte. Ltd. (SAPL) Management of overseas subsidiaries 100.0
+Samsung Electronics Singapore Pte. Ltd. (SESP) Sale of electronic devices 100.0
+Samsung Malaysia Electronics (SME) Sdn. Bhd. (SME) Sale of electronic devices 100.0
+Samsung Electronics Display (M) Sdn. Bhd. (SDMA) Manufacture of electronic devices 100.0
+Samsung Electronics (M) Sdn. Bhd. (SEMA) Manufacture of home appliances 100.0
+Samsung Vina Electronics Co., Ltd. (SAVINA) Sale of electronic devices 100.0
+Samsung Electronics Vietnam Co., Ltd. (SEV) Manufacture of electronic devices 100.0
+Samsung Electronics Vietnam THAINGUYEN Co., Ltd. (SEVT) Manufacture of communication equipment 100.0
+Samsung Electronics HCMC CE Complex Co., Ltd. (SEHC) Manufacture and sale of electronic devices 100.0
+Samsung Display Vietnam Co., Ltd. (SDV) Manufacture of display panels 100.0
+PT Samsung Electronics Indonesia (SEIN) Manufacture and sale of electronic devices 100.0
+Asia PT Samsung Telecommunications Indonesia (STIN) Sale of electronic devices and services 100.0
+(Excluding
+China) Thai Samsung Electronics Co., Ltd. (TSE) Manufacture and sale of electronic devices 91.8
+Laos Samsung Electronics Sole Co., Ltd (LSE) Marketing 100.0
+Samsung Electronics Philippines Corporation (SEPCO) Sale of electronic devices 100.0
+Samsung Electronics Australia Pty. Ltd. (SEAU) Sale of electronic devices 100.0
+Samsung Electronics New Zealand Limited (SENZ) Sale of electronic devices 100.0
+Samsung India Electronics Private Ltd. (SIEL) Manufacture and sale of electronic devices 100.0
+Red Brick Lane Marketing Solutions Pvt. Ltd. Marketing 100.0
+Samsung Display Noida Private Limited (SDN) Manufacture of display panels 100.0
+Samsung R&D Institute India-Bangalore Private Limited (SRI-Bangalore) R&D 100.0
+Samsung R&D Institute Bangladesh Limited (SRBD) R&D 100.0
+Samsung Nepal Services Pvt, Ltd (SNSL) Service 100.0
+Samsung Japan Corporation (SJC) Sale of semiconductor and display panels 100.0
+(*) Ownership represents the Company’s ownership of the voting rights in each entity, including subsidiaries’ ownerships.
+- 19 -
+
+===== PDF p.22 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+Percentage of
+Region Subsidiaries Business ownership (%)(*)
+Samsung R&D Institute Japan Co. Ltd. (SRJ) R&D 100.0
+Samsung Electronics Japan Co., Ltd. (SEJ) Sale of electronic devices 100.0
+Samsung Semiconductor Asia Holdings Pte. Ltd. (SSAH) Management of overseas subsidiaries 100.0
+Samsung Vietnam Semiconductor (SVS) Manufacture of semiconductors 100.0
+FläktGroup India Private Ltd. Manufacture and sale of air conditioning products 100.0
+FlaktGroup Singapore Pte. Ltd. Sale of air conditioning products 100.0
+Asia Harman International (India) Private Limited Sale of audio products and R&D 100.0
+(Excluding
+China) Harman International Industries PTY Ltd. Management of overseas subsidiaries 100.0
+Harman International (Thailand) Co., Ltd. Manufacture and sale of audio products 100.0
+Harman International Japan Co., Ltd. Sale of audio products and R&D 100.0
+Harman Singapore Pte. Ltd. Sale of audio products 100.0
+D&M Holdings, Inc. Manufacture and sale of audio products, R&D 100.0
+Sound United Australia Pty Ltd. R&D 100.0
+Sound United Sales & Marketing Australia Pty Limited Sale of audio products 100.0
+Samsung (CHINA) Investment Co., Ltd. (SCIC) Sale of electronic devices 100.0
+Samsung Electronics Hong Kong Co., Ltd. (SEHK) Sale of electronic devices 100.0
+Samsung Electronics Taiwan Co., Ltd. (SET) Sale of electronic devices 100.0
+Suzhou Samsung Electronics Co., Ltd. (SSEC) Manufacture of home appliances 88.3
+Samsung Suzhou Electronics Export Co., Ltd. (SSEC-E) Manufacture of home appliances 100.0
+Samsung Electronics Suzhou Computer Co., Ltd. (SESC) R&D 100.0
+Tianjin Samsung Telecom Technology Co., Ltd. (TSTC) Manufacture of communication equipment 90.0
+Beijing Samsung Telecom R&D Center (SRC-Beijing) R&D 100.0
+Samsung Electronics China R&D Center (SRC-Nanjing) R&D 100.0
+Samsung Mobile R&D Center China-Guangzhou (SRC-Guangzhou) R&D 100.0
+Samsung R&D Institute China-Shenzhen (SRC-Shenzhen) R&D 100.0
+Shanghai Samsung Semiconductor Co., Ltd. (SSS) Sale of semiconductor and display panels 100.0
+Samsung (China) Semiconductor Co., Ltd. (SCS) Manufacture of semiconductors 100.0
+Samsung SemiConductor Xian Co., Ltd. (SSCX) Sale of semiconductor and display panels 100.0
+Samsung Electronics Suzhou Semiconductor Co., Ltd. (SESS) Toll processing of semiconductors 100.0
+China
+Tianjin Samsung LED Co., Ltd. (TSLED) Manufacture of LED 100.0
+Samsung Semiconductor (China) R&D Co., Ltd. (SSCR) R&D 100.0
+Samsung Display Dongguan Co., Ltd. (SDD) Manufacture of display panels 100.0
+Samsung Display Tianjin Co., Ltd. (SDT) Manufacture of display panels 95.0
+SEMES (XIAN) Co., Ltd. Semiconductor/FPD equipment services 100.0
+Samsung Semiconductor Investment L.P.Ⅰ Technology business, and venture capital investments 99.0
+Harman (China) Technologies Co., Ltd. Manufacture of audio products 100.0
+Harman (Suzhou) Audio and Infotainment Systems Co., Ltd. Sale of audio products 100.0
+Harman Automotive Electronic Systems (Suzhou) Co., Ltd. Manufacture of audio products and R&D 100.0
+Harman Commercial (Shanghai) Co., Ltd. Sale of audio products 100.0
+Harman Holding Limited Sale of audio products 100.0
+Harman International (China) Holdings Co., Ltd. Sale of audio products and R&D 100.0
+Harman Technology (Shenzhen) Co., Ltd. Sale of audio products and R&D 100.0
+Sound United Hong Kong Limited Management of overseas subsidiaries 100.0
+Sound Electronics (Shenzhen) Co. Ltd. R&D 100.0
+(*) Ownership represents the Company’s ownership of the voting rights in each entity, including subsidiaries’ ownerships.
+- 20 -
+
+===== PDF p.23 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+Percentage of
+Region Subsidiaries Business ownership (%)(*)
+D&M Sales & Marketing (H.K) Ltd. Sale of audio products 100.0
+D&M Digital Audio Trading (Shanghai) Ltd. Management of overseas subsidiaries 100.0
+Marantz Shanghai Trading Ltd. Management of overseas subsidiaries 100.0
+China
+D&M Shanghai Electronics Ltd. Sale of audio products 100.0
+D&M Sales & Marketing Taiwan Ltd. Sale of audio products 100.0
+Bowers & Wilkins Trading Zhuhai Company Ltd. Manufacture of audio products 100.0
+Samsung Display Co., Ltd. Manufacture and sale of display panels 89.2
+SU Materials Co., Ltd. Manufacture of display components 50.0
+STECO Co., Ltd. Manufacture of semiconductor components 70.0
+SEMES Co., Ltd. Manufacture and sale of semiconductor/FPD 91.5
+Samsung Electronics Service Co., Ltd. Repair services for electronic devices 99.3
+Samsung Electronics Service Customer Satisfaction Co., Ltd. Call center for electronic device repair services 100.0
+Samsung Electronics Sales Co., Ltd. Sale of electronic devices 100.0
+Samsung Electronics Logitech Co., Ltd. General logistics agency 100.0
+Samsung Medison Co., Ltd. Manufacture and sale of medical equipment 68.5
+Stellar Forest Co., Ltd. Manufacture and processing of food products 100.0
+Mirero System Co., Ltd. Development and supply of semiconductor
+99.9
+process defect and quality control software
+Harman International Korea Co., Ltd. Software development and supply 100.0
+Rainbow Robotics Co., Ltd. Manufacture and sale of robots and robot parts 35.0
+D&M Sales & Marketing Korea Ltd. Sale of audio products 100.0
+FlaktGroup Korea Inc. Manufacture and sale of air conditioning products 100.0
+Samsung Venture Capital Union #21 Venture capital investments in technology business 99.0
+Samsung Venture Capital Union #22 Venture capital investments in technology business 99.0
+Samsung Venture Capital Union #26 Venture capital investments in technology business 99.0
+Domestic Samsung Venture Capital Union #28 Venture capital investments in technology business 99.0
+Samsung Venture Capital Union #32 Venture capital investments in technology business 99.0
+Samsung Venture Capital Union #33 Venture capital investments in technology business 99.0
+Samsung Venture Capital Union #42 Venture capital investments in technology business 99.0
+Samsung Venture Capital Union #43 Venture capital investments in technology business 99.0
+Samsung Venture Capital Union #45 Venture capital investments in technology business 99.0
+Samsung Venture Capital Union #52 Venture capital investments in technology business 99.0
+Samsung Venture Capital Union #55 Venture capital investments in technology business 99.0
+Samsung Venture Capital Union #56 Venture capital investments in technology business 99.0
+Samsung Venture Capital Union #57 Venture capital investments in technology business 99.0
+Samsung Venture Capital Union #62 Venture capital investments in technology business 99.0
+Samsung Venture Capital Union #67 Venture capital investments in technology business 99.0
+Samsung Venture Capital Union #74 Venture capital investments in technology business 99.0
+Samsung Venture Capital Union #76 Venture capital investments in technology business 73.3
+Samsung Venture Capital Union #78 Venture capital investments in technology business 99.0
+Samsung Venture Capital Union #82 Venture capital investments in technology business 99.0
+Growth Type Private Equity Trust Specialized in Semiconductors Investment in semiconductor industry 66.7
+System LSI Mutual Benefit Private Equity Trust Investment in semiconductor industry 62.5
+Semiconductor Ecosystem General Private Equity Trust Investment in semiconductor industry 66.7
+(*) Ownership represents the Company’s ownership of the voting rights in each entity, including subsidiaries’ ownerships.
+- 21 -
+
+===== PDF p.24 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+1.3 Summary of Financial Data of Major Consolidated Subsidiaries
+Summary of financial data of major consolidated subsidiaries is as follows:
+(1) 2026
+September 30, 2026
+For the three-month For the nine-month
+(In millions of Korean won) As of September 30, 2026 period ended period ended
+Major subsidiaries (*1) Assets Liabilities Sales Profit (loss) Sales Profit (loss)
+Samsung Semiconductor, Inc. (SSI) 103,425,464 94,861,987 81,067,186 367,466 184,906,570 449,054
+Samsung Electronics America, Inc. (SEA) 100,888,984 67,976,377 10,934,943 468,449 31,764,376 1,760,532
+Samsung Display Co., Ltd. 79,057,351 8,487,863 6,662,837 (647,813) 19,116,830 2,345,329
+Samsung Asia Pte. Ltd. (SAPL) 38,795,345 238,848 - 4,840,397 - 5,546,867
+Samsung Austin Semiconductor LLC. (SAS) 38,319,098 27,643,891 833,548 (1,467) 2,698,365 (7,108)
+Samsung (CHINA) Investment Co., Ltd. (SCIC) 35,395,663 34,463,254 426,527 (54,403) 1,370,064 (105,577)
+Shanghai Samsung Semiconductor Co., Ltd. (SSS) 30,348,058 28,696,494 31,151,743 469,338 83,795,061 1,217,622
+Harman and its subsidiaries (*2) 22,438,246 6,627,354 4,332,247 607,825 12,703,454 1,023,213
+Samsung (China) Semiconductor Co., Ltd. (SCS) 16,614,275 1,058,133 2,321,668 238,078 7,264,245 835,195
+Samsung Electronics Vietnam THAINGUYEN
+15,048,119 6,054,548 14,135,724 752,632 38,142,252 2,353,471
+Co., Ltd. (SEVT)
+Samsung India Electronics Private Ltd. (SIEL) 11,505,413 4,357,842 5,739,756 71,795 16,001,809 661,124
+Samsung Electronics Europe Holding Cooperatief U.A.
+9,756,860 3,983,353 - 12,987 - (39,514)
+(SEEH)
+Samsung Electronics Vietnam Co., Ltd. (SEV) 9,032,146 3,873,977 8,698,526 536,188 22,258,899 1,537,652
+Samsung Display Vietnam Co., Ltd. (SDV) 8,544,577 2,700,063 5,795,191 160,792 16,314,269 751,120
+Samsung Eletronica da Amazonia Ltda. (SEDA) 5,463,737 2,680,005 1,628,693 (306,441) 5,859,475 (449,541)
+Samsung Electronics HCMC CE Complex Co., Ltd.
+5,223,953 955,194 2,517,764 188,551 6,681,329 424,192
+(SEHC)
+Samsung Electronics Taiwan Co., Ltd. (SET) 5,047,712 4,659,114 6,830,811 37,372 16,879,954 88,122
+Samsung Japan Corporation (SJC) 4,948,755 4,499,475 3,587,797 5,281 7,684,876 (1,355)
+Samsung SemiConductor Xian Co., Ltd. (SSCX) 4,241,423 3,980,261 4,253,844 33,019 11,139,435 93,312
+Samsung Semiconductor Europe GmbH (SSEG) 3,503,674 3,473,137 4,006,239 (2,089) 8,942,773 21,556
+Samsung Electronics (UK) Ltd. (SEUK) 3,332,916 2,225,591 1,654,234 (39,860) 4,911,206 44,409
+Samsung International, Inc. (SII) 2,997,286 817,304 1,957,471 67,425 5,321,655 331,610
+SEMES Co., Ltd. 2,905,210 779,383 803,996 99,889 2,133,737 258,842
+Samsung Electronics Mexico S.A. De C.V. (SEM) 2,686,637 1,193,713 1,227,492 51,252 3,894,799 133,326
+Samsung Electronics Europe Logistics B.V. (SELS) 2,670,261 2,058,335 4,043,081 19,514 12,612,249 423,619
+(*1) Summary of financial information is based on separate financial statements of each subsidiary.
+(*2) Consolidated financial data of an intermediate company that includes Harman International Industries, Inc. and its subsidiaries.
+- 22 -
+
+===== PDF p.25 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+(2) 2025
+September 30, 2025
+For the three-month For the nine-month
+(In millions of Korean won) As of December 31, 2025 period ended period ended
+Major subsidiaries (*1) Assets Liabilities Sales Profit (loss) Sales Profit (loss)
+Samsung Display Co., Ltd. 76,710,079 8,779,728 7,100,773 1,614,941 17,421,583 3,933,433
+Samsung Electronics America, Inc. (SEA) 52,966,362 20,138,323 10,788,733 179,871 31,145,709 1,119,688
+Samsung Asia Pte. Ltd. (SAPL) 35,742,415 350,888 - 345,406 - 4,924,384
+Samsung Austin Semiconductor LLC. (SAS) 29,787,509 18,505,380 768,315 1,874,372 3,065,125 2,298,265
+Samsung Semiconductor, Inc. (SSI) 27,146,631 18,644,812 15,149,414 124,996 37,869,874 298,493
+Harman and its subsidiaries (*2) 22,395,744 6,618,051 3,942,196 185,915 11,166,779 798,213
+Samsung (China) Semiconductor Co., Ltd. (SCS) 16,042,066 1,114,773 2,225,019 168,781 6,639,592 702,336
+Samsung (CHINA) Investment Co., Ltd. (SCIC) 14,604,846 13,562,847 756,013 1,695 2,133,542 (14,092)
+Samsung Electronics Vietnam THAINGUYEN
+14,049,410 4,454,771 9,366,682 800,658 29,043,687 2,001,116
+Co.,Ltd. (SEVT)
+Samsung India Electronics Private Ltd. (SIEL) 10,369,065 2,967,992 4,919,662 570,025 14,490,919 1,356,650
+Shanghai Samsung Semiconductor Co., Ltd. (SSS) 9,474,930 8,969,730 8,267,104 117,342 20,612,820 311,213
+Samsung Electronics Europe Holding Cooperatief U.A.
+9,351,798 2,995,765 - 34,855 - 150,285
+(SEEH)
+Samsung Display Vietnam Co., Ltd. (SDV) 7,996,205 2,551,991 5,673,131 205,749 13,602,681 607,978
+Samsung Electronics Vietnam Co., Ltd. (SEV) 7,975,597 2,450,249 7,167,695 606,976 18,922,604 1,420,288
+Samsung Electronics HCMC CE Complex Co., Ltd.
+5,263,351 886,695 1,772,871 82,853 5,783,065 339,969
+(SEHC)
+Samsung Eletronica da Amazonia Ltda. (SEDA) 4,815,175 1,617,379 1,648,921 (144,509) 5,335,466 (225,849)
+Samsung Electronics (UK) Ltd. (SEUK) 3,174,054 2,025,539 1,631,978 (67,520) 4,863,771 61,682
+Samsung International, Inc. (SII) 2,658,926 683,405 2,113,026 53,239 5,601,956 176,737
+SEMES Co., Ltd. 2,637,216 768,123 567,950 53,866 1,667,688 131,481
+Thai Samsung Electronics Co., Ltd. (TSE) 2,324,358 621,508 1,183,562 (15,783) 3,926,331 141,828
+Samsung Electronics Mexico S.A. De C.V. (SEM) 2,267,579 813,376 1,012,972 (21,004) 3,321,907 122,037
+Samsung Electronics Taiwan Co., Ltd. (SET) 2,115,046 1,784,638 1,905,337 24,060 5,195,247 42,343
+Samsung Electronics Europe Logistics B.V. (SELS) 2,072,011 1,816,197 4,164,723 213,097 12,846,933 454,030
+Samsung Japan Corporation (SJC) 1,967,890 1,619,589 1,119,516 8,304 2,800,527 18,066
+Samsung Electronics GmbH (SEG) 1,855,724 1,779,446 1,504,632 (40,721) 4,800,211 (38,932)
+(*1) Summary of financial information is based on separate financial statements of each subsidiary.
+(*2) Consolidated financial data of an intermediate company that includes Harman International Industries, Inc. and its subsidiaries.
+- 23 -
+
+===== PDF p.26 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+1.4 Changes in Consolidation Scope
+Changes in consolidation scope during the nine-month period ended September 30, 2026 are as follows:
+Change Region Subsidiary Description
+Samsung Semiconductor Asia Holdings Pte. Ltd. (SSAH) Establishment
+Asia
+(Excluding China) Samsung Vietnam Semiconductor (SVS) Establishment
+Newly
+Samsung Venture Capital Union #78 Establishment
+included
+Domestic FlaktGroup Korea Inc. Establishment
+Samsung Venture Capital Union #82 Establishment
+B&W Group Finland Oy Liquidation
+Europe/CIS B&W Group (Logistics) Ltd Liquidation
+FlaktGroup Switzerland SA Liquidation
+D&M Premium Sound Solutions, LLC Merger
+Excluded
+Merger
+Marantz America, LLC
+America
+Merger
+D&M Sales & Marketing Americas, LLC
+Merger
+The Speaker Company
+China B&W Group Asia Limited Liquidation
+- 24 -
+
+===== PDF p.27 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+2. Material Accounting Policies
+2.1 Basis of Presentation
+The Company maintains its accounting records in Korean won and prepares statutory financial statements in the Korean
+language (Hangul) in accordance with International Financial Reporting Standards as adopted by the Republic of Korea
+(“Korean IFRS”). The accompanying interim consolidated financial statements have been condensed, restructured and
+translated into English from the Korean language financial statements.
+The interim consolidated financial statements for the nine-month period ended September 30, 2026 have been prepared in
+accordance with Korean IFRS 1034, Interim Financial Reporting. These interim consolidated financial statements have been
+prepared in accordance with the Korean IFRS which is effective as of September 30, 2026.
+(A) New and amended standards adopted by the Company
+The Company applied the following amended standards for the first time for the annual reporting period commencing
+January 1, 2026:
+Amendments to Korean IFRS 1109, Financial Instruments and Korean IFRS 1107, Financial Instruments: Disclosures
+The amendments have been implemented in order to respond to questions raised in practice and include new requirements.
+The amendments are as follows, and the adoption of the amendments does not have a significant impact on the Company’s
+consolidated financial statements.
+The amended standards:
+· permit derecognition of a financial liability through an electronic payment system before cash is delivered on the
+settlement date, when specified criteria are met,
+· clarify and enhance guidance on assessing whether the contractual cash flows of financial assets consist solely of
+payments of principal and interest,
+· require disclosure of the impact of contractual terms that modify the timing and amount of contractual cash flows and the
+extent of the company’s exposure, presented by category of financial instrument, and
+· require additional disclosure regarding investments in equity instruments designated as at fair value through other
+comprehensive income.
+(B) New and amended standards not yet adopted by the Company
+The amended accounting standards issued that are not yet effective for the annual reporting period commencing January 1,
+2026 and have not been early adopted by the Company are as follows:
+Issue of Korean IFRS 1118, Presentation and Disclosure in Financial Statements
+The Korean IFRS 1118 will replace Korean IFRS 1001, Presentation of Financial Statements, and is effective for annual
+reporting periods beginning on or after January 1, 2027 with earlier application permitted. However, the Company has not
+early adopted the new standard in preparing its interim consolidated financial statements.
+Korean IFRS 1118 introduces a more structured statement of profit or loss and requires further disaggregation of information.
+The Company is in the process of assessing the impacts that the adoption of Korean IFRS 1118 may have on its financial
+statements.
+- 25 -
+
+===== PDF p.28 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+The expected impacts upon initial application are described below; however, the actual impacts arising from the application of
+the new standard from January 1, 2027 may differ due to the following factors:
+· The Company has not yet completed the design and assessment of changes to its processes and controls; and
+· The new accounting policies may be subject to change until the initial annual financial statements prepared under this new
+standard are issued.
+[Structure of the Statement of Profit or Loss]
+Korean IFRS 1118 requires all income and expenses to be classified into one of five categories: operating, investing,
+financing, income tax, and discontinued operations. The classification of income and expenses depends on an entity’s main
+business activities. The Company has determined that certain activities, such as investing in assets or providing financing to
+customers, do not constitute its main business activities.
+The application of Korean IFRS 1118 will not affect the Company’s profit for the period or net assets. However, the Company
+will be required to present newly defined subtotals of ‘operating profit’ and ‘profit before financing and income taxes’. The
+operating profit subtotal under the new standard differs from the operating profit currently presented by the Company. Based
+on information currently available, the Company has performed a preliminary assessment of the potential impacts of the
+application of Korean IFRS 1118, and the following impacts have been identified:
+· Share of net profit of associates and joint ventures is currently presented below ‘operating profit’ and above ‘financial
+income’ and ‘financial expense’ in the statement of profit or loss. Income and expense arising from investments that are
+reported with the application of the equity method are required to be classified in the investing category under Korean
+IFRS 1118. That is, share of net profit of associates and joint ventures is expected to be classified within the investing
+category.
+· Interest income and interest expense are currently presented as financial income and financial expense in accordance with
+the Company’s accounting policies. Korean IFRS 1118 provides specific guidance on the classification of income and
+expenses within the investing and financing categories. Accordingly:
+- Interest income arising from certain financial assets held by the Company (e.g., interest income on cash and cash
+equivalents) is expected to be classified within the investing category; and
+- Interest expense on certain liabilities (i.e., financial liabilities not measured at fair value through profit or loss) is
+expected to be classified within the financing category.
+· Foreign exchange differences arising from foreign currency transactions and translation are currently presented as
+financial income and financial expense. Under Korean IFRS 1118, foreign exchange differences are required to be
+classified in the same category as the income and expenses arising from the items that generated those differences. The
+Company expects that foreign exchange differences may be classified within operating, investing, or financing categories.
+For example, foreign exchange differences on trade payables will be classified within the operating category.
+· For gains and losses arising from financial instruments designated as cash flow hedging instruments, the effective portion
+is recognized in other comprehensive income, while the ineffective portion is recognized in profit or loss and presented
+as financial income and financial expenses. Under Korean IFRS 1118, such gains and losses recognized in profit or loss
+should be classified in the same category as the income or expenses affected by the risks that the hedging instruments are
+intended to manage.
+Under Korean IFRS 1118, operating expenses are presented as separate line items using a nature, function, or mixed
+presentation format. The Company considers that a mixed presentation format will provide the most useful structured
+summary information on its operating expenses.
+- 26 -
+
+===== PDF p.29 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+[Management-defined Performance Measures (MPMs)]
+Management-defined performance measures (MPMs) are subtotals of income and expenses used in public communications
+outside the financial statements to communicate management’s view of an aspect of the financial performance of the entity
+as a whole. The Company will be required to disclose information about MPMs in a single note to the financial statements.
+The Company has developed a process to determine which public communications are relevant for identifying MPMs. MPMs
+relate to the same reporting period as the financial statements. Accordingly, the MPMs to be disclosed following the adoption
+of Korean IFRS 1118 will be determined based on public communications issued by the Company in respect of the interim
+reporting periods in 2027.
+[Principles of Aggregation and Disaggregation]
+Korean IFRS 1118 introduces enhanced principles regarding how information is presented and disaggregated by type in the
+financial statements (i.e., the primary financial statements and the notes). It also provides guidance on how items presented
+or disclosed should be labelled and described.
+The Company is evaluating how to aggregate and disaggregate items based on similarities and differences in characteristics.
+Based on this assessment, items providing useful structured summary information will be presented in the primary financial
+statements, while additional material information will be disclosed in the notes.
+The Company is also reviewing items currently presented as ‘other’ and intends to provide more meaningful descriptions in
+the future.
+[Amendments to Other Standards]
+As a result of the introduction of Korean IFRS 1118, Korean IFRS 1007, Statement of Cash Flows, has been amended. When
+presenting cash flows from operating activities using the indirect method, 'operating profit’ will be used as the starting point
+under the new standard, whereas the Company currently uses ‘profit for the period’ as the starting point.
+Accordingly, certain adjustment items under the indirect method will change. For example, share of net profit (loss) of
+associates and joint ventures will no longer be included as an adjustment, as it is no longer a part of operating profit. Cash
+dividends received from such equity method investments will be classified as cash flows from investing activities.
+In addition, the amendments to Korean IFRS 1007 provide specific guidance on the classification of interest and dividend
+cash flows. The Company expects to classify cash flows from interest received and dividends received as investing activities
+rather than operating activities, and cash flows from interest paid as financing activities rather than operating activities.
+Dividend payments will continue to be classified as financing activities.
+2.2 Accounting Policies
+Material accounting policies and method of computation used in the preparation of the interim consolidated financial
+statements are consistent with those of the annual consolidated financial statements for the year ended December 31, 2025,
+except for the changes due to the application of amendments of standards described in Note 2.1 and as described below.
+Income tax expense for the interim period is recognized based on management’s best estimate of the weighted average annual
+income tax rate expected for the full financial year considering global minimum top-up tax. The estimated average annual
+effective income tax rate is applied to the pre-tax income of the interim period.
+- 27 -
+
+===== PDF p.30 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+2.3 Convenience Translation into United States Dollar Amounts
+The US dollar amounts provided in the consolidated financial statements represent supplementary information solely for the
+convenience of the reader. All Korean won amounts are expressed in US dollars at the rate of W1,461.8 to $1, the average
+exchange rate for the nine-month period ended September 30, 2026. Such presentation is not in accordance with generally
+accepted accounting principles and should not be construed as a representation that the Korean won amounts shown could be
+readily converted, realized or settled in US dollars at this or at any other rate.
+2.4 Material Accounting Estimates and Assumptions
+In preparing the interim consolidated financial statements, the management of the Company makes judgements, estimates and
+assumptions on matters which affect the application of policies and reported amounts of assets, liabilities, income and
+expenses. Estimates and assumptions are continually evaluated and are based on historical experience and other factors,
+including expectations of future events that are believed to be reasonable under the circumstances. The resulting accounting
+estimates, by definition, seldom equal the related actual results.
+Material accounting estimates and assumptions made in the preparation of the interim consolidated financial statements are
+consistent with those applied in the preparation of the annual consolidated financial statements for the year ended December
+31, 2025, except for the estimates used to determine the income tax expense.
+- 28 -
+
+===== PDF p.31 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+3. Financial Instruments by Category
+Categorizations of financial assets and liabilities as of September 30, 2026 and December 31, 2025 are as follows:
+(1) As of September 30, 2026
+Financial assets
+measured at fair
+value through Financial assets
+Financial assets other measured at fair
+measured at comprehensive value through Other financial
+(In millions of Korean won) amortized cost income profit or loss assets (*) Total
+Financial assets
+Cash and cash equivalents 90,800,375 - - - 90,800,375
+Short-term financial instruments 123,973,901 - - - 123,973,901
+Short-term financial assets at
+- - 48,606 - 48,606
+fair value through profit or loss
+Trade receivables 106,097,351 - - - 106,097,351
+Financial assets at fair value through
+- 24,648,280 - - 24,648,280
+other comprehensive income
+Financial assets at fair value through
+- - 1,570,889 - 1,570,889
+profit or loss
+Other 60,993,502 - 272,788 39,556 61,305,846
+Total 381,865,129 24,648,280 1,892,283 39,556 408,445,248
+(*) Other financial assets include derivatives designated as hedging instruments.
+Financial liabilities
+Financial liabilities measured at
+measured at fair value through Other financial
+(In millions of Korean won) amortized cost profit or loss liabilities (*) Total
+Financial liabilities
+Trade payables 16,647,408 - - 16,647,408
+Short-term borrowings 635,923 - 7,946,307 8,582,230
+Other payables 31,392,220 - - 31,392,220
+Current portion of long-term liabilities 9,230 - 1,058,176 1,067,406
+Debentures 6,768 - - 6,768
+Long-term borrowings 4,100,696 - 3,434,133 7,534,829
+Long-term other payables 3,217,465 - - 3,217,465
+Other 23,939,743 316,934 21,044 24,277,721
+Total 79,949,453 316,934 12,459,660 92,726,047
+(*) Other financial liabilities include lease liabilities, which are not subject to categorizations, collateralized borrowings and derivatives
+designated as hedging instruments.
+- 29 -
+
+===== PDF p.32 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+(2) As of December 31, 2025
+Financial assets
+measured at fair
+value through Financial assets
+Financial assets other measured at fair
+measured at comprehensive value through Other financial
+(In millions of Korean won) amortized cost income profit or loss assets (*) Total
+Financial assets
+Cash and cash equivalents 57,856,378 - - - 57,856,378
+Short-term financial instruments 67,965,021 - - - 67,965,021
+Short-term financial assets at
+- - 25,715 - 25,715
+fair value through profit or loss
+Trade receivables 51,127,642 - - - 51,127,642
+Financial assets at fair value through
+- 16,295,005 - - 16,295,005
+other comprehensive income
+Financial assets at fair value through
+- - 1,280,501 - 1,280,501
+profit or loss
+Other 20,461,402 - 127,516 46,503 20,635,421
+Total 197,410,443 16,295,005 1,433,732 46,503 215,185,683
+(*) Other financial assets include derivatives designated as hedging instruments.
+Financial liabilities
+Financial liabilities measured at
+measured at fair value through Other financial
+(In millions of Korean won) amortized cost profit or loss liabilities (*) Total
+Financial liabilities
+Trade payables 13,039,380 - - 13,039,380
+Short-term borrowings 163,310 - 17,411,670 17,574,980
+Other payables 19,913,847 - - 19,913,847
+Current portion of long-term liabilities 9,070 - 1,168,438 1,177,508
+Debentures 7,134 - - 7,134
+Long-term borrowings 2,806,481 - 3,673,036 6,479,517
+Long-term other payables 4,861,818 - - 4,861,818
+Other 14,278,526 52,293 55,518 14,386,337
+Total 55,079,566 52,293 22,308,662 77,440,521
+(*) Other financial liabilities include lease liabilities, which are not subject to categorizations, collateralized borrowings and derivatives
+designated as hedging instruments.
+- 30 -
+
+===== PDF p.33 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+4. Financial Assets at Fair Value
+(A) Details of financial assets at fair value as of September 30, 2026 and December 31, 2025 are as follows:
+(1) Financial assets at fair value through other comprehensive income
+(In millions of Korean won) September 30, 2026 December 31, 2025
+Non-current
+Equity instruments 24,648,280 16,295,005
+(2) Financial assets at fair value through profit or loss
+(In millions of Korean won) September 30, 2026 December 31, 2025
+Current
+Debt instruments 48,606 25,715
+Non-current
+Equity instruments 794,904 591,468
+Debt instruments 775,985 689,033
+Subtotal 1,570,889 1,280,501
+Total 1,619,495 1,306,216
+(B) Details of listed equity securities of financial assets at fair value as of September 30, 2026 and December 31, 2025 are
+as follows:
+September 30, 2026 December 31, 2025
+(In millions of Korean won, Number of Percentage of Acquisition Carrying amount Carrying amount
+number of shares and percentage) shares owned Ownership (%)(*) cost (Market value) (Market value)
+134,027,281 15.2 932,158 2,640,337 3,230,057
+Samsung Heavy Industries Co., Ltd.
+2,004,717 5.1 13,957 78,886 89,410
+Hotel Shilla Co., Ltd.
+647,320 1.9 324 5,276 5,101
+iMarketKorea Inc.
+3,518,342 4.6 30,821 92,884 171,343
+Wonik Holdings Co., Ltd.
+3,701,872 7.5 32,428 486,796 251,357
+Wonik IPS Co., Ltd.
+8,398,400 6.2 23,933 62,343 62,347
+Wacom Co., Ltd.
+68,000,000 7.9 3,383,540 14,202,996 8,543,509
+Corning Incorporated
+612,578 1,553,048 999,612
+Other
+5,029,739 19,122,566 13,352,736
+Total
+(*) Ownership represents the Company’s ownership of the total ordinary shares issued by each entity.
+- 31 -
+
+===== PDF p.34 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+5. Inventories
+Inventories as of September 30, 2026 and December 31, 2025 are as follows:
+September 30, 2026 December 31, 2025
+Gross Valuation Carrying Gross Valuation Carrying
+(In millions of Korean won) amount allowance amount amount allowance amount
+Finished goods 17,034,744 (1,183,712) 15,851,032 13,982,644 (1,703,543) 12,279,101
+Work in process 36,324,587 (2,745,945) 33,578,642 26,775,342 (2,998,412) 23,776,930
+Raw materials and supplies 22,524,936 (1,445,432) 21,079,504 16,411,422 (1,139,810) 15,271,612
+Materials in transit 1,485,993 - 1,485,993 1,309,185 - 1,309,185
+Total 77,370,260 (5,375,089) 71,995,171 58,478,593 (5,841,765) 52,636,828
+6. Investments in Associates and Joint Ventures
+(A) Changes in investments in associates and joint ventures for the nine-month periods ended September 30, 2026 and
+2025 are as follows:
+(In millions of Korean won) 2026 2025
+Balance as of January 1 13,772,121 12,592,117
+Acquisition - 388,764
+Disposal (18,782) (4,123)
+Share of profit 841,959 558,359
+Other (*) (618,583) (238,281)
+Balance as of September 30 13,976,715 13,296,836
+(*) Other consists of dividends, impairment, and reclassification.
+- 32 -
+
+===== PDF p.35 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+(B) Major investments in associates and joint ventures as of September 30, 2026 are as follows:
+(1) Investments in associates
+Principal
+Percentage of business Fiscal
+Investee Nature of relationship Ownership(%) (*1) location period-end
+Manufacture and supply electronic
+Samsung Electro- components including passive
+23.7 Korea December
+Mechanics Co., Ltd. (*2) components, circuit boards, and
+modules
+Provide Information Technology (IT)
+services including computer
+Samsung SDS Co., Ltd. 22.6 Korea December
+programming, system integration and
+management and logistical services
+Samsung Biologics Co., Ltd. (*3) Investment in new business 31.2 Korea December
+Samsung Epis Holdings Co., Ltd. (*3) Investment in new business 31.2 Korea December
+Manufacture and supply electronic parts
+Samsung SDI Co., Ltd. (*4) 19.4 Korea December
+including secondary cell batteries
+Cheil Worldwide Inc (*5) Advertising agency 25.2 Korea December
+(*1) Ownership represents the Company’s ownership of the total ordinary shares issued by each entity.
+(*2) The Company’s ownership of ordinary shares outstanding is 24.3%.
+(*3) The Company’s ownership of ordinary shares outstanding is 31.3%.
+(*4) The Company’s ownership of ordinary shares outstanding is 20.3%.
+(*5) The Company’s ownership of ordinary shares outstanding is 28.7%.
+(2) Investments in joint ventures
+Principal
+Percentage of business Fiscal
+Investee Nature of relationship with joint venture ownership (%)(*) location period-end
+Samsung Corning Manufacture and supply industrial glass devices 50.0 Korea December
+Advanced Glass LLC
+(*) Ownership represents the Company’s ownership of the total ordinary shares issued by the entity.
+- 33 -
+
+===== PDF p.36 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+(C) Details of investments in associates and joint ventures as of September 30, 2026 and December 31, 2025 are as
+follows:
+(1) Investments in associates
+(In millions of Korean won) September 30, 2026
+Net asset value of
+Investee Acquisition cost equity shares (*) Carrying amount
+Samsung Electro-Mechanics Co., Ltd. 359,237 2,403,589 2,404,942
+Samsung SDS Co., Ltd. 147,963 2,274,262 2,288,934
+Samsung Biologics Co., Ltd. 1,410,104 2,715,417 3,895,527
+Samsung Epis Holdings Co., Ltd. 185,788 1,933,626 743,789
+Samsung SDI Co., Ltd. 1,614,403 4,561,323 2,669,079
+Cheil Worldwide Inc 506,162 434,852 735,356
+Other 608,356 809,486 1,009,668
+Total 4,832,013 15,132,555 13,747,295
+(*) The Company’s portion of net asset value of associates is based on the Company’s percentage of ownership.
+(In millions of Korean won) December 31, 2025
+Net asset value of
+Investee Acquisition cost equity shares (*) Carrying amount
+Samsung Electro-Mechanics Co., Ltd. 359,237 2,234,671 2,249,353
+Samsung SDS Co., Ltd. 147,963 2,239,882 2,253,776
+Samsung Biologics Co., Ltd. 1,410,104 2,328,487 3,509,028
+Samsung Epis Holdings Co., Ltd. 185,788 1,810,442 671,358
+Samsung SDI Co., Ltd. 1,614,403 4,268,204 3,003,653
+Cheil Worldwide Inc 506,162 450,813 752,070
+Other 627,138 936,015 1,089,589
+Total 4,850,795 14,268,514 13,528,827
+(*) The Company’s portion of net asset value of associates is based on the Company’s percentage of ownership.
+- 34 -
+
+===== PDF p.37 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+(2) Investments in joint ventures
+(In millions of Korean won) September 30, 2026
+Net asset value of
+Investee Acquisition cost equity shares (*) Carrying amount
+Samsung Corning Advanced Glass LLC 215,000 150,835 150,815
+Other 259,994 78,167 78,605
+Total 474,994 229,002 229,420
+(*) The Company’s portion of net asset value of joint ventures is based on the Company’s percentage of ownership.
+(In millions of Korean won) December 31, 2025
+Net asset value of
+Investee Acquisition cost equity shares (*) Carrying amount
+Samsung Corning Advanced Glass LLC 215,000 148,065 148,044
+Other 259,994 85,408 95,250
+Total 474,994 233,473 243,294
+(*) The Company’s portion of net asset value of joint ventures is based on the Company’s percentage of ownership.
+(D) Details of the changes in the book value of investments in associates and joint ventures using the equity method are as
+follows:
+(1) For the nine-month period ended September 30, 2026
+Share of other
+Balance as of Share of comprehensive Balance as of
+(In millions of Korean won) January 1 profit (loss) income (loss) Other (*) September 30
+Samsung Electro-Mechanics Co., Ltd. 2,249,353 239,222 (42,054) (41,579) 2,404,942
+Samsung SDS Co., Ltd. 2,253,776 101,966 (11,072) (55,736) 2,288,934
+Samsung Biologics Co., Ltd. 3,509,028 402,992 (16,493) - 3,895,527
+Samsung Epis Holdings Co., Ltd. 671,358 75,483 (3,052) - 743,789
+Samsung SDI Co., Ltd. 3,003,653 26,132 (360,706) - 2,669,079
+Cheil Worldwide Inc 752,070 39,142 (20,139) (35,717) 735,356
+Samsung Corning Advanced Glass LLC 148,044 2,771 - - 150,815
+Other 1,184,839 (45,749) (60,711) 9,894 1,088,273
+Total 13,772,121 841,959 (514,227) (123,138) 13,976,715
+(*) Other includes acquisitions, disposals, and dividends.
+- 35 -
+
+===== PDF p.38 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+(2) For the nine-month period ended September 30, 2025
+Share of other
+Balance as of Share of comprehensive Balance as of
+(In millions of Korean won) January 1 profit (loss) income (loss) Other (*) September 30
+Samsung Electro-Mechanics Co., Ltd. 2,067,669 118,651 11,226 (31,848) 2,165,698
+Samsung SDS Co., Ltd. 2,120,417 131,649 (10,319) (50,669) 2,191,078
+Samsung Biologics Co., Ltd. 3,406,062 400,271 91 - 3,806,424
+Samsung SDI Co., Ltd. 2,923,991 (160,241) (13,138) 358,336 3,108,948
+Cheil Worldwide Inc 718,561 41,249 320 (35,717) 724,413
+Samsung Corning Advanced Glass LLC 143,178 3,628 - - 146,806
+Other 1,212,239 23,152 12,290 (94,212) 1,153,469
+Total 12,592,117 558,359 470 145,890 13,296,836
+(*) Other includes acquisitions, disposals, and dividends.
+(E) Summary of the financial information of major associates and joint ventures
+(1) Summary of condensed financial information of major associates and dividends received from associates as of
+September 30, 2026 and December 31, 2025, and for the nine-month periods ended September 30, 2026 and 2025
+are as follows:
+2026
+Samsung Samsung
+Electro- Samsung Samsung Epis Samsung Cheil
+Mechanics SDS Co., Biologics Holdings SDI Co., Worldwide
+(In millions of Korean won) Co., Ltd. Ltd. Co., Ltd. Co., Ltd. Ltd. Inc
+1. Condensed financial information
+Condensed statements of financial position:
+Current assets 9,010,516 10,696,882 5,444,469 2,596,287 11,249,797 2,520,387
+Non-current assets 8,153,666 4,053,389 7,225,681 5,608,215 30,326,617 650,772
+Current liabilities 5,243,310 2,450,376 2,695,163 1,855,319 9,796,181 1,302,363
+Non-current liabilities 1,403,999 1,899,023 1,285,710 166,216 6,855,020 335,229
+Non-controlling interests 253,851 332,565 - - 2,009,749 16,895
+Condensed statements of comprehensive income:
+Revenue 10,429,596 10,843,205 4,068,355 1,287,701 12,218,884 3,131,125
+Profit from continuing operations, net of tax (*) 1,032,995 447,962 1,291,002 281,529 608,661 136,519
+Profit from discontinued operations,
+245 - - - - -
+net of tax (*)
+Other comprehensive income (loss) (*) (180,251) (192,566) (52,835) (7,440) 279,629 (67,183)
+Total comprehensive income (*) 852,989 255,396 1,238,167 274,089 888,290 69,336
+2. Dividends from associates
+Dividends 41,579 55,736 - - - 35,717
+(*) Profit (loss) attributable to owners of the investee
+- 36 -
+
+===== PDF p.39 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+2025
+Samsung Samsung
+Electro- Samsung Samsung Epis Samsung Cheil
+Mechanics SDS Co., Biologics Holdings SDI Co., Worldwide
+(In millions of Korean won) Co., Ltd. Ltd. Co., Ltd. Co., Ltd. Ltd. Inc
+1. Condensed financial information
+Condensed statements of financial position:
+Current assets 7,097,623 9,405,729 4,408,367 1,880,001 8,739,929 2,880,955
+Non-current assets 7,498,273 4,047,975 6,652,375 5,835,583 33,515,410 706,862
+Current liabilities 3,819,497 2,331,827 2,532,917 1,401,268 9,794,853 1,627,926
+Non-current liabilities 979,054 858,977 1,076,714 525,244 8,890,373 371,841
+Non-controlling interests 255,582 346,793 - - 2,127,239 15,708
+Condensed statements of comprehensive income:
+Revenue 8,412,314 10,393,066 4,248,399 - 9,408,044 3,347,174
+Profit (loss) from continuing operations, -
+483,831 577,254 1,274,399 (608,223) 143,891
+net of tax(*)
+Profit (loss) from discontinued operations, -
+(528) - - 283,029 -
+net of tax (*)
+Other comprehensive income (loss) (*) 48,076 (46,913) 342 - 507,326 8,747
+Total comprehensive income (*) 531,379 530,341 1,274,741 - 182,132 152,638
+2. Dividends from associates
+Dividends 31,848 50,669 - - 13,463 35,717
+(*) Profit (loss) attributable to owners of the investee
+(2) Summary of condensed financial information of major joint ventures and dividends received from joint ventures as
+of September 30, 2026 and December 31, 2025, and for the nine-month periods ended September 30, 2026 and 2025
+are as follows:
+Samsung Corning Advanced Glass, LLC
+(In millions of Korean won) 2026 2025
+1. Condensed financial information
+Condensed statements of financial position:
+Current assets 93,089 102,100
+Non-current assets 235,515 224,966
+Current liabilities 25,599 30,316
+Non-current liabilities 1,335 621
+Condensed statements of comprehensive income:
+Revenue 133,154 181,377
+Profit from continuing operations, net of tax (*) 5,542 9,730
+Total comprehensive income (*) 5,542 9,730
+2. Dividends from joint ventures
+Dividends - -
+(*) Financial results for the nine-month period ended September 30
+- 37 -
+
+===== PDF p.40 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+(3) Profit (loss) attributable to owners of the parent company from associates and joint ventures which are not individually
+material for the nine-month periods ended September 30, 2026 and 2025 are as follows:
+2026 2025
+(In millions of Korean won) Associates Joint ventures Associates Joint ventures
+Profit (loss) from continuing operations (47,815) 2,066 21,282 1,870
+Other comprehensive income (loss) (51,219) (9,492) 6,401 5,889
+Total comprehensive income (loss) (99,034) (7,426) 27,683 7,759
+(F) Details of marketable investments in associates as of September 30, 2026 and December 31, 2025 are as follows:
+September 30, 2026 December 31, 2025
+(In millions of Korean won and number of shares) Number of shares held Market value Market value
+Samsung Electro-Mechanics Co., Ltd. 17,693,084 26,769,636 4,511,736
+Samsung SDS Co., Ltd. 17,472,110 3,826,392 2,996,467
+Samsung Biologics Co., Ltd. 14,449,944 20,099,872 24,492,655
+Samsung Epis Holdings Co., Ltd. 7,767,364 2,687,508 5,771,151
+Samsung SDI Co., Ltd. 15,663,968 8,066,944 4,221,439
+Cheil Worldwide Inc 29,038,075 544,174 609,800
+- 38 -
+
+===== PDF p.41 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+(G) Other matters
+On July 12, 2018, the Korea Securities and Futures Commission determined an initial measure following an
+investigation relating to Samsung Biologics Co., Ltd., an associate of the Company, and its accounting for its
+investment in Samsung Bioepis Co., Ltd, a joint venture between Biogen Therapeutics Inc. and Samsung Biologics
+Co., Ltd. This measure included a recommendation to dismiss the director in charge, prosecution charges, and external
+auditor designation by the regulator, on the basis that the Joint Venture Agreement was not disclosed in the notes to
+the financial statements. On November 14, 2018, the Korea Securities and Futures Commission determined a second
+measure which included a penalty of W8,000 million, a recommendation to dismiss the CEO, a requirement to restate
+its financial statements, and further prosecution charges.
+To prove justification of its accounting treatment, Samsung Biologics Co., Ltd. filed a suit for cancellation of the
+aforementioned measures to the Seoul Administrative Court, which is currently in progress. On September 24, 2020,
+the Seoul Administrative Court announced a decision to cancel the first measure charged by the Korea Securities and
+Futures Commission and suspended its execution until the final rulings of appeal. On June 11, 2025, Seoul High Court
+upheld the original decision in the appellate court, but the Korea Securities and Futures Commission appealed to the
+Supreme Court of Korea on June 30, 2025. On September 25, 2025, the Supreme Court of Korea dismissed the final
+appeal and reaffirmed the full cancellation of the first measure. Regarding the lawsuit seeking the cancellation of the
+second measure, the Seoul Administrative Court rendered a judgment on August 14, 2024, to revoke the administrative
+disposition imposed by the Korea Securities and Futures Commission. However, the Korea Securities and Futures
+Commission filed an appeal on August 28, 2024, and the case is currently pending before the Seoul High Court.
+Samsung Biologics Co., Ltd. also filed for suspending the execution of the initial and second measures. On January 22,
+2019 and February 19, 2019, the Seoul Administrative Court pronounced decisions to suspend the second and initial
+measures, respectively, until the final rulings. The Korea Securities and Futures Commission immediately appealed
+against the decisions but the appeals were dismissed by the Seoul High Court on May 13, 2019 and May 24, 2019, in
+relation to the second and first measures, respectively. On May 23, 2019 and June 10, 2019, the Korea Securities and
+Futures Commission re-appealed against the dismissals relating to the second and first measures, respectively. On
+September 6, 2019 and October 11, 2019, the Supreme Court of Korea dismissed the Korea Securities and Futures
+Commission’s re-appeal relating to the second and first measures, respectively, and confirmed the decision to suspend
+the execution of these measures.
+Although the future outcome of the administrative litigation cannot be estimated, should Samsung Biologics Co., Ltd.
+be required to restate its financial statements to amend its historical accounting treatment relating to its investment in
+Samsung Bioepis Co., Ltd., the Company’s share of profit or loss relating to its equity method investment, the amount
+of investment in associates, and retained earnings, for the years ended December 31, 2015 to December 31, 2022, and
+the profit on disposal of investment for the year ended December 31, 2016, may be impacted. Given the timing of
+completion and the final result of the administrative litigation between Samsung Biologics Co., Ltd. and the Korea
+Securities and Futures Commission is uncertain and cannot currently be estimated, it is not possible for the Company
+to recognize the effects of these proceedings in the interim consolidated financial statements of the current period.
+- 39 -
+
+===== PDF p.42 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+7. Property, Plant and Equipment
+(A) Changes in property, plant and equipment for the nine-month periods ended September 30, 2026 and 2025 are as follows:
+(In millions of Korean won) 2026 2025
+Balance as of January 1 215,304,784 205,945,209
+Acquisition and capital expenditures 57,916,585 33,148,977
+Acquisition from business combination - 152,286
+Depreciation (35,482,069) (32,248,891)
+Disposals/scrap/impairment (337,774) (384,556)
+Held-for-sale - (22,527)
+Other (*) (3,392,265) (1,729,421)
+Balance as of September 30 234,009,261 204,861,077
+(*) Other includes effects of changes in foreign currency exchange rates and other.
+(B) Details of depreciation of property, plant and equipment for the nine-month periods ended September 30, 2026 and
+2025 are as follows:
+(In millions of Korean won) 2026 2025
+Cost of sales 30,438,750 28,327,335
+Selling and administrative expenses and other 5,043,319 3,921,556
+Total 35,482,069 32,248,891
+(C) Right-of-use assets as of September 30, 2026 amount to W4,985,808 million (December 31, 2025: W5,388,707 million).
+During the nine-month periods ended September 30, 2026 and 2025, newly recognized right-of-use assets amount to
+W972,551 million and W972,950 million, respectively, with relevant depreciation of W1,008,690 million and W939,829
+million, respectively.
+- 40 -
+
+===== PDF p.43 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+8. Intangible Assets
+(A) Changes in intangible assets for the nine-month periods ended September 30, 2026 and 2025 are as follows:
+(In millions of Korean won) 2026 2025
+Balance as of January 1 29,480,565 23,738,566
+External acquisitions 1,126,444 3,237,638
+Acquisition from business combination - 2,368,983
+Amortization (2,654,854) (2,445,669)
+Disposals/scrap/impairment (17,587) (169,793)
+Held-for-sale - (389,075)
+Other (*) (867,525) 128,478
+Balance as of September 30 27,067,043 26,469,128
+(*) Other includes the effects of changes in foreign currency exchange rates and other.
+(B) Details of amortization of intangible assets for the nine-month periods ended September 30, 2026 and 2025 are as
+follows:
+(In millions of Korean won) 2026 2025
+Cost of sales 1,750,977 1,658,846
+Selling and administrative expenses and other 903,877 786,823
+Total 2,654,854 2,445,669
+- 41 -
+
+===== PDF p.44 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+9. Borrowings
+Details of the carrying amounts of borrowings as of September 30, 2026 and December 31, 2025 are as follows:
+Interest rates (%)
+(In millions of Korean won) Financial institutions as of September 30, 2026 September 30, 2026 December 31, 2025
+Short-term borrowings
+Collateralized borrowings (*1) Woori Bank and others 1.5~15.8 7,946,307 17,411,670
+Non-collateralized borrowings Citibank and others 0.0~40.0 635,923 163,310
+Total 8,582,230 17,574,980
+Current portion of long-term borrowings
+Bank borrowings BNP and others 3.3~5.3 2,461 1,977
+Lease liabilities (*2) CSSD and others 5.3 1,058,176 1,168,438
+Total 1,060,637 1,170,415
+Long-term borrowings
+Korea Development Bank
+2.6~7.4 4,100,696 2,806,014
+Bank borrowings and others
+Lease liabilities (*2) CSSD and others 5.3 3,434,133 3,673,503
+Total 7,534,829 6,479,517
+(*1) Collateralized borrowings are secured by trade receivables.
+(*2) Interest expenses arising from the lease liabilities for the nine-month periods ended September 30, 2026 and 2025 amount to W185,515
+million and W179,625 million, respectively, which are determined using the weighted-average incremental borrowing rate.
+10. Debentures
+Details of the carrying amounts of debentures as of September 30, 2026 and December 31, 2025 are as follows:
+Interest rate (%)
+as of
+(In millions of Korean won) Issue date Due date September 30, 2026 September 30, 2026 December 31, 2025
+13,584 14,349
+US dollar denominated straight bonds (*) Oct 2, 1997 Oct 1, 2027 7.7
+(USD 10 million) (USD 10 million)
+Less: Discounts (47) (122)
+Less: Current portion (6,769) (7,093)
+Total 6,768 7,134
+(*) US dollar denominated straight bonds are repaid annually for twenty years after a ten-year grace period from the date of issuance. Interest
+is paid semi-annually in arrears.
+- 42 -
+
+===== PDF p.45 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+11. Net Defined Benefit Liabilities (Assets)
+(A) Details of net defined benefit liabilities (assets) recognized in the statements of financial position as of September 30,
+2026 and December 31, 2025 are as follows:
+(In millions of Korean won) September 30, 2026 December 31, 2025
+Present value of funded defined benefit obligations 16,732,327 16,370,236
+Present value of unfunded defined benefit obligations 498,468 484,816
+Subtotal 17,230,795 16,855,052
+Fair value of plan assets (24,751,128) (20,568,079)
+Total (7,520,333) (3,713,027)
+(B) The components of defined benefit costs recognized in profit or loss for the nine-month periods ended September 30,
+2026 and 2025 are as follows:
+(In millions of Korean won) 2026 2025
+Current service cost 1,120,698 1,134,852
+Net interest income (125,150) (98,862)
+Past service cost (*) 715,006 (145)
+Other (15) 5,092
+Total 1,710,539 1,040,937
+(*) Effects on defined benefit obligations as a result of the ruling on the scope of average wages are included.
+(C) The expenses related to defined benefit plans recognized in the statements of profit or loss for the nine-month periods
+ended September 30, 2026 and 2025 are as follows:
+(In millions of Korean won) 2026 2025
+Cost of sales 738,038 437,050
+Selling and administrative expenses and other 972,501 603,887
+Total 1,710,539 1,040,937
+- 43 -
+
+===== PDF p.46 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+12. Provisions
+Changes in the provisions for the nine-month period ended September 30, 2026 are as follows:
+Royalty Long-term Other
+(In millions of Korean won) Warranty (A) expenses (B) incentives (C) (D, E) Total
+Balance as of January 1 2,607,036 2,218,998 782,262 4,982,674 10,590,970
+Charged to profit or loss 749,228 1,663,654 252,594 2,281,320 4,946,796
+Payment (988,784) (755,765) (172,086) (654,659) (2,571,294)
+Other (*) (129,306) (218,943) (335,914) (64,477) (748,640)
+Balance as of September 30 2,238,174 2,907,944 526,856 6,544,858 12,217,832
+(*) Other includes effects of reclassifications and changes in foreign currency exchange rates.
+(A) The Company accrues warranty provisions for estimated costs of quality assurance, exchanges, repairs, recalls, and
+future services based on historical experience and terms of warranty programs.
+(B) The Company recognizes provisions for the estimated royalty expenses that are under negotiation with counterparties.
+The timing and amount of payment depend on the settlement of the negotiations.
+(C) The Company has a long-term incentive plan for its executives based on three-year management performance criteria
+and recognizes a provision for the estimated incentive cost. A portion of the provision was reclassified to other
+components of equity during the current period in accordance with an arrangement to settle part of the incentive in
+shares.
+(D) The Company records provisions for future expenses expected to be incurred for products that have been discontinued
+from manufacturing and sales.
+(E) The Company recognizes provisions for the emission in excess of the emission rights held by the Company for the
+applicable years.
+(1) The amount of emission rights allocated free of charge in the current commitment period and the estimated amount
+of emission as of September 30, 2026 are as follows:
+(In ten thousand metric tons) September 30, 2026
+Emission rights allocated free of charge 2,101
+Estimated volume of emission 1,879
+(2) Changes in the emission rights for the nine-month periods ended September 30, 2026 and 2025 are as follows:
+(In millions of Korean won) 2026 2025
+Balance as of January 1 3,137 3,137
+Increase 1,680 -
+Utilization - -
+Balance as of September 30 4,817 3,137
+- 44 -
+
+===== PDF p.47 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+(3) Changes in the emission liabilities for the nine-month periods ended September 30, 2026 and 2025 are as follows:
+(In millions of Korean won) 2026 2025
+Balance as of January 1 150 174
+Charged to profit or loss 144 34
+Utilization (181) (78)
+Balance as of September 30 113 130
+13. Commitments and Contingencies
+(A) Litigation
+As of September 30, 2026, the Company is involved in various claims, disputes, and investigations conducted by
+regulatory bodies that arose during the normal course of business with numerous entities. Although the outflow of
+resources and timing of these matters are uncertain, the Company believes the outcome will not have a material impact
+on the financial position of the Company.
+(B) Business Combination
+On December 23, 2025, the Company agreed to purchase ZF Friedrichshafen AG’s ADAS (Advanced Driver Assistance
+System) business. The relevant acquisition procedures are expected to be completed in 2026.
+(C) Other commitments
+As of September 30, 2026, contractual commitments for the acquisition of property, plant and equipment and intangible
+assets amount to W26,312,625 million. As of September 30, 2026, the Company has entered into multi-year agreements
+with multiple global customers for the supply of memory semiconductor products. The total order value, delivery
+schedules, and other contractual terms are subject to change based on customer demand and business developments.
+14. Contract Liabilities
+The Company has recognized contract liabilities related to contracts with customers as follows:
+(In millions of Korean won) September 30, 2026 December 31, 2025
+Contract liabilities (*) 24,147,546 13,978,566
+(*) Contract liabilities include advances received, accrued expenses, other current liabilities and others.
+- 45 -
+
+===== PDF p.48 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+15. Share Capital
+As of September 30, 2026, the Company’s total number of authorized shares is 25,000,000,000 shares (W100 per share). As
+well as its ordinary shares, the Company also has non-cumulative preference shares that are eligible for an additional 1% cash
+dividend over par value per annum compared to ordinary shares, but without voting rights. The Company has issued
+5,846,278,608 ordinary shares and 802,371,203 preference shares as of September 30, 2026, excluding the number of retired
+shares. The number of shares outstanding is different from the aforementioned number of shares issued due to purchase of
+treasury shares. Due to the retirement of shares, the total par value of the shares issued which excludes the number of retired
+shares is W664,865 million (ordinary shares of W584,628 million and preference shares of W80,237 million), which does not
+agree with paid-in capital of W897,514 million.
+(Number of shares) Ordinary shares outstanding Preference shares outstanding
+As of January 1, 2025 5,940,082,550 818,836,700
+Treasury shares purchased (118,314,495) (16,465,497)
+Treasury shares granted 6,040,880 -
+As of December 31, 2025 5,827,808,935 802,371,203
+As of January 1, 2026 5,827,808,935 802,371,203
+Treasury shares purchased (121,265,072) -
+Treasury shares granted 12,063,951 -
+As of September 30, 2026 5,718,607,814 802,371,203
+During the nine-month period ended September 30, 2026, the Company granted 12,063,951 treasury shares to its employees
+with a total acquisition cost of W1,467,979 million, pursuant to the board of directors' resolutions on January 23, January 28,
+March 18, July 7, and July 11, 2026, and retired 73,359,314 ordinary shares and 13,603,461 preference shares with a total
+acquisition cost of W5,346,072 million, pursuant to the board of directors' resolution on March 30, 2026.
+- 46 -
+
+===== PDF p.49 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+16. Retained Earnings
+(A) Retained earnings as of September 30, 2026 and December 31, 2025 consist of the following:
+(In millions of Korean won) September 30, 2026 December 31, 2025
+Discretionary reserve and other 258,182,802 238,481,469
+Unappropriated retained earnings 323,700,868 163,654,131
+Total 581,883,670 402,135,600
+(B) Details of interim dividends are as follows (Record date: March 31, June 30, and September 30, 2026 and 2025)
+(In millions of Korean won and number of shares) 2026 2025
+Ordinary shares 5,792,563,304 5,892,637,922
+Number of shares eligible for dividends
+Preference shares 802,371,203 812,249,664
+Dividend rate (based on par value) Ordinary/Preference 372% 365%
+1st Quarter
+Ordinary shares 2,154,834 2,150,813
+Dividend amount Preference shares 298,482 296,471
+Total 2,453,316 2,447,284
+Ordinary shares 5,764,191,903 5,876,745,450
+Number of shares eligible for dividends
+Preference shares 802,371,203 809,337,676
+Dividend rate (based on par value) Ordinary/Preference 374% 367%
+2nd Quarter
+Ordinary shares 2,155,808 2,156,766
+Dividend amount Preference shares 300,087 297,027
+Total 2,455,895 2,453,793
+Ordinary shares 5,718,607,814 5,828,224,765
+Number of shares eligible for dividends
+Preference shares 802,371,203 802,437,676
+Dividend rate (based on par value) Ordinary/Preference 4,601% 370%
+3rd Quarter
+Ordinary shares 26,311,315 2,156,443
+Dividend amount Preference shares 3,691,710 296,902
+Total 30,003,025 2,453,345
+- 47 -
+
+===== PDF p.50 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+17. Other Components of Equity
+(A) Other components of equity as of September 30, 2026 and December 31, 2025 are as follows:
+(In millions of Korean won) September 30, 2026 December 31, 2025
+Gain on valuation of financial assets at fair value through other comprehensive income 10,179,713 6,149,263
+Share of other comprehensive income of associates and joint ventures 245,009 760,827
+Foreign currency translation differences for foreign operations 9,810,950 19,618,086
+Remeasurement of net defined benefit liabilities (assets) (3,934,333) (3,508,193)
+Treasury shares (25,570,974) (6,606,360)
+Share-based payment 27,207,085 365,810
+Other 321,457 96,815
+Total 18,258,907 16,876,248
+(B) Treasury shares as of September 30, 2026 and December 31, 2025 are as follows:
+(In millions of Korean won and number of shares) September 30, 2026 December 31, 2025
+Ordinary shares 127,670,794 91,828,987
+Number of treasury shares purchased
+Preference shares - 13,603,461
+Ordinary shares 25,570,974 5,892,428
+Acquisition cost
+Preference shares - 713,932
+(C) Equity-settled performance incentive
+The Company agreed to grant 6,524,129 ordinary shares as restricted stock awards (RSA) to executives and employees to
+settle a portion of their performance incentives in January 2026. Accordingly, W1,047,102 million, representing the fair
+value of the shares at the grant date, was reclassified from accrued expenses to other components of equity and recognized
+as wages and salaries. Grant of shares was completed during the nine-month period ended September 30, 2026.
+In addition, the 1,176,383 ordinary shares of the restricted stock awards that were outstanding as of December 31, 2025
+were settled during the nine-month period ended September 30, 2026.
+(D) Share-based compensation for employees and executives
+The Company agreed to grant ordinary shares to high-performing employees for retention and motivation purposes and
+recognized W371,594 million, which is the fair value of the 1,781,329 ordinary shares as of the grant date, as welfare
+expense with corresponding credit to other components of equity during the nine-month period ended September 30,
+2026. The grant of shares was partially executed during the nine-month period ended September 30, 2026 and the grants
+of the remaining shares will be settled by 2028.
+In addition, 1,569,895 of the 1,574,685 ordinary shares that had been agreed for the same purpose but remained unsettled
+as of December 31, 2025 were settled during the nine-month period ended September 30, 2026.
+Pursuant to a labor-management agreement dated May 27, 2026, the Company agreed to grant ordinary shares to
+employees of the DX Division and the CSS Business team and recognized W332,715 million, which is the fair value of
+the ordinary shares to be granted as of the grant date, as wages and salaries with corresponding credit to other components
+of equity. The grant of shares was fully settled during the nine-month period ended September 30, 2026.
+The Company also reached an agreement to grant restricted ordinary shares to executives and employees of the DS
+Division based on a certain percentage of the 2026 business performance, and the detailed terms and conditions are
+currently under discussion. The shares are expected to be granted upon the final determination of the 2026 business
+performance.
+- 48 -
+
+===== PDF p.51 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+(E) Equity-settled long-term incentives
+The Company agreed to grant shares for a portion of long-term incentives to executives and recognized W291,801
+million, which is the fair value of 1,195,593 ordinary shares as of the grant date, as wages and salaries with corresponding
+credit to other components of equity during the nine-month period ended September 30, 2026. The grant of shares was
+partially executed during the nine-month period ended September 30, 2026, and the grants of the remaining shares will be
+settled by 2028.
+In addition, 778,984 ordinary shares that had been agreed for the same purpose but remained unsettled as of December 31,
+2025 were settled during the nine-month period ended September 30, 2026.
+(F) Performance Stock Units
+The Company operates a Performance Stock Units (PSU) plan for employees and executives of SEC and Samsung
+Display Co., Ltd. In connection with this plan, the Company recognized expenses amounting to W776,784 million during
+the nine-month period ended September 30, 2026.
+- 49 -
+
+===== PDF p.52 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+18. Expenses by Nature
+Expenses by nature for the three and nine-month periods ended September 30, 2026 and 2025 consist of the following:
+2026 2025
+(In millions of Korean won) 3 Months 9 Months 3 Months 9 Months
+Changes in finished goods, work in process, and other (2,155,640) (13,373,643) 224,656 1,183,250
+Raw materials used, merchandise purchased, and other 28,951,035 80,829,962 27,627,829 79,368,099
+Wages and salaries 20,996,652 57,079,134 7,900,476 25,330,965
+Post-employment benefit 402,730 2,332,964 364,920 1,202,815
+Depreciation 11,888,700 35,482,069 10,961,595 32,248,891
+Amortization 874,089 2,654,854 857,453 2,445,669
+Welfare 2,018,252 6,569,988 1,778,514 5,666,204
+Utilities 2,604,693 7,313,456 2,447,495 6,869,507
+Outsourcing 2,289,945 6,925,931 2,268,862 6,666,525
+Advertising 1,223,671 3,583,601 1,629,563 4,427,743
+Sales promotion 1,945,016 5,928,897 2,150,212 6,209,533
+Other 16,773,582 51,133,218 15,684,111 44,621,976
+Total (*) 87,812,725 246,460,431 73,895,686 216,241,177
+(*) Equal to the sum of cost of sales and selling and administrative expenses in the interim consolidated statement of profit or loss.
+19. Selling and Administrative Expenses
+Selling and administrative expenses for the three and nine-month periods ended September 30, 2026 and 2025 are as follows:
+2026 2025
+(In millions of Korean won) 3 Months 9 Months 3 Months 9 Months
+Selling and administrative expenses
+Wages and salaries 3,213,535 9,639,604 2,188,011 6,655,962
+Post-employment benefit 82,352 593,454 41,751 244,095
+Commissions 2,764,527 7,961,483 2,551,751 7,551,216
+Depreciation 465,075 1,400,718 424,401 1,287,103
+Amortization 232,851 701,282 203,264 589,957
+Advertising 1,223,671 3,583,601 1,629,563 4,427,743
+Sales promotion 1,945,016 5,928,897 2,150,212 6,209,533
+Transportation 780,111 2,101,714 606,519 1,831,895
+Service 654,048 2,606,749 948,502 2,660,354
+Other 2,037,449 6,007,802 1,758,041 5,258,120
+Subtotal 13,398,635 40,525,304 12,502,015 36,715,978
+Research and development expenses
+Research and development 14,424,735 41,786,741 8,824,050 26,876,081
+Total 27,823,370 82,312,045 21,326,065 63,592,059
+- 50 -
+
+===== PDF p.53 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+20. Other Non-Operating Income and Expenses
+Details of other non-operating income and expenses for the three and nine-month periods ended September 30, 2026 and 2025
+are as follows:
+2026 2025
+(In millions of Korean won) 3 Months 9 Months 3 Months 9 Months
+Other non-operating income
+Dividend income 78,259 148,224 26,684 93,555
+Rental income 36,797 110,645 37,586 113,531
+Gain on disposal of property, plant and equipment 53,705 139,584 32,490 85,379
+Other 336,131 1,022,813 146,679 1,360,029
+Total 504,892 1,421,266 243,439 1,652,494
+2026 2025
+(In millions of Korean won) 3 Months 9 Months 3 Months 9 Months
+Other non-operating expenses
+Loss on disposal of property, plant and equipment 33,352 110,920 18,041 39,235
+Donations 66,303 130,702 26,445 110,376
+Other 156,174 851,297 294,394 713,876
+Total 255,829 1,092,919 338,880 863,487
+- 51 -
+
+===== PDF p.54 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+21. Financial Income and Expenses
+Details of financial income and expenses for the three and nine-month periods ended September 30, 2026 and 2025 are as
+follows:
+2026 2025
+(In millions of Korean won) 3 Months 9 Months 3 Months 9 Months
+Financial income
+Interest income: 2,283,842 5,117,310 1,172,233 3,462,777
+Financial assets measured at amortized cost 2,283,791 5,117,154 1,172,177 3,462,611
+Financial assets measured at fair value through profit or loss 51 156 56 166
+Foreign exchange differences 4,264,140 13,254,466 1,615,092 6,535,151
+Gain from derivatives (1,953,961) 697,609 116,604 1,222,737
+Total 4,594,021 19,069,385 2,903,929 11,220,665
+2026 2025
+(In millions of Korean won) 3 Months 9 Months 3 Months 9 Months
+Financial expenses
+Interest expenses: 291,663 766,335 115,924 440,541
+Financial liabilities measured at amortized cost 235,012 416,819 12,386 47,682
+Other financial liabilities 56,651 349,516 103,538 392,859
+Foreign exchange differences 13,614,606 21,158,586 1,438,617 6,446,654
+Loss from derivatives 203,192 680,000 154,934 754,959
+Total 14,109,461 22,604,921 1,709,475 7,642,154
+The Company recognizes foreign exchange gains and losses arising from foreign currency transactions and translation as
+financial income and expenses.
+22. Income Tax Expense
+Income tax expense is recognized based on management’s best estimate of the weighted average annual income tax rate
+expected for the full financial year considering global minimum top-up tax. The average annual tax rate expected as of
+September 30, 2026 to be effective for the year ended December 31, 2026 is 23.0%.
+- 52 -
+
+===== PDF p.55 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+23. Earnings per Share
+Earnings per share for the three and nine-month periods ended September 30, 2026 and 2025 are calculated as follows:
+(A) Ordinary shares
+(1) Basic earnings per share
+2026 2025
+(In millions of Korean won and thousands of shares) 3 Months 9 Months 3 Months 9 Months
+Profit for the period attributable to owners of the parent company 75,208,134 193,578,792 12,006,461 24,968,902
+Profit for the period attributable to ordinary shares 65,986,917 169,961,497 10,552,774 21,945,760
+Weighted-average number of ordinary shares outstanding 5,757,216 5,784,810 5,855,461 5,893,763
+Basic earnings per ordinary share (in Korean won) 11,462 29,381 1,802 3,724
+(2) Diluted earnings per share
+2026 2025
+(In millions of Korean won and thousands of shares) 3 Months 9 Months 3 Months 9 Months
+Profit for the period attributable to owners of the parent company 75,208,134 193,578,792 12,006,461 24,968,902
+Profit for the period attributable to ordinary shares 66,079,235 170,197,945 10,553,383 21,946,616
+Weighted-average number of diluted ordinary shares outstanding (*) 5,868,591 5,866,396 5,858,733 5,895,411
+Diluted earnings per ordinary share (in Korean won) 11,260 29,012 1,801 3,723
+(*) The weighted-average diluted potential ordinary shares included related to stock-based compensation are 81,586 thousand and
+1,648 thousand shares for the nine-month periods ended September 30, 2026 and 2025, respectively.
+(B) Preference shares
+(1) Basic earnings per share
+2026 2025
+(In millions of Korean won and thousands of shares) 3 Months 9 Months 3 Months 9 Months
+Profit for the period attributable to owners of the parent company 75,208,134 193,578,792 12,006,461 24,968,902
+Profit for the period attributable to preference shares 9,221,217 23,617,295 1,453,687 3,023,142
+Weighted-average number of preference shares outstanding 802,371 802,371 806,314 811,987
+Basic earnings per preference share (in Korean won) 11,492 29,434 1,803 3,723
+(2) Diluted earnings per share
+2026 2025
+(In millions of Korean won and thousands of shares) 3 Months 9 Months 3 Months 9 Months
+Profit for the period attributable to owners of the parent company 75,208,134 193,578,792 12,006,461 24,968,902
+Profit for the period attributable to preference shares 9,128,899 23,380,847 1,453,078 3,022,286
+Weighted-average number of diluted preference shares outstanding 802,371 802,371 806,314 811,987
+Diluted earnings per preference share (in Korean won) 11,377 29,140 1,802 3,722
+- 53 -
+
+===== PDF p.56 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+Diluted earnings per share is calculated by adjusting the weighted-average number of ordinary shares outstanding, assuming the
+conversion of all potentially dilutive securities into ordinary shares. Among the dilutive potential ordinary shares held by the Company,
+the number of shares arising from Performance Stock Units is calculated based on the number of shares to be granted to employees and
+executives, assuming that the share price as of September 30, 2026 is equal to the reference share price at the end of the three-year vesting
+period. Potentially dilutive instruments that have an antidilutive effect are excluded from the calculation of diluted earnings per share.
+24. Statements of Cash Flows
+(A) The Company used the indirect method to present cash flows from operating activities. Adjustments and changes in
+assets and liabilities arising from operating activities for the nine-month periods ended September 30, 2026 and 2025
+are as follows:
+- Adjustments
+(In millions of Korean won) 2026 2025
+Adjustments:
+Income tax expense 57,814,590 2,888,208
+Financial income (8,314,421) (5,372,833)
+Financial expenses 7,803,654 2,096,840
+Post-employment benefits 2,332,964 1,202,815
+Depreciation 35,482,069 32,248,891
+Amortization 2,654,854 2,445,669
+(Reversal of) Bad debt expense (16,333) 43,214
+Dividend income (148,224) (93,555)
+Share of profit of associates and joint ventures (841,959) (558,359)
+Gain on disposal of property, plant and equipment (139,584) (85,379)
+Loss on disposal of property, plant and equipment 110,920 39,235
+Loss on valuation of inventories 993,651 2,934,148
+Other 28,264,719 132,956
+Total 125,996,900 37,921,850
+- 54 -
+
+===== PDF p.57 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+- Changes in assets and liabilities arising from operating activities
+(In millions of Korean won) 2026 2025
+Changes in assets and liabilities:
+Increase in trade receivables (68,249,764) (6,284,570)
+Decrease (increase) in non-trade receivables (1,190,636) 1,277,900
+Decrease (increase) in prepaid expenses (9,464) 8,808
+Increase in inventories (22,541,875) (1,505,823)
+Increase in trade payables 15,155,582 1,607,051
+Decrease in other payables (616,423) (1,224,276)
+Increase in advances received 1,137,906 29,878
+Increase (decrease) in withholdings 99,156 (15,975)
+Increase in accrued expenses 3,036,264 632,574
+Increase (decrease) in provisions 2,375,502 (693,270)
+Payment of post-employment benefits (2,630,872) (1,493,546)
+Other 13,249,539 2,194,753
+Total (60,185,085) (5,466,496)
+(B) For the nine-month periods ended September 30, 2026 and 2025, cash outflows from principal portion of lease liabilities
+(financing activities) amount to W1,030,468 million and W959,796 million, respectively, and cash outflows due to
+interest expenses (operating activities) in relation to the lease liabilities amount to W185,515 million and W179,625
+million, respectively.
+25. Financial Risk Management
+The Company manages its financial risks with a focus on minimizing market risk, credit risk, and liquidity risk arising from
+its operating activities. To this end, the Company closely monitors and responds to each risk factor.
+The Company establishes global financial management standards, periodically measures customer’s and counterparty’s
+financial risk, and manages the risk with currency hedges and review of cash flows.
+The Company also manages foreign exchange risk by monitoring foreign exchange rate fluctuations through local financial
+centers in the major regions (United States, United Kingdom, Singapore, China, Brazil, and the United Arab Emirates), which
+act as an agent for the subsidiaries in each region to manage foreign exchange transactions. In addition, local finance centers
+in the major regions respond to liquidity risk through a regionally integrated financial structure.
+The Company’s financial assets subject to financial risk management consist of cash and cash equivalents, short-term financial
+instruments, trade receivables, financial assets at fair value through other comprehensive income, and others, while its financial
+liabilities consist of trade payables, borrowings, and others.
+(A) Market risk
+(1) Foreign exchange risk
+The Company is exposed to foreign exchange risk arising from its global operations through transactions in currencies other
+than its functional currency. The main currencies in which the Company is exposed to foreign exchange risk are the US dollar
+- 55 -
+
+===== PDF p.58 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+and European Euro.
+The Company focuses on minimizing the impact of foreign exchange fluctuation by matching levels of assets and liabilities
+denominated in each foreign currency. To minimize exchange position, the Company’s foreign exchange management
+policy requires normal business transactions, including import and export, as well as financing transactions, such as
+depositing and borrowing, to be in functional currency or match cash inflows and outflows incurred in the respective foreign
+currencies as closely as possible, and any remaining exposure is mitigated through the sale of receivables, foreign exchange
+forwards and others. This reduces but may not eliminate the foreign exchange risk to which the Company is exposed.
+Moreover, the Company periodically evaluates and monitors the foreign exchange risk to efficiently mitigate such risk, and
+the speculative foreign exchange transactions are strictly prohibited.
+(2) Interest rate risk
+Interest rate risk for floating interest rate financial instruments can be defined as the risk of changes in the fair value of
+components of the statement of financial position due to changes in the market interest rates, and the risk of changes in the
+future cash flows of interest income and expenses arising from investing and financing activities. The Company’s exposure
+to interest rate risk arises primarily from interest-bearing deposits and floating interest rate debt obligations, and the
+Company manages its exposure to interest rate risk to minimize uncertainty and cost of financing resulting from changes in
+interest rates.
+(3) Price risk
+The Company’s investment portfolio consists of direct and indirect investments in equity instruments classified as financial
+assets at fair value through other comprehensive income and financial assets at fair value through profit or loss, which is in
+line with the Company’s strategy.
+As of September 30, 2026 and 2025, price fluctuation of marketable equity securities (listed stocks) by 1% would result in
+changes in other comprehensive income (before income tax) of W190,125 million and W120,100 million, respectively, and
+changes in profit before tax of W1,100 million and W1,141 million, respectively.
+(B) Credit risk
+Credit risk arises during the normal course of transactions and investing activities where customers or other parties fail to
+discharge an obligation. The Company monitors and sets the customer’s and counterparty’s credit limit on a periodic basis
+based on their financial conditions, default history and other factors. Adequate insurance coverage is maintained for trade
+receivables related to trading partners situated in high risk countries.
+Credit risk also can arise from transactions with financial institutions including transactions in financial instruments such as
+cash and cash equivalents, deposits, and derivative instruments. To minimize such risk, the Company transacts only with banks
+that have a strong international credit rating (S&P A and above), and new transactions with financial institutions which the
+Company does not have an existing relationship are subject to the completion of risk assessments prior to commencement of
+transactions. The Company generally enters into financial agreements without restrictions, such as debt ratio covenants,
+provision of collateral and/or repayment of loans/borrowings, and otherwise separate approvals are obtained.
+The carrying amount of the Company’s financial assets is net of impairment losses and the Company’s maximum exposure to
+credit risk is equal to the carrying amount of its financial assets.
+(C) Liquidity risk
+Liquidity risk is the risk that a company will have difficulty in meeting all its financial obligations. The Company’s main
+sources of liquidity are cash generated from operations and funds raised from the capital markets and financial institutions,
+- 56 -
+
+===== PDF p.59 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+while its main liquidity needs are for investments in production, research and development, working capital and dividends.
+Due to the nature of the Company’s business, which involves large investments, maintaining adequate levels of liquidity is
+critical. The Company maintains and manages adequate liquidity through forecasting periodic cash flows, estimating required
+cash levels, and monitoring inflows and outflows of cash.
+The Company has established Cash Pooling by region to respond effectively to liquidity risks, even when individual companies
+within a region are underfunded. Cash Pooling is a system that shares funds between underfunded and overfunded companies,
+minimizing the liquidity risk of individual companies, easing the burden of fund management, and reducing financial costs.
+In addition, the Company has secured credit lines for its overseas subsidiaries by means of payment guarantees from the head
+office in the event of large liquidity needs, and, at the end of the period, the Company had investment grade ratings of Aa2
+from Moody’s and AA- from S&P, enabling it to raise funds on the capital market in a timely manner.
+(D) Capital risk management
+The purpose of capital management is to maintain a sound capital structure and protect the Company’s ability to continue to
+provide benefits to its shareholders and stakeholders as a going concern. The Company monitors capital on the basis of credit
+ratings and debt ratio.
+The debt ratios as of September 30, 2026 and December 31, 2025 are as follows:
+(In millions of Korean won) September 30, 2026 December 31, 2025
+Total liabilities 177,730,304 130,621,773
+Total equity 614,111,577 436,320,337
+Debt ratio 28.9% 29.9%
+- 57 -
+
+===== PDF p.60 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+26. Fair Value Measurement
+(A) Carrying amounts and fair values of financial instruments by category as of September 30, 2026 and December 31, 2025
+are as follows:
+September 30, 2026 December 31, 2025
+(In millions of Korean won) Carrying amount Fair value Carrying amount Fair value
+Financial assets
+Cash and cash equivalents 90,800,375 (*1) 57,856,378 (*1)
+Short-term financial instruments 123,973,901 (*1) 67,965,021 (*1)
+Short-term financial assets at fair value
+48,606 48,606 25,715 25,715
+through profit or loss
+Trade receivables 106,097,351 (*1) 51,127,642 (*1)
+Financial assets at fair value through
+24,648,280 24,648,280 16,295,005 16,295,005
+other comprehensive income
+Financial assets at fair value through profit or loss 1,570,889 1,570,889 1,280,501 1,280,501
+Other (*2) 61,305,846 312,344 20,635,421 174,019
+Total financial assets 408,445,248 215,185,683
+Financial liabilities
+Trade payables 16,647,408 (*1) 13,039,380 (*1)
+Short-term borrowings 8,582,230 (*1) 17,574,980 (*1)
+Other payables 31,392,220 (*1) 19,913,847 (*1)
+Current portion of long-term liabilities 1,067,406 7,314 1,177,508 7,556
+- Long-term borrowings 1,060,637 (*1)(*3) 1,170,415 (*1)(*3)
+- Debentures 6,769 7,314 7,093 7,556
+Debentures 6,768 7,560 7,134 7,875
+Long-term borrowings 7,534,829 (*1)(*3) 6,479,517 (*1)(*3)
+Long-term other payables 3,217,465 (*1) 4,861,818 (*1)
+Other (*2) 24,277,721 337,978 14,386,337 107,811
+Total financial liabilities 92,726,047 77,440,521
+(*1) Assets and liabilities whose carrying amount is a reasonable approximation of fair value are excluded from the fair value disclosures.
+(*2) Financial assets measured at the cost of W60,993,502 million and W20,461,402 million as of September 30, 2026 and December 31,
+2025, respectively, and financial liabilities measured at the cost of W23,939,743 million and W14,278,526 million as of September 30,
+2026 and December 31, 2025, respectively, are excluded as their carrying amounts are reasonable estimates of fair value.
+(*3) Lease liabilities, classified under the current portion of long-term liabilities and long-term borrowings, are excluded from the fair value
+disclosures in accordance with Korean IFRS 1107.
+- 58 -
+
+===== PDF p.61 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+(B) Fair value hierarchy classifications of the financial instruments that are measured or disclosed at fair value as of
+September 30, 2026 and December 31, 2025 are as follows:
+September 30, 2026
+(In millions of Korean won) Level 1 Level 2 Level 3 Total balance
+1) Assets
+Short-term financial assets at fair value
+- 48,606 - 48,606
+through profit or loss
+Financial assets at fair value through
+19,012,521 - 5,635,759 24,648,280
+other comprehensive income
+Financial assets at fair value
+110,045 - 1,460,844 1,570,889
+through profit or loss
+Other - 192,743 119,601 312,344
+2) Liabilities
+Current portion of debentures - 7,314 - 7,314
+Debentures - 7,560 - 7,560
+Other - 337,978 - 337,978
+December 31, 2025
+(In millions of Korean won) Level 1 Level 2 Level 3 Total balance
+1) Assets
+Short-term financial assets at fair value
+- 25,715 - 25,715
+through profit or loss
+Financial assets at fair value through
+13,206,702 - 3,088,303 16,295,005
+other comprehensive income
+Financial assets at fair value
+146,034 - 1,134,467 1,280,501
+through profit or loss
+Other - 116,860 57,159 174,019
+2) Liabilities
+Current portion of debentures - 7,556 - 7,556
+Debentures - 7,875 - 7,875
+Other - 107,811 - 107,811
+The levels of the fair value hierarchy and its application to financial assets and liabilities are described below.
+ㆍ Level 1: Quoted prices (unadjusted) in active markets for identical assets or liabilities
+ㆍ Level 2: Inputs other than quoted prices included within Level 1 that are observable for the asset or liability, either
+directly or indirectly
+ㆍ Level 3: Inputs for the asset or liability that are not based on observable market data (that is, unobservable inputs)
+The fair value of financial instruments traded in active markets is based on quoted market prices at the reporting date. A
+market is regarded as active if quoted prices are readily and regularly available from an exchange, dealer, broker, industry
+group, pricing service, or regulatory agency, and those prices represent actual and regularly occurring market transactions
+on an arm’s length basis. These instruments are included in Level 1. The instruments included in Level 1 are listed equity
+investments, most of which are classified as financial assets at fair value through other comprehensive income.
+The fair value of financial instruments that are not traded in an active market is determined by using valuation techniques.
+These valuation techniques maximize the use of observable market data where available and rely as little as possible on
+entity-specific estimates. If all significant inputs required to measure the fair value of an instrument are observable, the
+instrument is included in Level 2. The instruments included in Level 2 are derivatives, debentures and others.
+- 59 -
+
+===== PDF p.62 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+If one or more of the significant inputs are not based on observable market data, the instrument is included in Level 3.
+The Company performs the fair value measurements required for financial reporting purposes, including Level 3 fair values,
+and discusses valuation processes and results in line with the financial reporting timelines. The Company’s policy is to
+recognize transfers between levels at the end of the reporting period if corresponding events or changes in circumstances
+have occurred.
+Specific valuation techniques used to value financial instruments include:
+ㆍQuoted market prices or dealer quotes for similar instruments
+ㆍThe fair value of forward foreign exchange contracts determined using forward exchange rates at the reporting date, with
+the resulting value discounted to present value
+Other techniques, such as discounted cash flow analysis, binomial model, etcetera, are used to determine fair value for the
+remaining financial instruments. For trade and other receivables that are classified as current assets, the book value
+approximates a reasonable estimate of fair value.
+(C) Valuation technique and the inputs
+The Company utilizes a present value technique to discount future cash flows using proper interest rates for currency
+forward, corporate bonds, government and public bonds, and bank debentures that are classified as Level 2 in the fair value
+hierarchy.
+The following table presents the valuation technique and the inputs used for major financial instruments classified as
+Level 3 as of September 30, 2026.
+(In millions of Korean won and percentage)
+Valuation
+Classification Fair value technique Level 3 inputs Input range
+Financial assets at fair value through other comprehensive income
+Samsung Venture Investment Perpetual growth rate 1.0%
+45,525 Discounted cash flow
+Corp. Weighted average cost of capital 11.9%
+Discounted cash flow Perpetual growth rate 0.0%
+MiCo Ceramics Co., Ltd. 80,867
+and etc. Weighted average cost of capital 11.6%
+TCL China Star Optoelectronics Perpetual growth rate 0.0%
+1,356,827 Discounted cash flow
+Technology Co., Ltd. (CSOT) Weighted average cost of capital 10.1%
+China Star Optoelectronics Perpetual growth rate 0.0%
+Semiconductor Display 571,309 Discounted cash flow
+Weighted average cost of capital 10.1%
+Technology Ltd. (CSOSDT)
+Others
+Risk-free rate 3.9%~4.5%, 3.3%
+Put option on equity instruments 119,601 Binomial model
+Price volatility 72.7%, 19.8%
+- 60 -
+
+===== PDF p.63 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+(D) Changes in Level 3 instruments for the nine-month periods ended September 30, 2026 and 2025 are as follows:
+(In millions of Korean won) 2026 2025
+Financial assets
+Balance as of January 1 4,279,929 4,406,446
+Acquisitions 3,059,751 234,642
+Disposals (263,988) (218,871)
+Amount recognized in profit for the period 228,421 589,047
+Amount recognized in other comprehensive income 207,510 60,633
+Other (295,420) (1,036,798)
+Balance as of September 30 7,216,203 4,035,099
+(E) Sensitivity analysis for recurring fair value measurements categorized within Level 3
+Sensitivity analysis of financial instruments is performed to measure favorable and unfavorable changes in the fair value of
+financial instruments which are affected by the unobservable parameters, using a statistical technique. When the fair value
+is affected by more than two input parameters, the amounts represent the most favorable or unfavorable.
+The results of the sensitivity analysis for effect on income or loss before tax from changes in inputs for major financial
+instruments which are categorized within Level 3 and subject to sensitivity analysis are as follows:
+(In millions of Korean won) Favorable changes Unfavorable changes
+Classification Profit or loss Equity Profit or loss Equity
+Financial assets at fair value through
+- 555,475 - (377,247)
+other comprehensive income (*1)
+Others (*2) 16,714 - (16,496) -
+(*1) For equity securities, changes in fair value are calculated by increasing or decreasing perpetual growth rate and weighted average cost
+of capital (-1% ~1%), which are significant unobservable inputs.
+(*2) Changes in fair value were calculated by increasing or decreasing price volatility (-5%~5%) of underlying asset, which is a significant
+unobservable input.
+- 61 -
+
+===== PDF p.64 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+27. Segment Information
+(A) Operating segment information
+The chief operating decision-maker has been identified as the Management Committee. The Company determines operating
+segments based on the segment information reported to the Management Committee. The Management Committee reviews
+the operating profits of each operating segment in order to evaluate the performance and to make strategic decisions regarding
+the allocation of resources to each segment.
+Revenue consists mostly of product sales. The operating segments have been identified based on its organization and the types
+of products that generate revenue. As of the reporting date, the operating segments are comprised of DX, DS, SDC, Harman,
+and others.
+The segment information including depreciation, amortization and operating profits is prepared after adjusting intercompany
+transactions. Total assets and liabilities of each operating segment are excluded from the disclosure as these have not been
+provided regularly to the Management Committee.
+(1) For the three-month period ended September 30, 2026
+Intercompany
+(In millions of Korean won) DX DS SDC Harman reconciliations Total (*)
+Revenue 52,054,489 147,104,100 7,997,332 4,328,313 (16,231,025) 195,253,209
+Depreciation 661,013 10,274,881 809,049 100,602 - 11,888,700
+Amortization 486,889 210,121 61,215 48,419 - 874,089
+Operating profit (loss) (825,216) 106,536,477 1,106,855 607,353 - 107,440,482
+(*) Other operating segments are not separately disclosed.
+Revenue by major product for the three-month period ended September 30, 2026 is as follows:
+TV, monitor, and Smartphone and
+(In millions of Korean won) other other Memory Display panels Total (*)
+Revenue 7,230,262 37,285,759 140,693,887 7,997,332 195,253,209
+(*) Other operating segments are not separately disclosed.
+(2) For the nine-month period ended September 30, 2026
+Intercompany
+(In millions of Korean won) DX DS SDC Harman reconciliations Total (*)
+Revenue 152,731,608 356,335,814 22,175,854 12,722,413 (43,339,566) 500,626,123
+Depreciation 2,043,363 30,958,965 2,048,453 302,286 - 35,482,069
+Amortization 1,493,752 631,320 181,393 148,149 - 2,654,854
+Operating profit 1,323,661 249,395,770 2,150,208 1,244,179 - 254,165,691
+(*) Other operating segments are not separately disclosed.
+- 62 -
+
+===== PDF p.65 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+Revenue by major product for the nine-month period ended September 30, 2026 is as follows:
+TV, monitor, and Smartphone and
+(In millions of Korean won) other other Memory Display panels Total (*)
+Revenue 22,675,828 107,084,352 336,314,110 22,175,854 500,626,123
+(*) Other operating segments are not separately disclosed.
+(3) For the three-month period ended September 30, 2025
+Intercompany
+(In millions of Korean won) DX DS SDC Harman reconciliations Total (*)
+Revenue 48,375,095 33,116,786 8,101,525 3,953,656 (7,485,315) 86,061,747
+Depreciation 659,436 9,575,775 596,025 87,941 - 10,961,595
+Amortization 479,271 208,885 58,526 49,312 - 857,453
+Operating profit 3,469,279 6,991,305 1,224,809 420,571 - 12,166,062
+(*) Other operating segments are not separately disclosed.
+Revenue by major product for the three-month period ended September 30, 2025 is as follows:
+TV, monitor, and Smartphone and
+(In millions of Korean won) other other Memory Display panels Total (*)
+Revenue 7,315,001 33,541,024 26,690,323 8,101,525 86,061,747
+(*) Other operating segments are not separately disclosed.
+(4) For the nine-month period ended September 30, 2025
+Intercompany
+(In millions of Korean won) DX DS SDC Harman reconciliations Total (*)
+Revenue 143,662,466 86,122,879 20,348,428 11,203,022 (21,568,228) 239,768,567
+Depreciation 1,979,493 28,055,033 1,814,475 261,667 - 32,248,891
+Amortization 1,318,111 621,010 174,691 150,703 - 2,445,669
+Operating profit 11,516,884 8,446,981 2,160,326 1,211,239 - 23,527,391
+(*) Other operating segments are not separately disclosed.
+Revenue by major product for the nine-month period ended September 30, 2025 is as follows:
+TV, monitor, and Smartphone and
+(In millions of Korean won) other other Memory Display panels Total (*)
+Revenue 22,082,407 98,179,494 66,937,858 20,348,428 239,768,567
+(*) Other operating segments are not separately disclosed.
+- 63 -
+
+===== PDF p.66 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+(B) Regional information
+The regional information provided to the Management Committee for the reportable segments as of and for the three and nine-
+month periods ended September 30, 2026 and 2025 are as follows:
+(1) As of and for the three-month period ended September 30, 2026
+Asia Intercompany
+(In millions of Korean won) Korea America Europe and Africa China elimination Total
+Net revenue 14,864,661 100,565,573 16,961,428 19,739,793 43,121,754 - 195,253,209
+Non-current assets (*) 196,609,759 40,001,687 8,480,173 9,387,974 9,202,144 (2,605,433) 261,076,304
+(*) Financial instruments, deferred tax assets, and investments in associates and joint ventures are excluded from non-current assets.
+(2) As of and for the nine-month period ended September 30, 2026
+Asia Intercompany
+(In millions of Korean won) Korea America Europe and Africa China elimination Total
+Net revenue 40,499,862 243,931,649 47,993,072 53,645,344 114,556,196 - 500,626,123
+Non-current assets (*) 196,609,759 40,001,687 8,480,173 9,387,974 9,202,144 (2,605,433) 261,076,304
+(*) Financial instruments, deferred tax assets, and investments in associates and joint ventures are excluded from non-current assets.
+(3) As of and for the three-month period ended September 30, 2025
+Asia Intercompany
+(In millions of Korean won) Korea America Europe and Africa China elimination Total
+Net revenue 12,701,513 33,905,849 12,970,753 13,888,040 12,595,592 - 86,061,747
+Non-current assets (*) 176,532,657 28,546,440 7,339,815 9,528,791 9,971,359 (588,857) 231,330,205
+(*) Financial instruments, deferred tax assets, and investments in associates and joint ventures are excluded from non-current assets.
+(4) As of and for the nine-month period ended September 30, 2025
+Asia Intercompany
+(In millions of Korean won) Korea America Europe and Africa China elimination Total
+Net revenue 34,732,845 93,344,828 38,978,504 40,913,396 31,798,994 - 239,768,567
+Non-current assets (*) 176,532,657 28,546,440 7,339,815 9,528,791 9,971,359 (588,857) 231,330,205
+(*) Financial instruments, deferred tax assets, and investments in associates and joint ventures are excluded from non-current assets.
+- 64 -
+
+===== PDF p.67 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+28. Related Party Transactions
+(A) Sale and purchase transactions
+Sale and purchase transactions with related parties for the nine-month periods ended September 30, 2026 and 2025 are as
+follows:
+(In millions of Korean won) 2026
+Disposal of Purchase of
+Sales and non-current Purchases non-current
+Name of company (*1) other assets and other assets
+Samsung SDS Co., Ltd. 127,385 - 1,684,820 178,423
+Samsung Electro-Mechanics Co., Ltd. 71,280 - 568,425 -
+Associates and Samsung SDI Co., Ltd. 57,572 - 582,679 -
+joint ventures Cheil Worldwide Inc 38,312 - 696,836 174
+Other 929,012 177 9,824,305 200,140
+Total 1,223,561 177 13,357,065 378,737
+Samsung C&T Corporation 6,649 113 137,339 4,734,630
+Other related
+Other 104,904 - 1,244,707 2,081,092
+parties
+Total 111,553 113 1,382,046 6,815,722
+Samsung E&A Co., Ltd. 1,008 - 20,718 2,611,229
+S-1 Corporation 4,564 - 430,710 48,604
+Other (*2)
+Other 186,212 - 326,537 1,319,795
+Total 191,784 - 777,965 3,979,628
+(*1) Transactions with separate entities that are related parties of the Company.
+(*2) Although these entities are not related parties of the Company in accordance with Korean IFRS 1024, they belong to the same large
+enterprise group in accordance with the Monopoly Regulation and Fair Trade Act.
+(In millions of Korean won) 2025
+Disposal of Purchase of
+Sales and Purchases
+non-current non-current
+other and other
+Name of company (*1) assets assets
+Samsung SDS Co., Ltd. 93,823 61 1,623,175 200,819
+Samsung Electro-Mechanics Co., Ltd. 55,331 - 862,155 -
+Associates and Samsung SDI Co., Ltd. 76,588 - 521,840 11,372
+joint ventures Cheil Worldwide Inc 38,053 - 700,429 2,389
+Other 1,024,615 794 9,594,085 89,938
+Total 1,288,410 855 13,301,684 304,518
+Samsung C&T Corporation 7,921 20 130,880 2,070,825
+Other related
+Other 417,451 - 1,111,780 1,578,611
+parties
+Total 425,372 20 1,242,660 3,649,436
+Samsung E&A Co., Ltd. 4,714 - 18,387 1,088,782
+S-1 Corporation 15,295 - 412,163 49,038
+Other (*2)
+Other 173,341 - 396,073 349,100
+Total 193,350 - 826,623 1,486,920
+(*1) Transactions with separate entities that are related parties of the Company.
+(*2) Although these entities are not related parties of the Company in accordance with Korean IFRS 1024, they belong to the same large
+- 65 -
+
+===== PDF p.68 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+enterprise group in accordance with the Monopoly Regulation and Fair Trade Act.
+(B) Balances of receivables and payables
+Balances of receivables and payables arising from transactions with related parties as of September 30, 2026 and December
+31, 2025 are as follows:
+September 30, 2026
+Receivables Payables
+(In millions of Korean won) Name of company (*1) and other and other (*2)
+Samsung SDS Co., Ltd. 33,565 623,528
+Samsung Electro-Mechanics Co., Ltd. 5,308 58,296
+Associates and Samsung SDI Co., Ltd. 124,617 87,372
+joint ventures Cheil Worldwide Inc 648 332,686
+Other 169,345 1,150,421
+Total 333,483 2,252,303
+Samsung C&T Corporation 204,938 3,306,508
+Other related parties Other 20,135 393,664
+Total 225,073 3,700,172
+Samsung E&A Co., Ltd. 244 1,539,577
+S-1 Corporation 1,132 49,759
+Other (*3)
+Other 57,169 693,329
+Total 58,545 2,282,665
+(*1) Balances due from and to separate entities that are related parties of the Company.
+(*2) Payables and others include lease liabilities.
+(*3) Although these entities are not related parties of the Company in accordance with Korean IFRS 1024, they belong to the same large
+enterprise group in accordance with the Monopoly Regulation and Fair Trade Act.
+- 66 -
+
+===== PDF p.69 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+December 31, 2025
+Receivables Payables
+(In millions of Korean won) Name of company (*1) and other and other (*2)
+Samsung SDS Co., Ltd. 26,493 652,534
+Samsung Electro-Mechanics Co., Ltd. 4,096 112,204
+Associates and Samsung SDI Co., Ltd. 121,347 76,659
+joint ventures Cheil Worldwide Inc 120 450,825
+Other 315,891 1,367,822
+Total 467,947 2,660,044
+Samsung C&T Corporation 205,547 1,885,196
+Other related parties Other 18,651 251,265
+Total 224,198 2,136,461
+Samsung E&A Co., Ltd. 296 1,217,432
+S-1 Corporation 1,644 62,500
+Other (*3)
+Other 19,622 288,498
+Total 21,562 1,568,430
+(*1) Balances due from and to separate entities that are related parties of the Company.
+(*2) Payables and others include lease liabilities.
+(*3) Although these entities are not related parties of the Company in accordance with Korean IFRS 1024, they belong to the same large
+enterprise group in accordance with the Monopoly Regulation and Fair Trade Act.
+As of September 30, 2026, the Group has defined benefit plans with Samsung Life Insurance Co., Ltd. and Samsung Fire
+& Marine Insurance Co., Ltd.. As of September 30, 2026 and December 31, 2025, the fair value of plan assets with
+Samsung Life Insurance Co., Ltd. is W23,988,052 million and W19,784,116 million, respectively, and those with
+Samsung Fire & Marine Insurance Co., Ltd. are W546,171 million and W490,107 million, respectively.
+(C) For the nine-month periods ended September 30, 2026 and 2025, the Company invested nil and W325,146 million,
+respectively, in associates and joint ventures. In addition, the Company has made capital recovery of W18,782 million
+and W4,123 million from its investments in associates and joint ventures during the nine-month periods ended
+September 30, 2026 and 2025, respectively.
+(D) For the nine-month periods ended September 30, 2026 and 2025, the Company declared dividends of W1,407,154
+million and W1,205,459 million, respectively, to related parties. In addition, for the nine-month periods ended
+September 30, 2026 and 2025, the Company declared dividends of W114,719 million and W96,695 million,
+respectively, to the entities that are not related parties of the Company in accordance with Korean IFRS 1024, but belong
+to the same conglomerate according to the Monopoly Regulation and Fair Trade Act. As of September 30, 2026 and
+December 31, 2025, there is no dividends payable outstanding to the entities that belong to the same large enterprise
+group according to the Monopoly Regulation and Fair Trade Act.
+(E) For the nine-month periods ended September 30, 2026 and 2025, the Company entered into lease agreements with its
+related parties amounting to W11,776 million and W30,052 million, respectively, and the lease payments made to the
+related parties are W27,913 million and W39,214 million, respectively.
+(F) The Company has deposits in financial instruments with Samsung Life Insurance Co., Ltd., a related party. For the
+nine-month period ended September 30, 2026, the Company deposited a total of W1,943,692 million (2025: nil). As
+of September 30, 2026 and December 31, 2025, the balance of such financial instruments amounted to W1,943,692
+million and nil, respectively.
+- 67 -
+
+===== PDF p.70 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+(G) Key management compensation
+The compensation paid or payable to key management (executive directors) for their services for the nine-month periods
+ended September 30, 2026 and 2025 consists of:
+(In millions of Korean won) 2026 2025
+Short-term employee benefits 13,855 5,625
+Post-employment benefits 299 383
+Other long-term employee benefits 4,759 4,332
+(H) The Company acquired W4,450,000 million of Samsung Display Co., Ltd.’s treasury shares from Samsung SDI Co.,
+Ltd. and subsequently retired them during the nine-month period ended September 30, 2026.
+- 68 -
+
+===== PDF p.71 / 71 =====
+Samsung Electronics Co., Ltd. and its subsidiaries
+NOTES TO THE INTERIM CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+29. Subsequent Events
+Pursuant to the board of directors’ resolution on August 21, 2026, the Company acquired 9,056,305 of its own ordinary
+shares with a total acquisition cost of W2,471,212 million subsequent to the reporting date, for the purpose of settling
+employee share-based compensation.
+- 69 -

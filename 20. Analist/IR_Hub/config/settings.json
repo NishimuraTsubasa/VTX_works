@@ -1,0 +1,12 @@
+{
+  "text_lookup_enabled": false,
+  "recheck_hours": 20,
+  "full_check_days": 14,
+  "request_interval_seconds": 1.5,
+  "timeout_seconds": 60,
+  "max_pdf_mb": 120,
+  "text_max_pages": 1500,
+  "ocr": false,
+  "tesseract_path": "tesseract",
+  "ocr_languages": "jpn+eng"
+}

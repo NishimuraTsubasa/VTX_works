@@ -1,0 +1,156 @@
+[
+  {
+    "isin": "AU000000BHP4",
+    "name": "BHPグループ",
+    "website": "https://www.bhp.com/",
+    "qid": "Q625713",
+    "evidence_url": "https://www.wikidata.org/wiki/Q625713"
+  },
+  {
+    "isin": "AU000000CBA7",
+    "name": "オーストラリア・コモンウェルス銀行",
+    "website": "https://www.commbank.com.au/",
+    "qid": "Q285328",
+    "evidence_url": "https://www.wikidata.org/wiki/Q285328"
+  },
+  {
+    "isin": "BRPETRACNPR6",
+    "name": "ペトロブラス",
+    "website": "https://www.petrobras.com.br/",
+    "qid": "Q210047",
+    "evidence_url": "https://www.wikidata.org/wiki/Q210047"
+  },
+  {
+    "isin": "CA7800871021",
+    "name": "カナダロイヤル銀行",
+    "website": "https://rbc.com/",
+    "qid": "Q735261",
+    "evidence_url": "https://www.wikidata.org/wiki/Q735261"
+  },
+  {
+    "isin": "CA82509L1076",
+    "name": "Shopify",
+    "website": "https://www.shopify.com/",
+    "qid": "Q7501150",
+    "evidence_url": "https://www.wikidata.org/wiki/Q7501150"
+  },
+  {
+    "isin": "DE0007164600",
+    "name": "SAP SE",
+    "website": "https://www.sap.com/",
+    "qid": "Q552581",
+    "evidence_url": "https://www.wikidata.org/wiki/Q552581"
+  },
+  {
+    "isin": "INE002A01018",
+    "name": "リライアンス・インダストリーズ",
+    "website": "https://www.ril.com/",
+    "qid": "Q908931",
+    "evidence_url": "https://www.wikidata.org/wiki/Q908931"
+  },
+  {
+    "isin": "INE467B01029",
+    "name": "タタ・コンサルタンシー・サービシズ",
+    "website": "https://www.tcs.com/",
+    "qid": "Q13227919",
+    "evidence_url": "https://www.wikidata.org/wiki/Q13227919"
+  },
+  {
+    "isin": "JP3249600002",
+    "name": "京セラ",
+    "website": "https://www.kyocera.co.jp/",
+    "qid": "Q745099",
+    "evidence_url": "https://www.wikidata.org/wiki/Q745099"
+  },
+  {
+    "isin": "JP3435000009",
+    "name": "ソニーグループ",
+    "website": "https://www.sony.com/ja/",
+    "qid": "Q41187",
+    "evidence_url": "https://www.wikidata.org/wiki/Q41187"
+  },
+  {
+    "isin": "JP3496400007",
+    "name": "KDDI",
+    "website": "https://www.kddi.com/",
+    "qid": "Q971946",
+    "evidence_url": "https://www.wikidata.org/wiki/Q971946"
+  },
+  {
+    "isin": "JP3633400001",
+    "name": "トヨタ自動車",
+    "website": "https://global.toyota/",
+    "qid": "Q53268",
+    "evidence_url": "https://www.wikidata.org/wiki/Q53268"
+  },
+  {
+    "isin": "JP3756600007",
+    "name": "任天堂",
+    "website": "https://www.nintendo.com/jp/index.html",
+    "qid": "Q8093",
+    "evidence_url": "https://www.wikidata.org/wiki/Q8093"
+  },
+  {
+    "isin": "JP3970300004",
+    "name": "リクルートホールディングス",
+    "website": "https://recruit-holdings.com/ja/",
+    "qid": "Q2135836",
+    "evidence_url": "https://www.wikidata.org/wiki/Q2135836"
+  },
+  {
+    "isin": "NL0010273215",
+    "name": "ASML",
+    "website": "https://www.asml.com/",
+    "qid": "Q297879",
+    "evidence_url": "https://www.wikidata.org/wiki/Q297879"
+  },
+  {
+    "isin": "TW0002317005",
+    "name": "鴻海精密工業",
+    "website": "https://www.foxconn.com/",
+    "qid": "Q463094",
+    "evidence_url": "https://www.wikidata.org/wiki/Q463094"
+  },
+  {
+    "isin": "TW0002330008",
+    "name": "TSMC",
+    "website": "https://www.tsmc.com/",
+    "qid": "Q713418",
+    "evidence_url": "https://www.wikidata.org/wiki/Q713418"
+  },
+  {
+    "isin": "US0846707026",
+    "name": "バークシャー・ハサウェイ",
+    "website": "https://www.berkshirehathaway.com/",
+    "qid": "Q217583",
+    "evidence_url": "https://www.wikidata.org/wiki/Q217583"
+  },
+  {
+    "isin": "US67066G1040",
+    "name": "Nvidia",
+    "website": "https://www.nvidia.com/",
+    "qid": "Q182477",
+    "evidence_url": "https://www.wikidata.org/wiki/Q182477"
+  },
+  {
+    "isin": "ZAE000006896",
+    "name": "サソール",
+    "website": "https://www.sasol.com/",
+    "qid": "Q905998",
+    "evidence_url": "https://www.wikidata.org/wiki/Q905998"
+  },
+  {
+    "isin": "ZAE000015889",
+    "name": "ナスパーズ",
+    "website": "https://www.naspers.com/",
+    "qid": "Q1965898",
+    "evidence_url": "https://www.wikidata.org/wiki/Q1965898"
+  },
+  {
+    "isin": "ZAE000042164",
+    "name": "MTNグループ",
+    "website": "https://www.mtn.com/",
+    "qid": "Q1813361",
+    "evidence_url": "https://www.wikidata.org/wiki/Q1813361"
+  }
+]

@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<title>IR Hub　開示資料リーダー</title>
+<style>
+:root {color-scheme: light; --ink:#182e40; --muted:#53697a; --line:#d9e1e4; --navy:#122d40; --accent:#006957; --green:#def2ec; --paper:#fff; --bg:#f3f6f7}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;color:var(--ink);background:var(--bg);font-family:"Segoe UI","Yu Gothic UI","Hiragino Kaku Gothic ProN","Noto Sans CJK JP",Meiryo,sans-serif;line-height:1.65;font-size:14px;overflow-wrap:anywhere;letter-spacing:.01em}
+h1,h2,h3,h4,p{margin:0}
+button,input,select{font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:6px;max-width:100%;min-width:0}
+button,select,summary{cursor:pointer}
+button:disabled{cursor:default;color:#8797a3}
+button:hover:not(:disabled),select:hover{border-color:#82a9a5}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #149382;outline-offset:3px}
+svg{flex:none;vertical-align:middle}
+.wrap{max-width:1264px;margin:auto;padding:0 36px}
+.flex{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.bar{background:var(--navy);color:white}
+.mast{display:flex;align-items:center;gap:15px;min-height:64px}
+.logo{font-size:20px;font-weight:700;letter-spacing:-.015em;white-space:nowrap}
+.logo svg{margin:-3px 6px 0 0}
+.brand{border-left:1px solid #54707e; padding-left:15px;font-size:13px;font-weight:500;letter-spacing:.08em;color:#e7f2f3}
+.stamp{margin-left:auto;font-size:12px;color:#c3d8de}
+main{padding-bottom:36px}
+.layout{display:grid;grid-template-columns:264px minmax(0,1fr);gap:28px;align-items:start;margin-top:30px}
+aside,.doc,.note,.empty{border:1px solid var(--line);background:var(--paper);border-radius:10px}
+aside{padding:20px 18px}
+.filter-head{justify-content:space-between}
+.filter-head h2{font-size:16px}
+.reset,.copy{font-size:12px;background:transparent;color:var(--accent);border:0;padding:3px 0;font-weight:600}
+.reset:hover,.copy:hover{text-decoration:underline}
+label,.label{display:block;margin:18px 0 7px;font-weight:600;font-size:13px}
+aside select{width:100%;padding:9px 7px;font-size:13px}
+.rule{margin:20px 0 16px;border-top:1px solid #e6ebed}
+.topic-label{margin:0 0 8px}#mobile-topic{display:none}
+.topics{display:flex;flex-direction:column;gap:3px}
+.topics button{font-size:13px;display:flex;gap:5px;justify-content:space-between;align-items:center;text-align:left;border:0;padding:8px 9px;background:transparent}
+.topics button[aria-pressed=true]{color:var(--accent);font-weight:700;background:var(--green)}
+.topics button[aria-pressed=false]:hover{background:var(--bg)}
+.n{font-size:12px;font-variant-numeric:tabular-nums;color:var(--muted)}
+.topics button[aria-pressed=true] .n{color:inherit}
+.hint{font-size:12px;color:var(--muted);line-height:1.8}
+.note{margin-top:18px;padding:10px 18px;border-color:#e5dbc2;background:#fffdf6;font-size:13px}
+.note summary{font-weight:600;color:#785022}
+.issue{display:grid;grid-template-columns:minmax(135px,1fr) 3fr;gap:15px;padding:12px 0;border-top:1px solid #eadfc9;font-size:13px}
+.issue:first-child{margin-top:10px}
+.feed-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+h1{font-size:26px;line-height:1.4;letter-spacing:.055em}
+.stats{font-size:13px;color:var(--muted)}
+.sort{margin-left:auto;color:var(--muted);background-color:transparent;padding:6px 9px;font-size:13px}
+.search{position:relative;margin:16px 0 6px}
+.search svg{position:absolute;left:14px;top:14px;pointer-events:none;color:#597183}
+.search input{width:100%;height:47px;padding:0 14px 0 43px;font-size:15px;border-color:#beced3;border-radius:8px}
+.search input::placeholder{color:#657888}
+.doc{margin-top:18px;overflow:hidden}
+.doc-header{padding:21px 25px 17px;position:relative;border-bottom:1px solid var(--line);background:linear-gradient(115deg,#fafdfd,#fff)}
+.issuer{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;font-weight:700;color:var(--accent);font-size:14px}
+.idcode{font-family:Consolas,monospace;font-size:12px;letter-spacing:.04em;color:var(--muted);font-weight:400}
+h2.title{font-size:19px;letter-spacing:.01em;line-height:1.55;margin:5px 0 8px}
+.meta{font-size:12px;gap:4px 0;color:var(--muted)}
+.meta span:not(:first-child):before{content:"";display:inline-block;border-left:1px solid #c6d4da;height:.85em;margin:0 10px}
+.files{margin-top:13px;gap:7px}
+.files a,.page{font-size:12px;font-weight:600;border:1px solid #ccdcdb;border-radius:5px;padding:4px 10px;background:#fff;white-space:nowrap}
+.files a:first-child{background:var(--navy);color:#fff;border-color:var(--navy)}
+.files a:hover,.page:hover{border-color:var(--accent)}
+.warn{font-size:12px;color:#87500b;margin-top:11px}
+.block{margin:0 25px;padding:19px 0 20px}
+.block+.block{border-top:1px solid #e4eaed}
+.loc{gap:6px 8px}
+.page{line-height:1.4;padding:3px 8px;color:#335269;background:#f4f8fa;border-color:#dae4e8;font-family:"Segoe UI",sans-serif}
+.topic{color:var(--accent);background:#e8f5f0;padding:2px 8px;font-size:12px;border-radius:4px;line-height:1.6}
+.copy{margin-left:auto}
+h3{font-size:14px;margin-top:12px;font-weight:650;line-height:1.65;letter-spacing:.01em;color:#385163}
+.excerpt{white-space:pre-wrap;color:#152b38;line-height:1.98;font-size:16px;letter-spacing:.012em;font-family:"Yu Gothic","Hiragino Sans","Noto Sans CJK JP",Meiryo,sans-serif;line-break:strict;margin-top:10px}
+.speech{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 9px;align-items:start;margin-top:15px}
+.speech .excerpt{margin:0}
+.role{border-left:3px solid #58788c;font-size:13px;line-height:1.65;font-weight:700;padding-left:7px;margin-top:5px;color:#3f5b70}
+.answer{color:var(--accent);border-color:#16957d}
+mark{color:inherit;background:#fbe59c}
+.empty{padding:30px 21px;text-align:center;margin-top:18px}
+.empty h2{font-size:17px;margin-bottom:7px}
+.pager{justify-content:center;padding:24px 0 0;color:var(--muted);font-size:13px}
+.pager button{padding:6px 15px;font-size:13px}
+.pager button:disabled{background:transparent}
+.foot{font-size:12px;color:var(--muted);margin:22px 0 0;line-height:1.9}
+@media (min-width:901px) and (min-height:810px){aside{position:sticky;top:15px;max-height:calc(100vh - 30px);overflow:auto}}
+@media (max-width:900px){
+.wrap{padding:0 20px}.layout{display:flex;flex-direction:column;gap:19px;margin-top:18px;align-items:stretch}
+aside{padding:14px 17px}.selectors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+label{margin:8px 0 4px}.topics{display:none}#mobile-topic{display:block}.topic-label{margin-top:10px;margin-bottom:4px}
+.rule,.sidehint{display:none}.search{margin-top:11px}.doc-header{padding:17px 19px}.block{margin:0 19px}.stamp{font-size:11px}
+}
+@media (max-width:570px){
+.wrap{padding:0 12px}.mast{min-height:55px;gap:10px}.logo{font-size:18px}.brand{font-size:12px;padding-left:10px}.stamp{display:none}
+aside{padding:12px}.layout{margin-top:12px;gap:16px}.filter-head h2{font-size:15px}
+h1{font-size:21px}.stats{font-size:12px}.sort{font-size:12px;padding:4px}.feed-head{gap:9px}
+.search input{font-size:16px}.issue{grid-template-columns:1fr;gap:3px}
+.doc-header{padding:14px 15px}.block{margin:0 15px;padding:15px 0}.excerpt{font-size:15px;line-height:1.85}
+h2.title{font-size:17px}.files a{padding:4px 8px}.meta span:not(:first-child):before{margin:0 7px}
+.speech{grid-template-columns:39px minmax(0,1fr);gap:5px}.role{font-size:12px}
+}
+@media print{
+.bar,aside,.search,.pager,.copy,.sort,.files,.note{display:none!important}
+.layout{display:block}.wrap{padding:0}body{background:white}.block{break-inside:avoid}.doc{overflow:visible}
+}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap mast">
+    <div class="logo"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true" fill="none"><path fill="#62d7b9" d="M3 3h5v20H3zM12 8h5v15h-5zM21 13h3v10h-3z"/><path d="M12 3h12" stroke="white" stroke-width="2"/></svg>IR Hub</div>
+    <div class="brand">開示資料リーダー</div><div class="stamp" id="stamp"></div>
+  </div>
+</header>
+<main class="wrap">
+  <noscript>ローカルで検索するにはブラウザのJavaScriptを有効にしてください。</noscript>
+  <details class="note" id="issues" hidden><summary id="issue-title">取得・確認待ち</summary><div id="issue-body"></div><div class="pager flex" id="issue-pages"></div></details>
+  <div class="layout">
+    <aside aria-label="絞り込み">
+      <div class="filter-head flex"><h2>絞り込み</h2><button id="reset" class="reset">条件をクリア</button></div>
+      <div class="selectors">
+        <div><label for="company">企業</label><select id="company"></select></div>
+        <div><label for="category">資料の種類</label><select id="category"></select></div>
+      </div>
+      <div class="rule"></div><label class="label topic-label" for="mobile-topic">トピック</label><select id="mobile-topic"></select>
+      <div id="topics" class="topics" role="group" aria-label="トピック"></div>
+      <div class="rule"></div><p class="hint sidehint">トピックは語句から自動で分類しています。複数に該当する抜粋があります。ページ番号から原本を開けます。</p>
+    </aside>
+    <section aria-labelledby="top">
+      <div class="feed-head">
+        <h1 id="top">原文抜粋</h1><span id="stats" class="stats" role="status"></span>
+        <select class="sort" id="sort" aria-label="公表日順。未確認なら開催日を使用"><option value="desc">新しい順</option><option value="asc">古い順</option></select>
+      </div>
+      <div class="search">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input id="search" type="search" aria-label="抜粋と資料情報を検索" placeholder="企業名・ISIN・資料名・抜粋の語句" autocomplete="off" spellcheck="false" maxlength="240">
+      </div>
+      <p class="hint">空白区切りで絞り込みます。抜粋以外も調べるには「全文 TXT」か、メニュー4の全ページ検索を使います。</p>
+      <div id="results"></div>
+      <nav class="pager flex" aria-label="検索結果のページ" id="pager"></nav>
+      <footer class="foot">抜粋はPDFの文字情報から自動選択しています。改行や文字の読み取りに誤りがある場合があります。引用前に原本と照合してください。</footer>
+    </section>
+  </div>
+</main>
+<script id="ir-data" type="application/json">__IR_DATA__</script>
+<script>
+"use strict";
+(() => {
+  const $ = id => document.getElementById(id);
+  const list = x => Array.isArray(x) ? x : [];
+  const str = x => String(x == null ? "" : x);
+  const num = n => n.toLocaleString("ja-JP");
+  const norm = x => str(x).normalize("NFKC").toLowerCase().replace(/\s+/gu,"");
+  const el = (parent,tag,value,cls) => {
+    const node = document.createElement(tag);
+    if (value != null) node.textContent = str(value);
+    if (cls) node.className = cls;
+    if (parent) parent.append(node);
+    return node;
+  };
+  function link(parent,label,value,external=false,cls=""){
+    if (typeof value !== "string" || !value || /[\x00-\x1f\x7f\\]/u.test(value)) return;
+    if (external) {
+      try {
+        const u = new URL(value);
+        if(u.protocol!=="https:" || u.username || u.password || !/^https:\/\//i.test(value)) return;
+      } catch {return;}
+    } else if (/^\s*\/|:/u.test(value) || /%5c/i.test(value)) return;
+    const a=el(parent,"a",label,cls);
+    a.href=value;
+    a.target="_blank";a.rel="noopener noreferrer";a.referrerPolicy="no-referrer";
+    return a;
+  }
+  function option(select,value,label) { const o=el(select,"option",label);o.value=value; }
+  function button(parent,label,action,cls) {
+    const b=el(parent,"button",label,cls);b.type="button";
+    b.addEventListener("click",action);
+    return b;
+  }
+  function pager(container,at,total,go) {
+    container.replaceChildren();container.hidden=total<=1;
+    if(container.hidden)return;
+    button(container,"前へ",()=>go(at-1)).disabled=at===0;
+    el(container,"span",num(at+1)+" / "+num(total));
+    button(container,"次へ",()=>go(at+1)).disabled=at+1>=total;
+  }
+  let data;
+  try { data=JSON.parse($("ir-data").textContent); } catch {el($("results"),"p","データを読み込めません。リーダーを再生成してください。","empty");return;}
+  $("ir-data").remove();
+  if (data.generated_at) $("stamp").textContent="作成日時　"+str(data.generated_at).replace("T"," ").slice(0,16);
+  const pending=list(data.pending);
+  function issuesPage(n) {
+    $("issue-body").replaceChildren();
+    for(const row of pending.slice(20*n,20*n+20)) {
+      const line=el($("issue-body"),"div",null,"issue");
+      el(line,"strong",[row.company,row.isin].filter(Boolean).join("　")||"対象未確認");
+      el(line,"p",row.reason||"資料の取得先をご確認ください。");
+    }
+    pager($("issue-pages"),n,Math.ceil(pending.length/20),issuesPage);
+  }
+  if(pending.length){
+    $("issues").hidden=false;
+    $("issue-title").textContent="取得・確認待ち　"+num(pending.length)+" 件";
+    $("issues").addEventListener("toggle",()=>{if($("issues").open)issuesPage(0);});
+  }
+  const companies=new Map(),categories=new Set(),topics=new Set();
+  const docs=list(data.documents).map((d,id)=>{
+    const company=d.company||d.isin||"企業名未確認",key=d.isin||company,category=d.category||"その他";
+    companies.set(key,company+(d.isin && company!==d.isin ? "  "+d.isin : ""));categories.add(category);
+    const header=norm([company,d.isin,d.title,category,d.period,d.published_on,d.event_date].join(" "));
+    const groups=[],pairs=new Map();
+    for(const p of list(d.passages)){
+      if(!p || !str(p.text).trim())continue;
+      const isPair=p.qa!=null && p.qa!=="" && (p.role==="question" || p.role==="answer");
+      let g=isPair?pairs.get(p.qa):null;
+      if(!g){
+        g={items:[],topics:new Set(),norm:null};
+        groups.push(g); if(isPair)pairs.set(p.qa,g);
+      }
+      g.items.push(p);
+      for(const t of list(p.topics)){ if(t){topics.add(t);g.topics.add(t);} }
+    }
+    return {d,id,key,company,category,header,groups};
+  });
+  const order=(a,b)=>a.localeCompare(b,"ja",{numeric:true});
+  option($("company"),"","すべての企業");
+  for(const [key,label] of [...companies.entries()].sort((a,b)=>order(a[1],b[1])))option($("company"),key,label);
+  option($("category"),"","すべての種類");
+  for(const c of [...categories].sort(order))option($("category"),c,c);
+  const named=["見通し・計画","業績の増減要因","需要・販売","価格・コスト","戦略・競争環境","セグメント","資本配分・株主還元","リスク","質疑応答"];
+  const topicNodes=new Map();
+  let active="",page=0,results=[],terms=[],highlight=null,timer;
+  for(const t of ["",...named.filter(t=>topics.has(t)),...[...topics].filter(t=>!named.includes(t)).sort(order)]){
+    const b=button($("topics"),t||"すべて",()=>{ active=t;search(); });
+    option($("mobile-topic"),t,t||"すべて");
+    topicNodes.set(t,{button:b,count:el(b,"span","","n"),option:$("mobile-topic").lastElementChild});
+  }
+  function paintText(container,s){
+    if(!highlight){ container.textContent=s;return; }
+    let start=0;
+    for(const hit of s.matchAll(highlight)){
+      container.append(document.createTextNode(s.slice(start,hit.index)));
+      el(container,"mark",hit[0]);start=hit.index+hit[0].length;
+    }
+    container.append(document.createTextNode(s.slice(start)));
+  }
+  function documentHeader(info) {
+    const d=info.d,doc=el($("results"),"article",null,"doc"),header=el(doc,"header",null,"doc-header");
+    const issuer=el(header,"div",info.company,"issuer");
+    if(d.isin && d.isin!==info.company) el(issuer,"span",d.isin,"idcode");
+    el(header,"h2",d.title||info.category,"title");
+    const m=el(header,"div",null,"flex meta");
+    for(const value of [info.category,d.period,d.event_date?"開催 "+d.event_date:"",d.published_on?"公表 "+d.published_on:"公表日未確認",d.pages?num(d.pages)+" ページ":""])
+      if(value)el(m,"span",value);
+    const files=el(header,"div",null,"flex files");
+    link(files,"原本 PDF",d.pdf);link(files,"全文 TXT",d.txt);link(files,"JSON",d.json);link(files,"公式サイト ↗",d.url,true);
+    if(Number(d.review_pages)>0)el(header,"p","要確認　"+num(d.review_pages)+" ページで文字が少ないか、OCRの確認が必要です。","warn");
+    if(!info.groups.length)el(doc,"p","自動選択された抜粋はありません。原本PDFまたは全文TXTをご確認ください。","block hint");
+    return doc;
+  }
+  function passage(doc,info,p){
+    const d=info.d, block=el(doc,"section",null,"block"),loc=el(block,"div",null,"loc flex");
+    const n=Number(p.page);
+    if(Number.isInteger(n) && n>0){
+      const label="p. "+n;
+      if(!d.pdf || !link(loc,label,d.pdf+"#page="+n,false,"page"))el(loc,"span",label,"page");
+    }
+    for(const t of list(p.topics))el(loc,"span",t,"topic");
+    if(navigator.clipboard && navigator.clipboard.writeText) {
+      const b=button(loc,"引用をコピー",async()=>{
+        const text=[p.text,"",[info.company,d.title,d.published_on?"公表 "+d.published_on:(d.event_date?"開催 "+d.event_date:""),(n?"p. "+n:"")].filter(Boolean).join("　"),d.url||""].join("\n").trim();
+        try{await navigator.clipboard.writeText(text);b.textContent="コピーしました";}
+        catch{b.textContent="本文を選択してコピーしてください";}
+        setTimeout(()=>{b.textContent="引用をコピー";},2400);
+      },"copy");
+    }
+    const heading=str(p.heading);
+    if(heading && heading.length<100 && !norm(p.text).startsWith(norm(heading)))el(block,"h3",heading);
+    let wrap=block;
+    if(p.role==="question" || p.role==="answer"){
+      wrap=el(block,"div",null,"speech");
+      el(wrap,"span",p.role==="question"?"質問":"回答","role "+p.role);
+    }
+    const text=el(wrap,"p",null,"excerpt");text.dir="auto";
+    paintText(text,str(p.text));
+  }
+  function render(){
+    $("results").replaceChildren();
+    if(!results.length){
+      const e=el($("results"),"div",null,"empty");
+      el(e,"h2",docs.length?"該当する抜粋がありません":"収録資料はまだありません");
+      el(e,"p",docs.length?"絞り込み条件を変更するか、全文TXTで検索してください。":"PDFを取り込むと、ここに原文抜粋と資料へのリンクが表示されます。","hint");
+    }
+    let last=null,doc;
+    for(const {info,g} of results[page]||[]){
+      if(last!==info){ doc=documentHeader(info);last=info; }
+      if(g)for(const p of g.items)passage(doc,info,p);
+    }
+    pager($("pager"),page,results.length,n=>{page=n;render();$("top").scrollIntoView({block:"start"});});
+  }
+  function search(){
+    clearTimeout(timer);
+    const company=$("company").value, category=$("category").value, direction=$("sort").value==="desc"?-1:1;
+    const raw=$("search").value.trim().split(/\s+/u).filter(Boolean);
+    terms=raw.map(norm);
+    const escape=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+    highlight=raw.length?new RegExp(raw.map(escape).join("|"),"giu"):null;
+    const filtered=docs.filter(i=>(!company || company===i.key) && (!category || category===i.category));
+    filtered.sort((a,b)=>{
+      const x=a.d.published_on||a.d.event_date,y=b.d.published_on||b.d.event_date;
+      if(x && y && x!==y)return direction*(x<y?-1:1);
+      if(Boolean(x)!==Boolean(y))return x?-1:1;
+      return a.id-b.id;
+    });
+    const counts=new Map();let found=0,segments=0,len=0,all=0;
+    page=0;results=[];
+    function add(info,g){
+      const size=g?g.items.length:1;
+      if(!results.length || len+size>9){results.push([]);len=0;}
+      results[results.length-1].push({info,g});len+=size;
+    }
+    for(const info of filtered){
+      let any=false;
+      const remaining=terms.filter(t=>!info.header.includes(t));
+      if(!info.groups.length && !remaining.length && !active){add(info,null);found++;continue;}
+      for(const g of info.groups){
+        if(remaining.length){
+          if(g.norm===null)g.norm=norm(g.items.map(p=>[p.heading,p.text,...list(p.topics)].join(" ")).join(" "));
+          if(!remaining.every(t=>g.norm.includes(t)))continue;
+        }
+        all+=g.items.length;
+        for(const t of g.topics)counts.set(t,(counts.get(t)||0)+g.items.length);
+        if(active && !g.topics.has(active))continue;
+        if(!any){found++;any=true;}
+        segments+=g.items.length;add(info,g);
+      }
+    }
+    for(const [t,n] of topicNodes){
+      n.button.setAttribute("aria-pressed",String(active===t));
+      n.count.textContent=num(t?counts.get(t)||0:all);
+      n.option.textContent=(t||"すべて")+"　"+n.count.textContent+" 件";
+    }
+    $("mobile-topic").value=active;
+    $("stats").textContent=num(found)+" 資料　"+num(segments)+" 件";
+    render();
+  }
+  $("mobile-topic").addEventListener("change",()=>{active=$("mobile-topic").value;search();});
+  $("search").addEventListener("input",()=>{clearTimeout(timer);timer=setTimeout(search,130);});
+  for(const k of ["company","category","sort"])$(k).addEventListener("change",search);
+  $("reset").addEventListener("click",()=>{active="";for(const k of ["company","category","search"])$(k).value="";search();$("topics").scrollLeft=0;});
+  search();
+})();
+</script>
+</body>
+</html>

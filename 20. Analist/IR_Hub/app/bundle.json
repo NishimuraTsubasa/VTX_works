@@ -1,0 +1,28 @@
+{
+  "companies": {
+    "BRK-B": {
+      "code": "BRK-B",
+      "book_id": "c1b5a30cb4572ff311a8cddc478f51e456a20e331004b7e7919591b3223a5ca7",
+      "book_hash": "323097807fe3e024f578d0fe0e43a71e06546b1f7ad070e6c55795cfab61400a",
+      "checked_at": "2026-12-13T16:49:00+09:00"
+    },
+    "NVDA": {
+      "code": "NVDA",
+      "book_id": "ace83eb39cd7c89125d1ad15f2203edb6ee7bbee8355186c4e0913a0cad3c4fb",
+      "book_hash": "9f21a11f71c4f776993a82d1b05483e8b5e9ff9fd6c6d6e77917a9143422e36b",
+      "checked_at": "2026-12-13T16:49:00+09:00"
+    },
+    "8750": {
+      "code": "8750",
+      "book_id": "35695dfe5761ab00692629871163c0638013341d9b29f162e435563ea9e5b20d",
+      "book_hash": "f51680e70b51467b192ae7a476752714e5c1c53bf3567c9ec8e9b56f928417f2",
+      "checked_at": "2026-12-13T16:09:28+09:00"
+    },
+    "005930": {
+      "code": "005930",
+      "book_id": "3daab7603c496bde9907e1057b6956279f5f4a7d576114ae9d3070198a90f93b",
+      "book_hash": "a20db17680a1aafce9c1f533ee3b747f4ca0051e5ed01b7aad7a0a0548c1f02a",
+      "checked_at": "2026-12-13T16:49:00+09:00"
+    }
+  }
+}

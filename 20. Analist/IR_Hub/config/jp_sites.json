@@ -1,0 +1,83 @@
+[
+  {
+    "code": "8750",
+    "isin": "JP3476480003",
+    "name": "株式会社第一ライフグループ",
+    "ir_url": "https://www.daiichilife-group.com/investor/",
+    "url": "https://www.daiichilife-group.com/investor/library/earning/",
+    "terms_url": "https://www.daiichilife-group.com/terms.html",
+    "notes": "「決算短信・決算資料」に自社配信PDF。私的使用等の法令上明示された範囲外の複製・送信等は事前承諾を確認。"
+  },
+  {
+    "code": "6501",
+    "isin": "JP3788600009",
+    "name": "株式会社日立製作所",
+    "ir_url": "https://www.hitachi.com/ja-jp/ir/",
+    "url": "https://www.hitachi.com/ja-jp/ir/library/fr/",
+    "terms_url": "https://www.hitachi.com/ja-jp/termsofuse/",
+    "notes": "著作権法上明示的に認められる場合を除き、ダウンロード等に事前許諾を要する旨あり。"
+  },
+  {
+    "code": "8058",
+    "isin": "JP3898400001",
+    "name": "三菱商事株式会社",
+    "ir_url": "https://www.mitsubishicorp.com/jp/ja/ir/",
+    "url": "https://www.mitsubishicorp.com/jp/ja/ir/library/earnings/fs2026.html",
+    "terms_url": "https://www.mitsubishicorp.com/jp/ja/legal/",
+    "notes": "年度別URL。年度更新時にIRページから再確認。法令上の範囲を超える複製・転用等は書面による事前合意を確認。"
+  },
+  {
+    "code": "9984",
+    "isin": "JP3436100006",
+    "name": "ソフトバンクグループ株式会社",
+    "ir_url": "https://group.softbank/ir",
+    "url": "https://group.softbank/ir/presentations",
+    "terms_url": "https://group.softbank/sitepolicy",
+    "notes": "無断転載・転用への制限あり。株主・投資家情報の免責事項も別途確認。"
+  },
+  {
+    "code": "8306",
+    "isin": "JP3902900004",
+    "name": "株式会社三菱UFJフィナンシャル・グループ",
+    "ir_url": "https://www.mufg.jp/ir/",
+    "url": "https://www.mufg.jp/ir/fs/index.html",
+    "terms_url": "https://www.mufg.jp/conditions/index.html",
+    "notes": "無断での使用・複製・改変に制限あり。銀行の四半期ごとの開示範囲を確認。"
+  },
+  {
+    "code": "7203",
+    "isin": "JP3633400001",
+    "name": "トヨタ自動車株式会社",
+    "ir_url": "https://global.toyota/jp/ir/",
+    "url": "https://global.toyota/jp/ir/financial-results/",
+    "terms_url": "https://global.toyota/jp/terms-of-use/",
+    "notes": "リンク名は「決算要旨」。知的財産権を侵害するおそれのある利用や営利目的のリンクへの制限を確認。"
+  },
+  {
+    "code": "7751",
+    "isin": "JP3242800005",
+    "name": "キヤノン株式会社",
+    "ir_url": "https://global.canon/ja/ir/",
+    "url": "https://global.canon/ja/ir/library/results.html",
+    "terms_url": "https://global.canon/ja/terms/",
+    "notes": "無許可の複製・転用等に制限あり。12月決算、米国基準の資料。"
+  },
+  {
+    "code": "6758",
+    "isin": "JP3435000009",
+    "name": "ソニーグループ株式会社",
+    "ir_url": "https://www.sony.com/ja/SonyInfo/IR/",
+    "url": "https://www.sony.com/ja/SonyInfo/IR/library/er/archive.html",
+    "terms_url": "https://www.sony.com/ja/copyright/",
+    "notes": "営業・営利目的の行為とその準備を禁止する規定あり。適用範囲と許諾を確認するまで業務利用を保留。"
+  },
+  {
+    "code": "7267",
+    "isin": "JP3854600008",
+    "name": "本田技研工業株式会社",
+    "ir_url": "https://global.honda/jp/investors/",
+    "url": "https://global.honda/jp/investors/library/filings.html",
+    "terms_url": "https://global.honda/en/terms-and-conditions/",
+    "notes": "英語のグローバルサイト規約では個人的・非商用の内部利用を超える利用に事前の明示許可を要求。業務利用を保留。"
+  }
+]
